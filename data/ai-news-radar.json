@@ -1,12 +1,62 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-11-30T05:33:36.354670Z",
+  "generated_at": "2026-11-30T14:32:28.044429Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 0,
-  "groups": {},
-  "items": [],
+  "item_count": 1,
+  "groups": {
+    "aggregate": {
+      "group": "aggregate",
+      "count": 1,
+      "top_sources": [
+        [
+          "AI Hot",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "api",
+          1
+        ],
+        [
+          "API",
+          1
+        ],
+        [
+          "评测",
+          1
+        ],
+        [
+          "aggregate_noise",
+          1
+        ]
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "823c49490c1581b26d1bbbce9035a279adcfc0d5",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "字节 Seed 发布 Seed Audio 1.5，支持视频参考、音频分轨与 6 分钟长生成",
+      "url": "https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3",
+      "published_at": "2026-11-29T16:00:00Z",
+      "summary": "字节 Seed 正式发布音频生成模型 Seed Audio 1.5，面向影视、广告、有声书等专业生产场景，已上线即梦、剪映，API 将于本周上线火山引擎。新模型新增视频模态参考并支持 30 多个语种的视频翻配，可独立输出人声、音效、环境声等分轨，单次生成时长从约 2 分钟提升至 6 分钟，时间戳控制扩展到全部音频要素；官方评测显示纯人声分轨可用率超过 96%，各时间戳控制任务可用率均超过 85%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/iofe1mxlvbgk8liiwyrcs5ew3",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "weak:api",
+        "weak:API",
+        "weak:评测",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    }
+  ],
   "source_health": [
     {
       "source_id": "openai-news",
@@ -17,8 +67,8 @@
       "fetched_count": 1430,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 560,
-      "checked_at": "2026-11-30T05:33:31.558603Z"
+      "latency_ms": 532,
+      "checked_at": "2026-11-30T14:32:24.945636Z"
     },
     {
       "source_id": "openai-skills",
@@ -29,8 +79,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 254,
-      "checked_at": "2026-11-30T05:33:31.813574Z"
+      "latency_ms": 227,
+      "checked_at": "2026-11-30T14:32:25.173009Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -41,8 +91,8 @@
       "fetched_count": 290,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 182,
-      "checked_at": "2026-11-30T05:33:32.000686Z"
+      "latency_ms": 83,
+      "checked_at": "2026-11-30T14:32:25.259731Z"
     },
     {
       "source_id": "google-deepmind",
@@ -53,8 +103,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 227,
-      "checked_at": "2026-11-30T05:33:32.229200Z"
+      "latency_ms": 184,
+      "checked_at": "2026-11-30T14:32:25.445752Z"
     },
     {
       "source_id": "google-ai",
@@ -65,8 +115,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 189,
-      "checked_at": "2026-11-30T05:33:32.418871Z"
+      "latency_ms": 203,
+      "checked_at": "2026-11-30T14:32:25.649668Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -74,11 +124,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 919,
+      "fetched_count": 920,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 329,
-      "checked_at": "2026-11-30T05:33:32.762198Z"
+      "latency_ms": 284,
+      "checked_at": "2026-11-30T14:32:25.943692Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -89,8 +139,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 277,
-      "checked_at": "2026-11-30T05:33:33.040060Z"
+      "latency_ms": 409,
+      "checked_at": "2026-11-30T14:32:26.353580Z"
     },
     {
       "source_id": "github-changelog",
@@ -101,8 +151,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 30,
-      "checked_at": "2026-11-30T05:33:33.071169Z"
+      "latency_ms": 44,
+      "checked_at": "2026-11-30T14:32:26.398407Z"
     },
     {
       "source_id": "aihot",
@@ -111,10 +161,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 3274,
-      "checked_at": "2026-11-30T05:33:36.346376Z"
+      "latency_ms": 1637,
+      "checked_at": "2026-11-30T14:32:28.036748Z"
     }
   ],
   "control_notes": {
