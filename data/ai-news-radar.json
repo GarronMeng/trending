@@ -1,25 +1,81 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-01T13:29:40.039890Z",
+  "generated_at": "2026-12-01T21:58:41.077328Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
   "item_count": 9,
   "groups": {
+    "aggregate": {
+      "group": "aggregate",
+      "count": 6,
+      "top_sources": [
+        [
+          "AI Hot",
+          6
+        ]
+      ],
+      "top_keywords": [
+        [
+          "aggregate_noise",
+          6
+        ],
+        [
+          "智能体",
+          3
+        ],
+        [
+          "anthropic",
+          2
+        ],
+        [
+          "claude",
+          2
+        ],
+        [
+          "开发者",
+          2
+        ],
+        [
+          "workflow",
+          1
+        ],
+        [
+          "工作流",
+          1
+        ],
+        [
+          "deepmind",
+          1
+        ],
+        [
+          "llm",
+          1
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "api",
+          1
+        ],
+        [
+          "API",
+          1
+        ]
+      ]
+    },
     "official": {
       "group": "official",
       "count": 3,
       "top_sources": [
         [
-          "Google AI Blog",
-          1
-        ],
-        [
-          "GitHub AI & ML",
-          1
-        ],
-        [
           "Hugging Face Blog",
+          2
+        ],
+        [
+          "OpenAI News",
           1
         ]
       ],
@@ -29,23 +85,11 @@
           3
         ],
         [
+          "openai",
+          1
+        ],
+        [
           "agent",
-          2
-        ],
-        [
-          "agents",
-          2
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
-          1
-        ],
-        [
-          "copilot",
           1
         ],
         [
@@ -53,160 +97,65 @@
           1
         ]
       ]
-    },
-    "developer": {
-      "group": "developer",
-      "count": 2,
-      "top_sources": [
-        [
-          "GitHub Changelog",
-          2
-        ]
-      ],
-      "top_keywords": [
-        [
-          "copilot",
-          4
-        ],
-        [
-          "claude",
-          1
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "automation",
-          1
-        ]
-      ]
-    },
-    "aggregate": {
-      "group": "aggregate",
-      "count": 4,
-      "top_sources": [
-        [
-          "AI Hot",
-          4
-        ]
-      ],
-      "top_keywords": [
-        [
-          "aggregate_noise",
-          4
-        ],
-        [
-          "智能体",
-          3
-        ],
-        [
-          "agent",
-          2
-        ],
-        [
-          "gemini",
-          1
-        ],
-        [
-          "agents",
-          1
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "anthropic",
-          1
-        ],
-        [
-          "copilot",
-          1
-        ]
-      ]
     }
   },
   "items": [
     {
-      "id": "f8942bb8030288473ce51a1b9483e3b16093460b",
-      "source_id": "google-ai",
-      "source_name": "Google AI Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "How agents are reshaping software engineering",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan",
-      "published_at": "2026-11-30T17:00:00Z",
-      "summary": "Portrait of Google Antigravity lead Varun Mohan smiling outdoors, wearing glasses and a dark green knit polo shirt.",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:agent",
-        "strong:agents",
-        "weak:api",
-        "weak:API",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "3aabebc2130126e6c1f0274c7adb5f69ddb0efcb",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Claude Opus 4.8 (fast) deprecated on November 30, 2026",
-      "url": "https://github.blog/changelog/2026-11-30-claude-opus-4-8-fast-deprecated-on-november-30-2026",
-      "published_at": "2026-11-30T21:12:27Z",
-      "summary": "As of today, November 30, 2026, we have deprecated Claude Opus 4.8 (fast) across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions).… The post Claude Opus 4.8 (fast) deprecated on November 30, 2026 appeared first on The GitHub Blog .",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:claude",
-        "strong:agent",
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "0c695b42a02b8e03b9dd0d4a73873fc910afda71",
-      "source_id": "github-ai-ml",
-      "source_name": "GitHub AI & ML",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 4,
-      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
-      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review",
-      "published_at": "2026-11-30T17:30:00Z",
-      "summary": "How Copilot code review combines independent AI reviewers to find more bugs with less noise. The post More agents, fewer blind spots: Inside GitHub Copilot code review appeared first on The GitHub Blog .",
-      "relevance_score": 6,
-      "relevance_reasons": [
-        "strong:agent",
-        "strong:agents",
-        "weak:copilot",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "c6e5bc5873c7a7b699d1e1bf75be2536e1816355",
+      "id": "1166b4f93a347776b3f779b76bff9da422a91df4",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Google Antigravity 负责人 Varun Mohan 谈智能体如何重塑软件工程",
-      "url": "https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-      "published_at": "2026-11-30T17:00:00Z",
-      "summary": "Google 博客专访 Google Antigravity 负责人 Varun Mohan，介绍团队近期在 Antigravity 中推出 Gemini 4 Neon、Hydrogen、Carbon 及 Orchestrator、/swarm、Remote Agents 等智能体功能。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qvgc3ulngg9nhw6zficn3kikp",
-      "relevance_score": 7,
+      "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
+      "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+      "published_at": "2026-12-01T16:17:17Z",
+      "summary": "Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内容，演示 Claude Code 的动态工作流。说一句 use a workflow，Claude 会编写一个脚本来运行整组子智能体，循环和结果都在代码中，上下文只会看到最终答案。 🔗 阅读原文 via AIHOT · https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
+      "relevance_score": 8,
       "relevance_reasons": [
-        "strong:gemini",
-        "strong:agent",
-        "strong:agents",
+        "strong:anthropic",
+        "strong:claude",
         "strong:智能体",
+        "weak:workflow",
+        "weak:开发者",
+        "weak:工作流",
         "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "0db499cd60e0135962d5b88496a9b3ec91266ea0",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "OpenAI and AWS expand partnership at re:Invent",
+      "url": "https://openai.com/index/openai-aws-reinvent-2026",
+      "published_at": "2026-12-01T16:30:00Z",
+      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "cea56a563116bc556cdb8d8c504586e2c5e0fc55",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
+      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
+      "published_at": "2026-12-01T15:56:55Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:agent",
+        "source_prior:official_ai"
       ],
       "is_ai_related": true
     },
@@ -229,21 +178,60 @@
       "is_ai_related": true
     },
     {
-      "id": "b4501f3da65800424eb5c2dad16919ea4069cbf0",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Automation and more in GitHub Copilot for JetBrains",
-      "url": "https://github.blog/changelog/2026-11-30-automation-and-more-in-github-copilot-for-jetbrains",
-      "published_at": "2026-11-30T19:59:59Z",
-      "summary": "This update brings automation, more model options, and expanded change review to GitHub Copilot for JetBrains. It also makes settings easier to navigate and chat sessions more reliable. What’s new… The post Automation and more in GitHub Copilot for JetBrains appeared first on The GitHub Blog .",
-      "relevance_score": 4,
+      "id": "df3d6c37a01cbeed36a19fa24067245a4077cf0c",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能",
+      "url": "https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x",
+      "published_at": "2026-12-01T16:58:29Z",
+      "summary": "Google DeepMind 在其智能体科学工作台 Antigravity 中推出 Scientific Literature 插件的两项新定制功能，可直接从 Customizations Marketplace 安装。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x",
+      "relevance_score": 3,
       "relevance_reasons": [
-        "weak:automation",
-        "weak:copilot",
-        "source:copilot"
+        "strong:deepmind",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "1077d2640b0b020ec46d4cbaf540893e3f08d5e2",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "vLLM 实现 Amazon Ergo 1.1T MoE 模型 Day-0 支持",
+      "url": "https://aihot.news/items/rdf82dxfo1nj2xv8805sbia3f",
+      "published_at": "2026-12-01T00:00:00Z",
+      "summary": "vLLM 与 Amazon Frontier Model Research 合作，为 Amazon Ergo 提供发布当日支持。Ergo 是 1.1T 总参数（55B 激活）的稀疏 MoE 模型，64 层、256 个非门控 ReLU² 专家、262K 词表、1M token 上下文窗口，面向长程推理和智能体编码。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rdf82dxfo1nj2xv8805sbia3f",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:llm",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "2f8383b978f97cd9470ccaa40659b5754887563c",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenRouter 实测如何降低 AI Agent 的 token 用量",
+      "url": "https://aihot.news/items/znhd2p3gkcwkj15qljf9115wx",
+      "published_at": "2026-12-01T00:00:00Z",
+      "summary": "OpenRouter 在其 API 上重放一个 40 步、约 260K token 的编码 agent 会话，在六种上下文设置下实测 token、缓存命中、成本与准确率。 🔗 阅读原文 via AIHOT · https://aihot.news/items/znhd2p3gkcwkj15qljf9115wx",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:agent",
+        "weak:api",
+        "weak:API",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -267,39 +255,20 @@
       "is_ai_related": true
     },
     {
-      "id": "91024c2d0aadc4eadb4eef228df66de66a82f1c0",
+      "id": "6d0106225059f77de5c1fa0879861869a0839dba",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Philipp Schmid 解析 Agent Swarm 的四个核心组件与 /swarm 实践用法",
-      "url": "https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei",
-      "published_at": "2026-11-30T16:17:58Z",
-      "summary": "Philipp Schmid 长文解析 agent swarm 与传统 sub-agent 的区别：多个智能体并行围绕一个目标协作，而非单个编排器分发固定子任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ig40do47hlh31oipt4ok5z5ei",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:agent",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "ef7d09139d0a2fa5858caeae1a2bb03ab4871d91",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "GitHub Copilot code review 重建 Lite 与 Balanced 档位并推出新 Max 档",
-      "url": "https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
-      "published_at": "2026-11-30T17:30:00Z",
-      "summary": "GitHub Copilot code review 用多个独立互补的审查智能体重建了 Lite 和 Balanced 档位，并推出面向高风险 pull request 的 Max 档。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a2cu897elot1wbp3w267u0hgz",
+      "title": "实测数据称 Claude 5 分钟缓存 TTL 吃掉编码账单的 23%",
+      "url": "https://aihot.news/items/anylwn82d8d8m9dmmt9gvrjt9",
+      "published_at": "2026-12-01T00:00:00Z",
+      "summary": "基于 30 天（2026 年 10 月 24 日至 11 月 22 日）生产编码流量分析，23.1% 的 Claude 账单花在开发者停顿后重建已过期的提示词缓存，GPT 为 9.3%，差异源于默认 TTL（Claude 5 分钟、GPT 30 分钟）而非行为差异。 🔗 阅读原文 via AIHOT · https://aihot.news/items/anylwn82d8d8m9dmmt9gvrjt9",
       "relevance_score": 2,
       "relevance_reasons": [
-        "strong:智能体",
-        "weak:copilot",
+        "strong:claude",
+        "weak:开发者",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -312,11 +281,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1433,
-      "kept_count": 0,
+      "fetched_count": 1434,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 608,
-      "checked_at": "2026-12-01T13:29:33.924688Z"
+      "latency_ms": 431,
+      "checked_at": "2026-12-01T21:58:38.029517Z"
     },
     {
       "source_id": "openai-skills",
@@ -327,8 +296,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 311,
-      "checked_at": "2026-12-01T13:29:34.236062Z"
+      "latency_ms": 198,
+      "checked_at": "2026-12-01T21:58:38.228032Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -339,8 +308,8 @@
       "fetched_count": 290,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 254,
-      "checked_at": "2026-12-01T13:29:34.494599Z"
+      "latency_ms": 84,
+      "checked_at": "2026-12-01T21:58:38.315460Z"
     },
     {
       "source_id": "google-deepmind",
@@ -351,8 +320,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 259,
-      "checked_at": "2026-12-01T13:29:34.755230Z"
+      "latency_ms": 131,
+      "checked_at": "2026-12-01T21:58:38.447856Z"
     },
     {
       "source_id": "google-ai",
@@ -361,10 +330,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 207,
-      "checked_at": "2026-12-01T13:29:34.963656Z"
+      "latency_ms": 185,
+      "checked_at": "2026-12-01T21:58:38.633182Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -373,10 +342,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 922,
-      "kept_count": 1,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 335,
-      "checked_at": "2026-12-01T13:29:35.312524Z"
+      "latency_ms": 294,
+      "checked_at": "2026-12-01T21:58:38.937771Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -385,10 +354,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 331,
-      "checked_at": "2026-12-01T13:29:35.643923Z"
+      "latency_ms": 214,
+      "checked_at": "2026-12-01T21:58:39.151961Z"
     },
     {
       "source_id": "github-changelog",
@@ -397,10 +366,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 2,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 34,
-      "checked_at": "2026-12-01T13:29:35.678617Z"
+      "latency_ms": 35,
+      "checked_at": "2026-12-01T21:58:39.187512Z"
     },
     {
       "source_id": "aihot",
@@ -409,10 +378,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 4,
+      "kept_count": 6,
       "error": null,
-      "latency_ms": 4352,
-      "checked_at": "2026-12-01T13:29:40.032085Z"
+      "latency_ms": 1880,
+      "checked_at": "2026-12-01T21:58:41.069224Z"
     }
   ],
   "control_notes": {
