@@ -1,25 +1,29 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-11-30T21:33:55.251163Z",
+  "generated_at": "2026-12-01T04:25:40.980499Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 12,
+  "item_count": 11,
   "groups": {
     "official": {
       "group": "official",
       "count": 4,
       "top_sources": [
         [
-          "OpenAI News",
-          2
-        ],
-        [
           "Google AI Blog",
           1
         ],
         [
           "GitHub AI & ML",
+          1
+        ],
+        [
+          "OpenAI News",
+          1
+        ],
+        [
+          "Hugging Face Blog",
           1
         ]
       ],
@@ -37,10 +41,6 @@
           2
         ],
         [
-          "openai",
-          2
-        ],
-        [
           "api",
           1
         ],
@@ -50,6 +50,14 @@
         ],
         [
           "copilot",
+          1
+        ],
+        [
+          "openai",
+          1
+        ],
+        [
+          "hugging face",
           1
         ]
       ]
@@ -84,32 +92,40 @@
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 6,
+      "count": 5,
       "top_sources": [
         [
           "AI Hot",
-          6
+          5
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          6
-        ],
-        [
-          "agent",
-          3
+          5
         ],
         [
           "智能体",
           3
         ],
         [
-          "agents",
+          "agent",
           2
         ],
         [
           "gemini",
+          1
+        ],
+        [
+          "agents",
+          1
+        ],
+        [
+          "openai",
+          1
+        ],
+        [
+          "anthropic",
           1
         ],
         [
@@ -118,14 +134,6 @@
         ],
         [
           "多模态",
-          1
-        ],
-        [
-          "anthropic",
-          1
-        ],
-        [
-          "claude",
           1
         ],
         [
@@ -238,19 +246,19 @@
       "is_ai_related": true
     },
     {
-      "id": "7f9b6233f123f82eb1bfa8371afc86c8e2745e4b",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
+      "id": "ea64634a5f9781786a31298c9fdfa73f74bbd3a2",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
       "source_type": "official_rss",
       "source_group": "official",
       "source_weight": 5,
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future",
-      "published_at": "2026-11-30T00:00:00Z",
-      "summary": "OpenAI proposes a starting point for shared AI safety standards to help ensure people remain in control as AI becomes more capable.",
+      "title": "State of Open Source on Hugging Face: Fall 2026",
+      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
+      "published_at": "2026-11-30T22:15:02Z",
+      "summary": null,
       "relevance_score": 3,
       "relevance_reasons": [
-        "strong:openai",
+        "strong:hugging face",
         "source_prior:official_ai"
       ],
       "is_ai_related": true
@@ -275,20 +283,20 @@
       "is_ai_related": true
     },
     {
-      "id": "3763752752867450588567c7e018f91bde6f8276",
+      "id": "da14799be9eb29805d390e03c3b27626964d4704",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Cursor 桌面端更名为 Grok Build，品牌统一但保留 Cursor 标志",
-      "url": "https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
-      "published_at": "2026-11-30T18:30:22Z",
-      "summary": "Cursor 官方宣布将两个品牌统一为 Grok Build 名称，并保留 Cursor 标志。Cursor 桌面应用现更名为 Grok Build，终端中由 Grok Build TUI 运行 Cursor 的 agent harness；IDE、云端 agents 和第三方模型均照常工作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/m8c24apq027wraj5ahmyt15v7",
+      "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
+      "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
+      "published_at": "2026-11-30T22:45:15Z",
+      "summary": "在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
       "relevance_score": 3,
       "relevance_reasons": [
-        "strong:agent",
-        "strong:agents",
+        "strong:openai",
+        "strong:anthropic",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -332,25 +340,6 @@
       "is_ai_related": true
     },
     {
-      "id": "66e560b8406f4cc15950fa5894a9aaa50b361c49",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude projects 在 Team 和 Enterprise 套餐开启 beta",
-      "url": "https://aihot.news/items/plfyu8038vg1p0ghs9zbakkdu",
-      "published_at": "2026-11-30T00:00:00Z",
-      "summary": "Anthropic 将重新设计的 projects 体验以 beta 形式带到 Team 和 Enterprise 套餐。每个项目有一个 coordinator 主对话，Claude 会把请求拆分到独立线程并行运行，云端线程可借助项目记忆在合上电脑后继续工作；旧项目更名为 classic projects 仍可使用，升级为可选且仅创建者能操作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/plfyu8038vg1p0ghs9zbakkdu",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "ef7d09139d0a2fa5858caeae1a2bb03ab4871d91",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -378,10 +367,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1433,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 478,
-      "checked_at": "2026-11-30T21:33:50.382883Z"
+      "latency_ms": 426,
+      "checked_at": "2026-12-01T04:25:36.022877Z"
     },
     {
       "source_id": "openai-skills",
@@ -392,8 +381,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 280,
-      "checked_at": "2026-11-30T21:33:50.663037Z"
+      "latency_ms": 397,
+      "checked_at": "2026-12-01T04:25:36.420183Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -404,8 +393,8 @@
       "fetched_count": 290,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 115,
-      "checked_at": "2026-11-30T21:33:50.781493Z"
+      "latency_ms": 92,
+      "checked_at": "2026-12-01T04:25:36.516156Z"
     },
     {
       "source_id": "google-deepmind",
@@ -416,8 +405,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 240,
-      "checked_at": "2026-11-30T21:33:51.023378Z"
+      "latency_ms": 79,
+      "checked_at": "2026-12-01T04:25:36.596863Z"
     },
     {
       "source_id": "google-ai",
@@ -428,8 +417,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 245,
-      "checked_at": "2026-11-30T21:33:51.269539Z"
+      "latency_ms": 199,
+      "checked_at": "2026-12-01T04:25:36.796887Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -437,11 +426,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 921,
-      "kept_count": 0,
+      "fetched_count": 922,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 264,
-      "checked_at": "2026-11-30T21:33:51.542782Z"
+      "latency_ms": 221,
+      "checked_at": "2026-12-01T04:25:37.028018Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -452,8 +441,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 319,
-      "checked_at": "2026-11-30T21:33:51.862153Z"
+      "latency_ms": 416,
+      "checked_at": "2026-12-01T04:25:37.445244Z"
     },
     {
       "source_id": "github-changelog",
@@ -464,8 +453,8 @@
       "fetched_count": 10,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 31,
-      "checked_at": "2026-11-30T21:33:51.893997Z"
+      "latency_ms": 24,
+      "checked_at": "2026-12-01T04:25:37.470231Z"
     },
     {
       "source_id": "aihot",
@@ -474,10 +463,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 6,
+      "kept_count": 5,
       "error": null,
-      "latency_ms": 3350,
-      "checked_at": "2026-11-30T21:33:55.244837Z"
+      "latency_ms": 3501,
+      "checked_at": "2026-12-01T04:25:40.972673Z"
     }
   ],
   "control_notes": {
