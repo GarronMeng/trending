@@ -1,88 +1,76 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-01T21:58:41.077328Z",
+  "generated_at": "2026-12-02T03:18:05.164872Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 9,
+  "item_count": 6,
   "groups": {
     "aggregate": {
       "group": "aggregate",
-      "count": 6,
+      "count": 3,
       "top_sources": [
         [
           "AI Hot",
-          6
+          3
         ]
       ],
       "top_keywords": [
-        [
-          "aggregate_noise",
-          6
-        ],
         [
           "智能体",
           3
         ],
         [
-          "anthropic",
+          "aggregate_noise",
+          3
+        ],
+        [
+          "工作流",
           2
+        ],
+        [
+          "anthropic",
+          1
         ],
         [
           "claude",
-          2
-        ],
-        [
-          "开发者",
-          2
+          1
         ],
         [
           "workflow",
           1
         ],
         [
-          "工作流",
+          "开发者",
+          1
+        ],
+        [
+          "gemini",
           1
         ],
         [
           "deepmind",
-          1
-        ],
-        [
-          "llm",
-          1
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
           1
         ]
       ]
     },
     "official": {
       "group": "official",
-      "count": 3,
+      "count": 2,
       "top_sources": [
         [
-          "Hugging Face Blog",
-          2
+          "OpenAI News",
+          1
         ],
         [
-          "OpenAI News",
+          "Hugging Face Blog",
           1
         ]
       ],
       "top_keywords": [
         [
           "official_ai",
-          3
+          2
         ],
         [
           "openai",
@@ -91,10 +79,22 @@
         [
           "agent",
           1
-        ],
+        ]
+      ]
+    },
+    "developer": {
+      "group": "developer",
+      "count": 1,
+      "top_sources": [
         [
-          "hugging face",
+          "GitHub Changelog",
           1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "copilot",
+          2
         ]
       ]
     }
@@ -160,20 +160,40 @@
       "is_ai_related": true
     },
     {
-      "id": "ea64634a5f9781786a31298c9fdfa73f74bbd3a2",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
+      "id": "58db35e4c9e2f6469c469f88c22e3af117e0cecb",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Gemini 4 Hydrogen 登陆 Google Antigravity，面向付费用户开放",
+      "url": "https://aihot.news/items/ggc5pum8i0io0a3i00ym5ryh5",
+      "published_at": "2026-12-01T22:31:11Z",
+      "summary": "Google Antigravity 推出 Gemini 4 Hydrogen，面向 Pro、Ultra 和企业等付费用户提供日常编码与智能体工作流能力。该模型在 Artificial Analysis Intelligence Index 得分 51（最高设置达 54，超过 Argon 的 50），Terminal-Bench 4.1 得分 57%，是 3.8 Flash 18.2% 的三倍以上，官方还演示了用它维护代码库的用法。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ggc5pum8i0io0a3i00ym5ryh5",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:智能体",
+        "weak:工作流",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "145c7a7f2b0b4765f1eb7edec360477492913aeb",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
       "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "State of Open Source on Hugging Face: Fall 2026",
-      "url": "https://huggingface.co/blog/huggingface/state-of-os-hf-fall-2026",
-      "published_at": "2026-11-30T22:15:02Z",
-      "summary": null,
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Targeted organization model rules are closing down",
+      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
+      "published_at": "2026-12-01T22:10:45Z",
+      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog .",
       "relevance_score": 3,
       "relevance_reasons": [
-        "strong:hugging face",
-        "source_prior:official_ai"
+        "weak:copilot",
+        "source:copilot"
       ],
       "is_ai_related": true
     },
@@ -195,83 +215,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "1077d2640b0b020ec46d4cbaf540893e3f08d5e2",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "vLLM 实现 Amazon Ergo 1.1T MoE 模型 Day-0 支持",
-      "url": "https://aihot.news/items/rdf82dxfo1nj2xv8805sbia3f",
-      "published_at": "2026-12-01T00:00:00Z",
-      "summary": "vLLM 与 Amazon Frontier Model Research 合作，为 Amazon Ergo 提供发布当日支持。Ergo 是 1.1T 总参数（55B 激活）的稀疏 MoE 模型，64 层、256 个非门控 ReLU² 专家、262K 词表、1M token 上下文窗口，面向长程推理和智能体编码。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rdf82dxfo1nj2xv8805sbia3f",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:llm",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "2f8383b978f97cd9470ccaa40659b5754887563c",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenRouter 实测如何降低 AI Agent 的 token 用量",
-      "url": "https://aihot.news/items/znhd2p3gkcwkj15qljf9115wx",
-      "published_at": "2026-12-01T00:00:00Z",
-      "summary": "OpenRouter 在其 API 上重放一个 40 步、约 260K token 的编码 agent 会话，在六种上下文设置下实测 token、缓存命中、成本与准确率。 🔗 阅读原文 via AIHOT · https://aihot.news/items/znhd2p3gkcwkj15qljf9115wx",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:agent",
-        "weak:api",
-        "weak:API",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "da14799be9eb29805d390e03c3b27626964d4704",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "继 Anthropic 之后，OpenAI 奥尔特曼与布罗克曼呼吁为超级智能设动态上限",
-      "url": "https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
-      "published_at": "2026-11-30T22:45:15Z",
-      "summary": "在 Dario Amodei 提出前沿 AI 发展节奏立法方案数小时后，OpenAI 的 Sam Altman 与 Greg Brockman 发布基调相近的博客，提议针对超级智能设置动态智能上限，并要求企业按能力阈值证明安全保障。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e8bxffb0wu0rlxllo1g0army2",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:anthropic",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "6d0106225059f77de5c1fa0879861869a0839dba",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "实测数据称 Claude 5 分钟缓存 TTL 吃掉编码账单的 23%",
-      "url": "https://aihot.news/items/anylwn82d8d8m9dmmt9gvrjt9",
-      "published_at": "2026-12-01T00:00:00Z",
-      "summary": "基于 30 天（2026 年 10 月 24 日至 11 月 22 日）生产编码流量分析，23.1% 的 Claude 账单花在开发者停顿后重建已过期的提示词缓存，GPT 为 9.3%，差异源于默认 TTL（Claude 5 分钟、GPT 30 分钟）而非行为差异。 🔗 阅读原文 via AIHOT · https://aihot.news/items/anylwn82d8d8m9dmmt9gvrjt9",
-      "relevance_score": 2,
-      "relevance_reasons": [
-        "strong:claude",
-        "weak:开发者",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -284,8 +227,8 @@
       "fetched_count": 1434,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 431,
-      "checked_at": "2026-12-01T21:58:38.029517Z"
+      "latency_ms": 573,
+      "checked_at": "2026-12-02T03:18:01.847658Z"
     },
     {
       "source_id": "openai-skills",
@@ -296,8 +239,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 198,
-      "checked_at": "2026-12-01T21:58:38.228032Z"
+      "latency_ms": 213,
+      "checked_at": "2026-12-02T03:18:02.061614Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -308,8 +251,8 @@
       "fetched_count": 290,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 84,
-      "checked_at": "2026-12-01T21:58:38.315460Z"
+      "latency_ms": 114,
+      "checked_at": "2026-12-02T03:18:02.180013Z"
     },
     {
       "source_id": "google-deepmind",
@@ -320,8 +263,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 131,
-      "checked_at": "2026-12-01T21:58:38.447856Z"
+      "latency_ms": 156,
+      "checked_at": "2026-12-02T03:18:02.337669Z"
     },
     {
       "source_id": "google-ai",
@@ -332,8 +275,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 185,
-      "checked_at": "2026-12-01T21:58:38.633182Z"
+      "latency_ms": 184,
+      "checked_at": "2026-12-02T03:18:02.522465Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -342,10 +285,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 922,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 294,
-      "checked_at": "2026-12-01T21:58:38.937771Z"
+      "latency_ms": 288,
+      "checked_at": "2026-12-02T03:18:02.824699Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -356,8 +299,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 214,
-      "checked_at": "2026-12-01T21:58:39.151961Z"
+      "latency_ms": 253,
+      "checked_at": "2026-12-02T03:18:03.078007Z"
     },
     {
       "source_id": "github-changelog",
@@ -366,10 +309,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 35,
-      "checked_at": "2026-12-01T21:58:39.187512Z"
+      "latency_ms": 34,
+      "checked_at": "2026-12-02T03:18:03.113313Z"
     },
     {
       "source_id": "aihot",
@@ -378,10 +321,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 6,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 1880,
-      "checked_at": "2026-12-01T21:58:41.069224Z"
+      "latency_ms": 2040,
+      "checked_at": "2026-12-02T03:18:05.154495Z"
     }
   ],
   "control_notes": {
