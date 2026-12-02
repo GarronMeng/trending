@@ -1,65 +1,21 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-02T12:14:25.686103Z",
+  "generated_at": "2026-12-02T19:33:12.475091Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 5,
+  "item_count": 11,
   "groups": {
-    "aggregate": {
-      "group": "aggregate",
-      "count": 2,
-      "top_sources": [
-        [
-          "AI Hot",
-          2
-        ]
-      ],
-      "top_keywords": [
-        [
-          "智能体",
-          2
-        ],
-        [
-          "aggregate_noise",
-          2
-        ],
-        [
-          "anthropic",
-          1
-        ],
-        [
-          "claude",
-          1
-        ],
-        [
-          "workflow",
-          1
-        ],
-        [
-          "开发者",
-          1
-        ],
-        [
-          "工作流",
-          1
-        ],
-        [
-          "deepmind",
-          1
-        ]
-      ]
-    },
     "official": {
       "group": "official",
       "count": 2,
       "top_sources": [
         [
-          "OpenAI News",
+          "Hugging Face Blog",
           1
         ],
         [
-          "Hugging Face Blog",
+          "OpenAI News",
           1
         ]
       ],
@@ -69,89 +25,193 @@
           2
         ],
         [
-          "openai",
+          "agent",
+          1
+        ],
+        [
+          "agents",
+          1
+        ],
+        [
+          "chatgpt",
+          1
+        ]
+      ]
+    },
+    "aggregate": {
+      "group": "aggregate",
+      "count": 5,
+      "top_sources": [
+        [
+          "AI Hot",
+          5
+        ]
+      ],
+      "top_keywords": [
+        [
+          "aggregate_noise",
+          5
+        ],
+        [
+          "claude",
+          2
+        ],
+        [
+          "chatgpt",
+          2
+        ],
+        [
+          "anthropic",
+          2
+        ],
+        [
+          "开发者",
+          2
+        ],
+        [
+          "llm",
           1
         ],
         [
           "agent",
+          1
+        ],
+        [
+          "openai",
+          1
+        ],
+        [
+          "gemini",
           1
         ]
       ]
     },
     "developer": {
       "group": "developer",
-      "count": 1,
+      "count": 4,
       "top_sources": [
         [
           "GitHub Changelog",
-          1
+          4
         ]
       ],
       "top_keywords": [
         [
           "copilot",
           2
+        ],
+        [
+          "api",
+          2
+        ],
+        [
+          "API",
+          2
+        ],
+        [
+          "workflow",
+          1
+        ],
+        [
+          "actions",
+          1
         ]
       ]
     }
   },
   "items": [
     {
-      "id": "1166b4f93a347776b3f779b76bff9da422a91df4",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 介绍 Claude Code 动态工作流：一句话让子智能体团队跑任务",
-      "url": "https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
-      "published_at": "2026-12-01T16:17:17Z",
-      "summary": "Anthropic 开发者关系员工 Ado Kukic 发布 Advent of Claude 2026 Day 1 内容，演示 Claude Code 的动态工作流。说一句 use a workflow，Claude 会编写一个脚本来运行整组子智能体，循环和结果都在代码中，上下文只会看到最终答案。 🔗 阅读原文 via AIHOT · https://aihot.news/items/c9nzfjb17ij3wgah6fnb4go8y",
-      "relevance_score": 8,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "strong:智能体",
-        "weak:workflow",
-        "weak:开发者",
-        "weak:工作流",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "0db499cd60e0135962d5b88496a9b3ec91266ea0",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "OpenAI and AWS expand partnership at re:Invent",
-      "url": "https://openai.com/index/openai-aws-reinvent-2026",
-      "published_at": "2026-12-01T16:30:00Z",
-      "summary": "OpenAI and AWS are expanding their partnership to help enterprises strengthen cyber defenses and bring AI into production.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "cea56a563116bc556cdb8d8c504586e2c5e0fc55",
+      "id": "aae326cb788e48c1f78013f7b05bd4b17cc9af9e",
       "source_id": "huggingface-blog",
       "source_name": "Hugging Face Blog",
       "source_type": "official_rss",
       "source_group": "official",
       "source_weight": 5,
-      "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
-      "url": "https://huggingface.co/blog/allenai/dr-tulu2",
-      "published_at": "2026-12-01T15:56:55Z",
+      "title": "Introducing MolmoWeb 2: Advancing open visual web agents with reinforcement learning",
+      "url": "https://huggingface.co/blog/allenai/molmoweb2",
+      "published_at": "2026-12-02T15:59:23Z",
       "summary": null,
-      "relevance_score": 3,
+      "relevance_score": 5,
       "relevance_reasons": [
         "strong:agent",
+        "strong:agents",
         "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "4f0a0f0d6a884a74f6d31b3ebea43216ba6a4f88",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Bringing dots to more people in ChatGPT",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
+      "published_at": "2026-12-02T00:00:00Z",
+      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:chatgpt",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "8349e10f8aec13b895b6645663dd2b5204c00965",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "CMU 发布 Safety Nudges 浏览器扩展，在聊天机器人对话中实时提示安全风险",
+      "url": "https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+      "published_at": "2026-12-02T19:12:47Z",
+      "summary": "CMU 团队开发 Safety Nudges 浏览器扩展，由另一个模型供应商的 LLM 审查 ChatGPT 和 Claude 对话，按 14 类问题（如过度自信、幻觉、谄媚、拟人化语言）给出可解释的安全提示。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qic7e801g4tes4ut069vhgixi",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:claude",
+        "strong:chatgpt",
+        "strong:llm",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "16f428ed2dbd1c056c981bd5d20d4edc69cfc2a2",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude Code 技能技巧：用 !`gh pr diff` 让技能加载时先跑 shell 命令",
+      "url": "https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+      "published_at": "2026-12-02T16:17:36Z",
+      "summary": "Anthropic 开发者关系的 Ado 在 Advent of Claude 2026 第二天介绍 Claude Code 的一个技巧，技能可以在 Claude 读取前先运行 shell 命令。在 SKILL.md 中写入 !`gh pr diff`，技能加载时真实 diff 就已就位，省去一轮'让我看看 diff'的等待。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qd7mnkuakqnuyvjawt4rmk183",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "weak:开发者",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "9e67b5317253c47878be1cd8b5c5bde1b0972569",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "pull_request_target enforcement begins December 2",
+      "url": "https://blog.github.com/changelog/2026-12-02-github-actions-will-block-pull-request-target-by-default-in-affected-public-repo",
+      "published_at": "2026-12-02T13:44:10Z",
+      "summary": "Starting Wednesday, December 2, 2026, GitHub Actions will block pull_request_target workflows by default in affected public repositories unless an applicable GitHub Actions event policy explicitly al… The post pull_request_target enforcement begins December 2 appeared first on The GitHub Blog .",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "weak:workflow",
+        "source:actions"
       ],
       "is_ai_related": true
     },
@@ -174,20 +234,94 @@
       "is_ai_related": true
     },
     {
-      "id": "df3d6c37a01cbeed36a19fa24067245a4077cf0c",
+      "id": "70a7960184dc03018a00dcfaf76b1ff79b43129d",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Per-model token breakdown in the AI usage REST API",
+      "url": "https://blog.github.com/changelog/2026-12-02-per-model-token-breakdown-in-the-ai-usage-rest-api",
+      "published_at": "2026-12-02T18:22:05Z",
+      "summary": "You can now get a per-model breakdown of the tokens behind your AI credits from the GitHub REST API. The following AI credit usage endpoints return token counts: The post Per-model token breakdown in the AI usage REST API appeared first on The GitHub Blog .",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "weak:api",
+        "weak:API"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "b29a04fde3e1d1ef3d807f80f1701511c91b2670",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Google Antigravity 发布 Dataset Curator 和 Citation Checker 科学文献定制功能",
-      "url": "https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x",
-      "published_at": "2026-12-01T16:58:29Z",
-      "summary": "Google DeepMind 在其智能体科学工作台 Antigravity 中推出 Scientific Literature 插件的两项新定制功能，可直接从 Customizations Marketplace 安装。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sdzv6ui1axqbuec03uoki9k8x",
+      "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+      "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+      "published_at": "2026-12-02T17:57:06Z",
+      "summary": "Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
       "relevance_score": 3,
       "relevance_reasons": [
-        "strong:deepmind",
-        "strong:智能体",
+        "strong:anthropic",
+        "strong:agent",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "ea36be54e0ffb90e61da1830e434d316cfa67ab7",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Billing usage report API limited to the past 24 months",
+      "url": "https://blog.github.com/changelog/2026-12-02-billing-usage-report-api-limited-to-the-past-24-months",
+      "published_at": "2026-12-02T16:31:54Z",
+      "summary": "Starting January 1, 2027, the Get billing usage report REST API endpoints return only data from the past 24 months. This matches the retention of the other billing usage report endpoints, such as the… The post Billing usage report API limited to the past 24 months appeared first on The GitHub Blog .",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "weak:api",
+        "weak:API"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "f00ead0f7b07ee2e4988a143f8b64ddc712e2444",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+      "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+      "published_at": "2026-12-02T00:00:00Z",
+      "summary": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "f27f529fdd4f97d214a0f6ada2b8b794b5be091d",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+      "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+      "published_at": "2026-12-02T17:16:00Z",
+      "summary": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "strong:gemini",
+        "weak:开发者",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -200,11 +334,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1434,
+      "fetched_count": 1435,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 512,
-      "checked_at": "2026-12-02T12:14:21.002995Z"
+      "latency_ms": 416,
+      "checked_at": "2026-12-02T19:33:09.398319Z"
     },
     {
       "source_id": "openai-skills",
@@ -215,8 +349,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 301,
-      "checked_at": "2026-12-02T12:14:21.304773Z"
+      "latency_ms": 237,
+      "checked_at": "2026-12-02T19:33:09.635607Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -227,8 +361,8 @@
       "fetched_count": 290,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 134,
-      "checked_at": "2026-12-02T12:14:21.442259Z"
+      "latency_ms": 86,
+      "checked_at": "2026-12-02T19:33:09.724737Z"
     },
     {
       "source_id": "google-deepmind",
@@ -239,8 +373,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 275,
-      "checked_at": "2026-12-02T12:14:21.719127Z"
+      "latency_ms": 191,
+      "checked_at": "2026-12-02T19:33:09.917655Z"
     },
     {
       "source_id": "google-ai",
@@ -251,8 +385,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 207,
-      "checked_at": "2026-12-02T12:14:21.926996Z"
+      "latency_ms": 193,
+      "checked_at": "2026-12-02T19:33:10.111291Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -260,11 +394,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 922,
+      "fetched_count": 923,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 292,
-      "checked_at": "2026-12-02T12:14:22.230445Z"
+      "latency_ms": 309,
+      "checked_at": "2026-12-02T19:33:10.431000Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -275,8 +409,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 244,
-      "checked_at": "2026-12-02T12:14:22.474699Z"
+      "latency_ms": 181,
+      "checked_at": "2026-12-02T19:33:10.612509Z"
     },
     {
       "source_id": "github-changelog",
@@ -285,10 +419,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 4,
       "error": null,
-      "latency_ms": 44,
-      "checked_at": "2026-12-02T12:14:22.519134Z"
+      "latency_ms": 33,
+      "checked_at": "2026-12-02T19:33:10.646219Z"
     },
     {
       "source_id": "aihot",
@@ -297,10 +431,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 2,
+      "kept_count": 5,
       "error": null,
-      "latency_ms": 3158,
-      "checked_at": "2026-12-02T12:14:25.678376Z"
+      "latency_ms": 1819,
+      "checked_at": "2026-12-02T19:33:12.466614Z"
     }
   ],
   "control_notes": {
