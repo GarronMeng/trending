@@ -1,21 +1,21 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-02T19:33:12.475091Z",
+  "generated_at": "2026-12-03T03:11:10.932125Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 11,
+  "item_count": 9,
   "groups": {
     "official": {
       "group": "official",
       "count": 2,
       "top_sources": [
         [
-          "Hugging Face Blog",
+          "OpenAI News",
           1
         ],
         [
-          "OpenAI News",
+          "Hugging Face Blog",
           1
         ]
       ],
@@ -25,39 +25,39 @@
           2
         ],
         [
+          "openai",
+          1
+        ],
+        [
+          "reasoning model",
+          1
+        ],
+        [
           "agent",
           1
         ],
         [
           "agents",
           1
-        ],
-        [
-          "chatgpt",
-          1
         ]
       ]
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 5,
+      "count": 4,
       "top_sources": [
         [
           "AI Hot",
-          5
+          4
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          5
+          4
         ],
         [
           "claude",
-          2
-        ],
-        [
-          "chatgpt",
           2
         ],
         [
@@ -69,15 +69,15 @@
           2
         ],
         [
+          "chatgpt",
+          1
+        ],
+        [
           "llm",
           1
         ],
         [
           "agent",
-          1
-        ],
-        [
-          "openai",
           1
         ],
         [
@@ -88,18 +88,14 @@
     },
     "developer": {
       "group": "developer",
-      "count": 4,
+      "count": 3,
       "top_sources": [
         [
           "GitHub Changelog",
-          4
+          3
         ]
       ],
       "top_keywords": [
-        [
-          "copilot",
-          2
-        ],
         [
           "api",
           2
@@ -121,6 +117,25 @@
   },
   "items": [
     {
+      "id": "ec12e5e0e5d0a1d596cb32aeb92fc668fad693a1",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "The demand for frontier intelligence",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence",
+      "published_at": "2026-12-02T20:00:00Z",
+      "summary": "OpenAI Economic Research examines how business use of frontier reasoning models is growing and how usage varies across roles and capabilities.",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:reasoning model",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "aae326cb788e48c1f78013f7b05bd4b17cc9af9e",
       "source_id": "huggingface-blog",
       "source_name": "Hugging Face Blog",
@@ -135,24 +150,6 @@
       "relevance_reasons": [
         "strong:agent",
         "strong:agents",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "4f0a0f0d6a884a74f6d31b3ebea43216ba6a4f88",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Bringing dots to more people in ChatGPT",
-      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt",
-      "published_at": "2026-12-02T00:00:00Z",
-      "summary": "Dots are now available with ChatGPT Plus worldwide. Get a proactive assistant that handles everyday tasks, works across your apps, and helps at home and at work.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:chatgpt",
         "source_prior:official_ai"
       ],
       "is_ai_related": true
@@ -216,24 +213,6 @@
       "is_ai_related": true
     },
     {
-      "id": "145c7a7f2b0b4765f1eb7edec360477492913aeb",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Targeted organization model rules are closing down",
-      "url": "https://blog.github.com/changelog/2026-12-01-deprecation-of-org-model-targeting-rules-preview",
-      "published_at": "2026-12-01T22:10:45Z",
-      "summary": "We are closing down the preview of targeted organization model rules for Copilot Business and Copilot Enterprise on github.com and GHE.com. Support for Copilot targeted model rules ends on January 12… The post Targeted organization model rules are closing down appeared first on The GitHub Blog .",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "70a7960184dc03018a00dcfaf76b1ff79b43129d",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -289,25 +268,6 @@
       "is_ai_related": true
     },
     {
-      "id": "f00ead0f7b07ee2e4988a143f8b64ddc712e2444",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
-      "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
-      "published_at": "2026-12-02T00:00:00Z",
-      "summary": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:chatgpt",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "f27f529fdd4f97d214a0f6ada2b8b794b5be091d",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -334,11 +294,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1435,
+      "fetched_count": 1440,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 416,
-      "checked_at": "2026-12-02T19:33:09.398319Z"
+      "latency_ms": 668,
+      "checked_at": "2026-12-03T03:11:07.544751Z"
     },
     {
       "source_id": "openai-skills",
@@ -349,8 +309,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 237,
-      "checked_at": "2026-12-02T19:33:09.635607Z"
+      "latency_ms": 206,
+      "checked_at": "2026-12-03T03:11:07.751364Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -361,8 +321,8 @@
       "fetched_count": 290,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 86,
-      "checked_at": "2026-12-02T19:33:09.724737Z"
+      "latency_ms": 121,
+      "checked_at": "2026-12-03T03:11:07.876599Z"
     },
     {
       "source_id": "google-deepmind",
@@ -373,8 +333,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 191,
-      "checked_at": "2026-12-02T19:33:09.917655Z"
+      "latency_ms": 119,
+      "checked_at": "2026-12-03T03:11:07.997331Z"
     },
     {
       "source_id": "google-ai",
@@ -385,8 +345,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 193,
-      "checked_at": "2026-12-02T19:33:10.111291Z"
+      "latency_ms": 205,
+      "checked_at": "2026-12-03T03:11:08.203192Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -394,11 +354,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 923,
+      "fetched_count": 924,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 309,
-      "checked_at": "2026-12-02T19:33:10.431000Z"
+      "latency_ms": 270,
+      "checked_at": "2026-12-03T03:11:08.486559Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -409,8 +369,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 181,
-      "checked_at": "2026-12-02T19:33:10.612509Z"
+      "latency_ms": 188,
+      "checked_at": "2026-12-03T03:11:08.675722Z"
     },
     {
       "source_id": "github-changelog",
@@ -419,10 +379,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 4,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 33,
-      "checked_at": "2026-12-02T19:33:10.646219Z"
+      "latency_ms": 36,
+      "checked_at": "2026-12-03T03:11:08.712898Z"
     },
     {
       "source_id": "aihot",
@@ -431,10 +391,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 5,
+      "kept_count": 4,
       "error": null,
-      "latency_ms": 1819,
-      "checked_at": "2026-12-02T19:33:12.466614Z"
+      "latency_ms": 2209,
+      "checked_at": "2026-12-03T03:11:10.923784Z"
     }
   ],
   "control_notes": {
