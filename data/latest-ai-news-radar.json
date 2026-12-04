@@ -1,51 +1,11 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-04T17:13:23.426380Z",
+  "generated_at": "2026-12-04T21:48:31.696923Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 14,
+  "item_count": 13,
   "groups": {
-    "official": {
-      "group": "official",
-      "count": 2,
-      "top_sources": [
-        [
-          "Google AI Blog",
-          1
-        ],
-        [
-          "OpenAI News",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "official_ai",
-          2
-        ],
-        [
-          "gemini",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "tool",
-          1
-        ],
-        [
-          "API",
-          1
-        ],
-        [
-          "chatgpt",
-          1
-        ]
-      ]
-    },
     "developer": {
       "group": "developer",
       "count": 3,
@@ -69,7 +29,27 @@
           1
         ],
         [
-          "mcp",
+          "changelog",
+          1
+        ]
+      ]
+    },
+    "official": {
+      "group": "official",
+      "count": 1,
+      "top_sources": [
+        [
+          "OpenAI News",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "chatgpt",
+          1
+        ],
+        [
+          "official_ai",
           1
         ]
       ]
@@ -89,27 +69,31 @@
           9
         ],
         [
-          "智能体",
-          5
-        ],
-        [
-          "agent",
+          "claude",
           4
         ],
         [
-          "claude",
+          "智能体",
+          4
+        ],
+        [
+          "agent",
+          3
+        ],
+        [
+          "评测",
           2
         ],
         [
-          "多模态",
-          2
-        ],
-        [
-          "agents",
+          "copilot",
           1
         ],
         [
-          "推理模型",
+          "anthropic",
+          1
+        ],
+        [
+          "开发者",
           1
         ],
         [
@@ -127,36 +111,11 @@
         [
           "hugging face",
           1
-        ],
-        [
-          "llm",
-          1
         ]
       ]
     }
   },
   "items": [
-    {
-      "id": "8d2bf975c8c687190f6a442b7f25d18196a0e02b",
-      "source_id": "google-ai",
-      "source_name": "Google AI Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Introducing mid-conversation instructions in the Gemini API",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates",
-      "published_at": "2026-12-03T18:00:00Z",
-      "summary": "Mid-conversation instruction and tool changes preview",
-      "relevance_score": 6,
-      "relevance_reasons": [
-        "strong:gemini",
-        "weak:api",
-        "weak:tool",
-        "weak:API",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
     {
       "id": "d8f9ed88c2e5e9a4bf9240cc125f3b73807341a4",
       "source_id": "github-changelog",
@@ -196,21 +155,42 @@
       "is_ai_related": true
     },
     {
-      "id": "1e0176305f6f6407e214d0d8d5c96f9ee834eabc",
+      "id": "26b0406d91d4ec00d6a4cd0a5db561394044125d",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
       "source_type": "official_rss",
       "source_group": "developer",
       "source_weight": 3,
-      "title": "Connect Azure DevOps, Trello, Cypress, and more to Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-03-connect-azure-devops-trello-cypress-and-more-to-copilot",
-      "published_at": "2026-12-03T20:05:47Z",
-      "summary": "You can now connect 17 more services to GitHub Copilot using connectors, which are GitHub-verified MCP servers. The new connectors are available in public preview and join more than 30 services you c… The post Connect Azure DevOps, Trello, Cypress, and more to Copilot appeared first on The GitHub Blog .",
-      "relevance_score": 5,
+      "title": "GitHub Copilot in VS Code, November 2026 releases",
+      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
+      "published_at": "2026-12-04T20:53:47Z",
+      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
+      "relevance_score": 4,
       "relevance_reasons": [
-        "strong:mcp",
+        "weak:changelog",
         "weak:copilot",
         "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "6030082132be2388dfa9b1e86a9a328404c99ece",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
+      "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+      "published_at": "2026-12-04T18:04:24Z",
+      "summary": "Satya Nadella 宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数，在受测编码智能体中质量最高，单任务成本最多低 67%。引用的评测显示其在 Claude Code CLI 中得分 60、每任务成本 $4.13，Token 用量 7.7M 约为 Claude Opus 5.5（max）15.9M 的一半，并通过多模型家族编排请求。 🔗 阅读原文 via AIHOT · https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:claude",
+        "strong:智能体",
+        "weak:copilot",
+        "weak:评测",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -235,41 +215,21 @@
       "is_ai_related": true
     },
     {
-      "id": "7879c4ff402672fe08a361108efe27fded63af16",
+      "id": "a9486ff8b0e81abf32a9023a271c9bf8e0123ff0",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Grok Bot 工程负责人分享仓库智能体文本审计提示词",
-      "url": "https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
-      "published_at": "2026-12-03T21:01:34Z",
-      "summary": "Lauren Tan 分享一个可复用提示词，用于审计仓库中面向智能体的非结构化文本（AGENTS.md、skills、cursor rules 等），将其尽可能替换为可执行代码、类型、lint 和测试。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f6a8lbw8efzb36x3cnqzbpvz5",
-      "relevance_score": 5,
+      "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
+      "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+      "published_at": "2026-12-04T19:04:15Z",
+      "summary": "Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
+      "relevance_score": 4,
       "relevance_reasons": [
-        "strong:agent",
-        "strong:agents",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "1520b439021897fdfb60de4730a2166920ea1be7",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "MiniMax M4 上线 OpenRouter 并支持视频输入",
-      "url": "https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
-      "published_at": "2026-12-03T20:29:12Z",
-      "summary": "MiniMax 官方宣布 MiniMax M4 已上线 OpenRouter，并支持视频输入。作者补充说明视觉编码器每次对最多八帧采样帧做 cross-frame attention。引用的 OpenRouter 内容称该模型为旗舰开源权重多模态推理模型，总参数 2.74T、激活 66B，支持文本、图像和视频输入，上下文 1M，面向复杂软件工程、长程任务、computer use 和专业知识工作等智能体场景。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sa7x3ajy0luf53t3idq928zru",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:智能体",
-        "strong:多模态",
-        "strong:推理模型",
+        "strong:anthropic",
+        "strong:claude",
+        "weak:开发者",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -418,8 +378,8 @@
       "fetched_count": 1445,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 667,
-      "checked_at": "2026-12-04T17:13:14.834558Z"
+      "latency_ms": 440,
+      "checked_at": "2026-12-04T21:48:26.599973Z"
     },
     {
       "source_id": "openai-skills",
@@ -430,8 +390,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 515,
-      "checked_at": "2026-12-04T17:13:15.350102Z"
+      "latency_ms": 281,
+      "checked_at": "2026-12-04T21:48:26.881455Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -442,8 +402,8 @@
       "fetched_count": 291,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 388,
-      "checked_at": "2026-12-04T17:13:15.742827Z"
+      "latency_ms": 96,
+      "checked_at": "2026-12-04T21:48:26.980882Z"
     },
     {
       "source_id": "google-deepmind",
@@ -454,8 +414,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 553,
-      "checked_at": "2026-12-04T17:13:16.297866Z"
+      "latency_ms": 271,
+      "checked_at": "2026-12-04T21:48:27.253195Z"
     },
     {
       "source_id": "google-ai",
@@ -464,10 +424,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 474,
-      "checked_at": "2026-12-04T17:13:16.773143Z"
+      "latency_ms": 291,
+      "checked_at": "2026-12-04T21:48:27.544958Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -478,8 +438,8 @@
       "fetched_count": 928,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 473,
-      "checked_at": "2026-12-04T17:13:17.260615Z"
+      "latency_ms": 246,
+      "checked_at": "2026-12-04T21:48:27.801577Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -490,8 +450,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 647,
-      "checked_at": "2026-12-04T17:13:17.908692Z"
+      "latency_ms": 215,
+      "checked_at": "2026-12-04T21:48:28.017322Z"
     },
     {
       "source_id": "github-changelog",
@@ -502,8 +462,8 @@
       "fetched_count": 10,
       "kept_count": 3,
       "error": null,
-      "latency_ms": 134,
-      "checked_at": "2026-12-04T17:13:18.044073Z"
+      "latency_ms": 44,
+      "checked_at": "2026-12-04T21:48:28.061842Z"
     },
     {
       "source_id": "aihot",
@@ -514,8 +474,8 @@
       "fetched_count": 50,
       "kept_count": 9,
       "error": null,
-      "latency_ms": 5371,
-      "checked_at": "2026-12-04T17:13:23.416569Z"
+      "latency_ms": 3625,
+      "checked_at": "2026-12-04T21:48:31.688616Z"
     }
   ],
   "control_notes": {
