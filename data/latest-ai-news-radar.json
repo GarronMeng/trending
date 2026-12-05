@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-05T15:51:09.146213Z",
+  "generated_at": "2026-12-05T17:22:26.844551Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 8,
+  "item_count": 5,
   "groups": {
     "developer": {
       "group": "developer",
@@ -34,47 +34,27 @@
         ]
       ]
     },
-    "official": {
-      "group": "official",
-      "count": 1,
-      "top_sources": [
-        [
-          "OpenAI News",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "chatgpt",
-          1
-        ],
-        [
-          "official_ai",
-          1
-        ]
-      ]
-    },
     "aggregate": {
       "group": "aggregate",
-      "count": 5,
+      "count": 3,
       "top_sources": [
         [
           "AI Hot",
-          5
+          3
         ]
       ],
       "top_keywords": [
-        [
-          "aggregate_noise",
-          5
-        ],
         [
           "claude",
           3
         ],
         [
+          "aggregate_noise",
+          3
+        ],
+        [
           "智能体",
-          2
+          1
         ],
         [
           "copilot",
@@ -99,18 +79,6 @@
         [
           "开发者",
           1
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "工作流",
-          1
-        ],
-        [
-          "openai",
-          1
         ]
       ]
     }
@@ -133,24 +101,6 @@
         "weak:copilot",
         "weak:API",
         "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "a674fcc74ea543181a52b753929fdbca870a39ac",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "published_at": "2026-12-04T16:00:00Z",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:chatgpt",
-        "source_prior:official_ai"
       ],
       "is_ai_related": true
     },
@@ -233,45 +183,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "95ad08e9628c2317bc7d230cc1368e6cf7b1c782",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
-      "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-      "published_at": "2026-12-04T16:35:14Z",
-      "summary": "Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "strong:agent",
-        "strong:智能体",
-        "weak:工作流",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "03b15a408e1fae617e903da5854737924d6c1a9c",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenAI 与加州政府达成合作，为州和地方政府员工提供 ChatGPT Enterprise",
-      "url": "https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-      "published_at": "2026-12-04T16:00:00Z",
-      "summary": "OpenAI for Government 宣布与加州州政府达成全州协议，向州和地方政府的约 4000 万居民服务机构开放 AI 工具。符合条件的机构可免每用户月度平台费使用 ChatGPT Enterprise，用量享 50% 折扣，无最低席位数或消费承诺，接入需通过加州的 OpenAI 清单提交 Form 20A；该合作属于 OneGov 2.0 计划的一部分。 🔗 阅读原文 via AIHOT · https://aihot.news/items/o8y09hlmr0s8g7j8bce9lnqhg",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:chatgpt",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -282,10 +193,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1446,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 410,
-      "checked_at": "2026-12-05T15:51:06.215988Z"
+      "latency_ms": 346,
+      "checked_at": "2026-12-05T17:22:25.173869Z"
     },
     {
       "source_id": "openai-skills",
@@ -296,8 +207,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 213,
-      "checked_at": "2026-12-05T15:51:06.429962Z"
+      "latency_ms": 171,
+      "checked_at": "2026-12-05T17:22:25.345781Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -308,8 +219,8 @@
       "fetched_count": 291,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 85,
-      "checked_at": "2026-12-05T15:51:06.518069Z"
+      "latency_ms": 72,
+      "checked_at": "2026-12-05T17:22:25.420735Z"
     },
     {
       "source_id": "google-deepmind",
@@ -320,8 +231,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 165,
-      "checked_at": "2026-12-05T15:51:06.684386Z"
+      "latency_ms": 116,
+      "checked_at": "2026-12-05T17:22:25.538227Z"
     },
     {
       "source_id": "google-ai",
@@ -332,8 +243,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 107,
-      "checked_at": "2026-12-05T15:51:06.792319Z"
+      "latency_ms": 128,
+      "checked_at": "2026-12-05T17:22:25.666875Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -344,8 +255,8 @@
       "fetched_count": 928,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 192,
-      "checked_at": "2026-12-05T15:51:06.994415Z"
+      "latency_ms": 216,
+      "checked_at": "2026-12-05T17:22:25.891350Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -356,8 +267,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 196,
-      "checked_at": "2026-12-05T15:51:07.191198Z"
+      "latency_ms": 110,
+      "checked_at": "2026-12-05T17:22:26.002342Z"
     },
     {
       "source_id": "github-changelog",
@@ -368,8 +279,8 @@
       "fetched_count": 10,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 31,
-      "checked_at": "2026-12-05T15:51:07.223072Z"
+      "latency_ms": 24,
+      "checked_at": "2026-12-05T17:22:26.027594Z"
     },
     {
       "source_id": "aihot",
@@ -378,10 +289,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 5,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 1914,
-      "checked_at": "2026-12-05T15:51:09.137850Z"
+      "latency_ms": 809,
+      "checked_at": "2026-12-05T17:22:26.837370Z"
     }
   ],
   "control_notes": {
