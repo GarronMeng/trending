@@ -1,67 +1,63 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-05T17:22:26.844551Z",
+  "generated_at": "2026-12-05T21:42:50.047253Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 5,
+  "item_count": 4,
   "groups": {
-    "developer": {
-      "group": "developer",
-      "count": 2,
+    "official": {
+      "group": "official",
+      "count": 1,
       "top_sources": [
         [
-          "GitHub Changelog",
-          2
+          "OpenAI News",
+          1
         ]
       ],
       "top_keywords": [
         [
-          "copilot",
-          4
-        ],
-        [
-          "api",
+          "openai",
           1
         ],
         [
-          "API",
+          "anthropic",
           1
         ],
         [
-          "changelog",
+          "official_ai",
           1
         ]
       ]
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 3,
+      "count": 2,
       "top_sources": [
         [
+          "Anthropic News via Olshansk RSS",
+          1
+        ],
+        [
           "AI Hot",
-          3
+          1
         ]
       ],
       "top_keywords": [
         [
-          "claude",
-          3
+          "anthropic",
+          2
         ],
         [
           "aggregate_noise",
-          3
+          2
         ],
         [
-          "智能体",
+          "openai",
           1
         ],
         [
-          "copilot",
-          1
-        ],
-        [
-          "评测",
+          "claude",
           1
         ],
         [
@@ -71,19 +67,74 @@
         [
           "tool",
           1
+        ]
+      ]
+    },
+    "developer": {
+      "group": "developer",
+      "count": 1,
+      "top_sources": [
+        [
+          "GitHub Changelog",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "copilot",
+          2
         ],
         [
-          "anthropic",
+          "api",
           1
         ],
         [
-          "开发者",
+          "API",
           1
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "862811cf078f3989cfd8871f1cb38032e03a185d",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "published_at": "2026-12-05T09:00:00Z",
+      "summary": "OpenAI and Anthropic report weaknesses in some cryptography used online and support faster adoption of NIST’s post-quantum standards, which are unaffected.",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:anthropic",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "afeaa2b6c81c277eaa692706e30be5c9c65d620d",
+      "source_id": "anthropic-news-unofficial",
+      "source_name": "Anthropic News via Olshansk RSS",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 3,
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "published_at": "2026-12-05T00:00:00Z",
+      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:anthropic",
+        "source:anthropic",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "05095fdf5c7c090acd1586cbaeb6783b2a4b3f40",
       "source_id": "github-changelog",
@@ -101,46 +152,6 @@
         "weak:copilot",
         "weak:API",
         "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "26b0406d91d4ec00d6a4cd0a5db561394044125d",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "GitHub Copilot in VS Code, November 2026 releases",
-      "url": "https://blog.github.com/changelog/2026-12-04-github-copilot-in-visual-studio-code-november-2026-releases",
-      "published_at": "2026-12-04T20:53:47Z",
-      "summary": "This changelog highlights key updates from VS Code v1.145, v1.146, v1.147, and v1.148, shipped throughout November 2026. The post GitHub Copilot in VS Code, November 2026 releases appeared first on The GitHub Blog .",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "weak:changelog",
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "6030082132be2388dfa9b1e86a9a328404c99ece",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "纳德拉宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数",
-      "url": "https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-      "published_at": "2026-12-04T18:04:24Z",
-      "summary": "Satya Nadella 宣布 Copilot Fusion 登顶 Artificial Analysis 编码智能体指数，在受测编码智能体中质量最高，单任务成本最多低 67%。引用的评测显示其在 Claude Code CLI 中得分 60、每任务成本 $4.13，Token 用量 7.7M 约为 Claude Opus 5.5（max）15.9M 的一半，并通过多模型家族编排请求。 🔗 阅读原文 via AIHOT · https://aihot.news/items/irucqeu1dgjaxbuaz8s7hfq9c",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:claude",
-        "strong:智能体",
-        "weak:copilot",
-        "weak:评测",
-        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -163,26 +174,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "a9486ff8b0e81abf32a9023a271c9bf8e0123ff0",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 员工讲解 Claude Code prompt hook 的配置与用法",
-      "url": "https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-      "published_at": "2026-12-04T19:04:15Z",
-      "summary": "Anthropic 开发者关系的 Ado 分享 Claude Code 的 prompt hook 用法：当规则不是机械判断时，hook 输入加一句描述会发给一个小型 Claude 后台模型，返回 { ok, reason }。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lthd6hlvvmt4m5lwj248kgdrk",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "weak:开发者",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -192,11 +183,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1446,
-      "kept_count": 0,
+      "fetched_count": 1447,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 346,
-      "checked_at": "2026-12-05T17:22:25.173869Z"
+      "latency_ms": 428,
+      "checked_at": "2026-12-05T21:42:46.004385Z"
     },
     {
       "source_id": "openai-skills",
@@ -207,8 +198,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 171,
-      "checked_at": "2026-12-05T17:22:25.345781Z"
+      "latency_ms": 270,
+      "checked_at": "2026-12-05T21:42:46.275228Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -216,11 +207,11 @@
       "source_type": "public_feed",
       "enabled": true,
       "ok": true,
-      "fetched_count": 291,
-      "kept_count": 0,
+      "fetched_count": 292,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 72,
-      "checked_at": "2026-12-05T17:22:25.420735Z"
+      "latency_ms": 103,
+      "checked_at": "2026-12-05T21:42:46.382090Z"
     },
     {
       "source_id": "google-deepmind",
@@ -231,8 +222,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 116,
-      "checked_at": "2026-12-05T17:22:25.538227Z"
+      "latency_ms": 269,
+      "checked_at": "2026-12-05T21:42:46.652678Z"
     },
     {
       "source_id": "google-ai",
@@ -243,8 +234,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 128,
-      "checked_at": "2026-12-05T17:22:25.666875Z"
+      "latency_ms": 237,
+      "checked_at": "2026-12-05T21:42:46.890366Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -255,8 +246,8 @@
       "fetched_count": 928,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 216,
-      "checked_at": "2026-12-05T17:22:25.891350Z"
+      "latency_ms": 233,
+      "checked_at": "2026-12-05T21:42:47.133193Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -267,8 +258,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 110,
-      "checked_at": "2026-12-05T17:22:26.002342Z"
+      "latency_ms": 278,
+      "checked_at": "2026-12-05T21:42:47.411559Z"
     },
     {
       "source_id": "github-changelog",
@@ -277,10 +268,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 24,
-      "checked_at": "2026-12-05T17:22:26.027594Z"
+      "latency_ms": 43,
+      "checked_at": "2026-12-05T21:42:47.454971Z"
     },
     {
       "source_id": "aihot",
@@ -289,10 +280,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 3,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 809,
-      "checked_at": "2026-12-05T17:22:26.837370Z"
+      "latency_ms": 2583,
+      "checked_at": "2026-12-05T21:42:50.039213Z"
     }
   ],
   "control_notes": {
