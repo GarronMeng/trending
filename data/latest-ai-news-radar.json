@@ -1,31 +1,31 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-04T21:48:31.696923Z",
+  "generated_at": "2026-12-05T05:31:49.996099Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 13,
+  "item_count": 8,
   "groups": {
     "developer": {
       "group": "developer",
-      "count": 3,
+      "count": 2,
       "top_sources": [
         [
           "GitHub Changelog",
-          3
+          2
         ]
       ],
       "top_keywords": [
         [
           "copilot",
-          6
+          4
         ],
         [
-          "agent",
+          "api",
           1
         ],
         [
-          "agents",
+          "API",
           1
         ],
         [
@@ -56,36 +56,40 @@
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 9,
+      "count": 5,
       "top_sources": [
         [
           "AI Hot",
-          9
+          5
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          9
+          5
         ],
         [
           "claude",
-          4
-        ],
-        [
-          "智能体",
-          4
-        ],
-        [
-          "agent",
           3
         ],
         [
-          "评测",
+          "智能体",
           2
         ],
         [
           "copilot",
+          1
+        ],
+        [
+          "评测",
+          1
+        ],
+        [
+          "mcp",
+          1
+        ],
+        [
+          "tool",
           1
         ],
         [
@@ -97,19 +101,15 @@
           1
         ],
         [
+          "agent",
+          1
+        ],
+        [
           "工作流",
           1
         ],
         [
           "openai",
-          1
-        ],
-        [
-          "chatgpt",
-          1
-        ],
-        [
-          "hugging face",
           1
         ]
       ]
@@ -117,21 +117,21 @@
   },
   "items": [
     {
-      "id": "d8f9ed88c2e5e9a4bf9240cc125f3b73807341a4",
+      "id": "05095fdf5c7c090acd1586cbaeb6783b2a4b3f40",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
       "source_type": "official_rss",
       "source_group": "developer",
       "source_weight": 3,
-      "title": "GitHub Copilot server-to-server authentication is now generally available",
-      "url": "https://blog.github.com/changelog/2026-12-03-github-copilot-server-to-server-authentication-is-now-generally-available",
-      "published_at": "2026-12-04T01:29:34Z",
-      "summary": "Server-to-server authentication for GitHub Copilot is now generally available. Introduced in public preview in October, this capability lets services and agents built with the Copilot SDK use short-l… The post GitHub Copilot server-to-server authentication is now generally available appeared first on The GitHub Blog .",
-      "relevance_score": 7,
+      "title": "Copilot usage metrics API adds user pull request activity",
+      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
+      "published_at": "2026-12-04T22:38:42Z",
+      "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blog .",
+      "relevance_score": 5,
       "relevance_reasons": [
-        "strong:agent",
-        "strong:agents",
+        "weak:api",
         "weak:copilot",
+        "weak:API",
         "source:copilot"
       ],
       "is_ai_related": true
@@ -195,21 +195,21 @@
       "is_ai_related": true
     },
     {
-      "id": "4462e58aab8d3d282a346818935230e261c2eddd",
+      "id": "c3b25706b2cbbc1c60c140582e23880efb25a22d",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
-      "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
-      "published_at": "2026-12-04T00:00:00Z",
-      "summary": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
-      "relevance_score": 5,
+      "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
+      "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+      "published_at": "2026-12-04T22:50:08Z",
+      "summary": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
+      "relevance_score": 4,
       "relevance_reasons": [
         "strong:claude",
-        "strong:agent",
-        "strong:智能体",
+        "strong:mcp",
+        "weak:tool",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -255,24 +255,6 @@
       "is_ai_related": true
     },
     {
-      "id": "a08593801b432d91dcadac47585c67721f15b016",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Copilot code review: Dependency vulnerability and license compliance scans",
-      "url": "https://blog.github.com/changelog/2026-12-03-copilot-code-review-dependency-scans",
-      "published_at": "2026-12-03T23:47:58Z",
-      "summary": "Copilot code review can now flag a risky dependency in the pull request that adds it, so you can fix it before you merge. Both scans are in public preview and subject to change. The post Copilot code review: Dependency vulnerability and license compliance scans appeared first on The GitHub Blog .",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "03b15a408e1fae617e903da5854737924d6c1a9c",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -290,82 +272,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "52761abc5fec6906824b7ce71a5d8e2dd00dc041",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
-      "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
-      "published_at": "2026-12-04T00:00:00Z",
-      "summary": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:hugging face",
-        "strong:多模态",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "21ca75e50c7015d38b0d1b20d0b5af68c09bf68d",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Qwen4-35B-A3B 发布，vLLM 实现 Day-0 支持",
-      "url": "https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
-      "published_at": "2026-12-04T00:00:00Z",
-      "summary": "Qwen 发布 Qwen4 系列首个开源模型 Qwen4-35B-A3B，vLLM 实现 Day-0 支持，覆盖 NVIDIA Blackwell/Hopper、AMD MI350X/MI355X 和阿里 T-Head 众武 PPU。 🔗 阅读原文 via AIHOT · https://aihot.news/items/bqy7fgy3szg6ibqtwh6df2eap",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:llm",
-        "strong:开源模型",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "0e9f538adb486ccd1a253004a2534f0365866a3c",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
-      "url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
-      "published_at": "2026-12-04T00:00:00Z",
-      "summary": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。 🔗 阅读原文 via AIHOT · https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:claude",
-        "strong:agent",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "1d382f8c648fd8893fba631b10b8d64ecabc00e0",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
-      "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
-      "published_at": "2026-12-04T03:37:40Z",
-      "summary": "腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。 🔗 阅读原文 via AIHOT · https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
-      "relevance_score": 2,
-      "relevance_reasons": [
-        "strong:智能体",
-        "weak:评测",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -375,11 +281,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1445,
+      "fetched_count": 1446,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 440,
-      "checked_at": "2026-12-04T21:48:26.599973Z"
+      "latency_ms": 588,
+      "checked_at": "2026-12-05T05:31:45.607232Z"
     },
     {
       "source_id": "openai-skills",
@@ -390,8 +296,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 281,
-      "checked_at": "2026-12-04T21:48:26.881455Z"
+      "latency_ms": 176,
+      "checked_at": "2026-12-05T05:31:45.783776Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -402,8 +308,8 @@
       "fetched_count": 291,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 96,
-      "checked_at": "2026-12-04T21:48:26.980882Z"
+      "latency_ms": 111,
+      "checked_at": "2026-12-05T05:31:45.899340Z"
     },
     {
       "source_id": "google-deepmind",
@@ -414,8 +320,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 271,
-      "checked_at": "2026-12-04T21:48:27.253195Z"
+      "latency_ms": 170,
+      "checked_at": "2026-12-05T05:31:46.071433Z"
     },
     {
       "source_id": "google-ai",
@@ -426,8 +332,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 291,
-      "checked_at": "2026-12-04T21:48:27.544958Z"
+      "latency_ms": 158,
+      "checked_at": "2026-12-05T05:31:46.230071Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -438,8 +344,8 @@
       "fetched_count": 928,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 246,
-      "checked_at": "2026-12-04T21:48:27.801577Z"
+      "latency_ms": 317,
+      "checked_at": "2026-12-05T05:31:46.560554Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -450,8 +356,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 215,
-      "checked_at": "2026-12-04T21:48:28.017322Z"
+      "latency_ms": 176,
+      "checked_at": "2026-12-05T05:31:46.737563Z"
     },
     {
       "source_id": "github-changelog",
@@ -460,10 +366,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 3,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 44,
-      "checked_at": "2026-12-04T21:48:28.061842Z"
+      "latency_ms": 34,
+      "checked_at": "2026-12-05T05:31:46.772558Z"
     },
     {
       "source_id": "aihot",
@@ -472,10 +378,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 9,
+      "kept_count": 5,
       "error": null,
-      "latency_ms": 3625,
-      "checked_at": "2026-12-04T21:48:31.688616Z"
+      "latency_ms": 3213,
+      "checked_at": "2026-12-05T05:31:49.987082Z"
     }
   ],
   "control_notes": {
