@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-05T21:42:50.047253Z",
+  "generated_at": "2026-12-06T05:11:16.703894Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 4,
+  "item_count": 3,
   "groups": {
     "official": {
       "group": "official",
@@ -35,12 +35,8 @@
       "count": 2,
       "top_sources": [
         [
-          "Anthropic News via Olshansk RSS",
-          1
-        ],
-        [
           "AI Hot",
-          1
+          2
         ]
       ],
       "top_keywords": [
@@ -53,43 +49,23 @@
           2
         ],
         [
-          "openai",
-          1
-        ],
-        [
           "claude",
           1
-        ],
-        [
-          "mcp",
-          1
-        ],
-        [
-          "tool",
-          1
-        ]
-      ]
-    },
-    "developer": {
-      "group": "developer",
-      "count": 1,
-      "top_sources": [
-        [
-          "GitHub Changelog",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "copilot",
-          2
         ],
         [
           "api",
           1
         ],
         [
+          "开发者",
+          1
+        ],
+        [
           "API",
+          1
+        ],
+        [
+          "openai",
           1
         ]
       ]
@@ -116,61 +92,42 @@
       "is_ai_related": true
     },
     {
-      "id": "afeaa2b6c81c277eaa692706e30be5c9c65d620d",
-      "source_id": "anthropic-news-unofficial",
-      "source_name": "Anthropic News via Olshansk RSS",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 3,
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "published_at": "2026-12-05T00:00:00Z",
-      "summary": "We're publishing a joint statement with OpenAI on recent advances in cryptography, including weaknesses our researchers separately found while testing unreleased models, and why we support the US government's call to move quickly to post-quantum standards.",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:anthropic",
-        "source:anthropic",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "05095fdf5c7c090acd1586cbaeb6783b2a4b3f40",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Copilot usage metrics API adds user pull request activity",
-      "url": "https://blog.github.com/changelog/2026-12-04-copilot-usage-metrics-api-adds-pull-request-activity-to-user-reports",
-      "published_at": "2026-12-04T22:38:42Z",
-      "summary": "The user-level 1-day and 28-day reports in the Copilot usage metrics API now include pull request activity for enterprises and organizations. Each user row includes a pull_requests object showing how… The post Copilot usage metrics API adds user pull request activity appeared first on The GitHub Blog .",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "weak:api",
-        "weak:copilot",
-        "weak:API",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "c3b25706b2cbbc1c60c140582e23880efb25a22d",
+      "id": "c3079a321884e090a0d3265482de3f7f6d7453ed",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Claude Code 用 tool_search_tool_bm25 将多 server MCP 定义开销削减 85% 以上",
-      "url": "https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-      "published_at": "2026-12-04T22:50:08Z",
-      "summary": "Ado Kukic 介绍 Claude 上下文管理的两行改动：添加 tool_search_tool_bm25_20251119（自然语言查询）或其 regex 变体，并对很少用的工具设置 defer_loading: true。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ylb7j6indgsy8gdhk42eb28qu",
-      "relevance_score": 4,
+      "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+      "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+      "published_at": "2026-12-06T00:00:14Z",
+      "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+      "relevance_score": 6,
       "relevance_reasons": [
+        "strong:anthropic",
         "strong:claude",
-        "strong:mcp",
-        "weak:tool",
+        "weak:api",
+        "weak:开发者",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "d74aacfb6aa744408e5d9fb9ccbcdfcd5533e1bd",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+      "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+      "published_at": "2026-12-05T18:43:28Z",
+      "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:anthropic",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -186,8 +143,8 @@
       "fetched_count": 1447,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 428,
-      "checked_at": "2026-12-05T21:42:46.004385Z"
+      "latency_ms": 497,
+      "checked_at": "2026-12-06T05:11:11.174732Z"
     },
     {
       "source_id": "openai-skills",
@@ -198,8 +155,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 270,
-      "checked_at": "2026-12-05T21:42:46.275228Z"
+      "latency_ms": 308,
+      "checked_at": "2026-12-06T05:11:11.483893Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -208,10 +165,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 292,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 103,
-      "checked_at": "2026-12-05T21:42:46.382090Z"
+      "latency_ms": 98,
+      "checked_at": "2026-12-06T05:11:11.585947Z"
     },
     {
       "source_id": "google-deepmind",
@@ -222,8 +179,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 269,
-      "checked_at": "2026-12-05T21:42:46.652678Z"
+      "latency_ms": 163,
+      "checked_at": "2026-12-06T05:11:11.750164Z"
     },
     {
       "source_id": "google-ai",
@@ -234,8 +191,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 237,
-      "checked_at": "2026-12-05T21:42:46.890366Z"
+      "latency_ms": 214,
+      "checked_at": "2026-12-06T05:11:11.964761Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -246,8 +203,8 @@
       "fetched_count": 928,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 233,
-      "checked_at": "2026-12-05T21:42:47.133193Z"
+      "latency_ms": 274,
+      "checked_at": "2026-12-06T05:11:12.249543Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -258,8 +215,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 278,
-      "checked_at": "2026-12-05T21:42:47.411559Z"
+      "latency_ms": 223,
+      "checked_at": "2026-12-06T05:11:12.473285Z"
     },
     {
       "source_id": "github-changelog",
@@ -268,10 +225,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 43,
-      "checked_at": "2026-12-05T21:42:47.454971Z"
+      "latency_ms": 46,
+      "checked_at": "2026-12-06T05:11:12.519712Z"
     },
     {
       "source_id": "aihot",
@@ -280,10 +237,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 1,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 2583,
-      "checked_at": "2026-12-05T21:42:50.039213Z"
+      "latency_ms": 4175,
+      "checked_at": "2026-12-06T05:11:16.695627Z"
     }
   ],
   "control_notes": {
