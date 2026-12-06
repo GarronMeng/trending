@@ -1,39 +1,39 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-06T17:20:41.490902Z",
+  "generated_at": "2026-12-06T21:37:22.621847Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 2,
+  "item_count": 4,
   "groups": {
     "aggregate": {
       "group": "aggregate",
-      "count": 2,
+      "count": 4,
       "top_sources": [
         [
           "AI Hot",
-          2
+          4
         ]
       ],
       "top_keywords": [
         [
-          "anthropic",
-          2
+          "aggregate_noise",
+          4
         ],
         [
-          "aggregate_noise",
-          2
+          "anthropic",
+          3
         ],
         [
           "claude",
-          1
-        ],
-        [
-          "api",
-          1
+          3
         ],
         [
           "开发者",
+          2
+        ],
+        [
+          "api",
           1
         ],
         [
@@ -41,7 +41,11 @@
           1
         ],
         [
-          "openai",
+          "hugging face",
+          1
+        ],
+        [
+          "人工智能",
           1
         ]
       ]
@@ -71,20 +75,59 @@
       "is_ai_related": true
     },
     {
-      "id": "d74aacfb6aa744408e5d9fb9ccbcdfcd5533e1bd",
+      "id": "10ac29c5a077c2e076e8fa1c05080af20b5f3f74",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
-      "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
-      "published_at": "2026-12-05T18:43:28Z",
-      "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+      "title": "Anthropic 员工讲解 Claude 聊天内交互式可视化的用法",
+      "url": "https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
+      "published_at": "2026-12-06T21:21:56Z",
+      "summary": "Anthropic 开发者关系的 Ado Kukic 讲解 Claude 在聊天中生成的交互式 HTML 可视化：由 Claude 根据问题从零生成、非模板套用，可点击图内元素触发下一步提示，也可直接要求“画成图”“加个滑块”或上传 CSV 让 Claude 出图。 🔗 阅读原文 via AIHOT · https://aihot.news/items/meyifrvongrxyvq6jmpjyxhtx",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "weak:开发者",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "e4e7f3ddcd5d805ae9a37b067aeb801be3151dfe",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+      "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
+      "published_at": "2026-12-06T19:05:28Z",
+      "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。 🔗 阅读原文 via AIHOT · https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
       "relevance_score": 3,
       "relevance_reasons": [
-        "strong:openai",
         "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "d256f26f0e86cd09d8a350863eae067ad61604c7",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+      "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+      "published_at": "2026-12-06T17:10:26Z",
+      "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:hugging face",
+        "strong:人工智能",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -100,8 +143,8 @@
       "fetched_count": 1447,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 448,
-      "checked_at": "2026-12-06T17:20:37.590101Z"
+      "latency_ms": 376,
+      "checked_at": "2026-12-06T21:37:20.222357Z"
     },
     {
       "source_id": "openai-skills",
@@ -112,8 +155,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 332,
-      "checked_at": "2026-12-06T17:20:37.922906Z"
+      "latency_ms": 141,
+      "checked_at": "2026-12-06T21:37:20.364348Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -124,8 +167,8 @@
       "fetched_count": 292,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 95,
-      "checked_at": "2026-12-06T17:20:38.020192Z"
+      "latency_ms": 71,
+      "checked_at": "2026-12-06T21:37:20.438445Z"
     },
     {
       "source_id": "google-deepmind",
@@ -136,8 +179,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 677,
-      "checked_at": "2026-12-06T17:20:38.698473Z"
+      "latency_ms": 94,
+      "checked_at": "2026-12-06T21:37:20.533636Z"
     },
     {
       "source_id": "google-ai",
@@ -148,8 +191,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 254,
-      "checked_at": "2026-12-06T17:20:38.952846Z"
+      "latency_ms": 161,
+      "checked_at": "2026-12-06T21:37:20.694930Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -160,8 +203,8 @@
       "fetched_count": 928,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 236,
-      "checked_at": "2026-12-06T17:20:39.196241Z"
+      "latency_ms": 154,
+      "checked_at": "2026-12-06T21:37:20.857946Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -172,8 +215,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 336,
-      "checked_at": "2026-12-06T17:20:39.532925Z"
+      "latency_ms": 111,
+      "checked_at": "2026-12-06T21:37:20.969496Z"
     },
     {
       "source_id": "github-changelog",
@@ -184,8 +227,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 40,
-      "checked_at": "2026-12-06T17:20:39.573525Z"
+      "latency_ms": 26,
+      "checked_at": "2026-12-06T21:37:20.995875Z"
     },
     {
       "source_id": "aihot",
@@ -194,10 +237,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 2,
+      "kept_count": 4,
       "error": null,
-      "latency_ms": 1909,
-      "checked_at": "2026-12-06T17:20:41.483669Z"
+      "latency_ms": 1617,
+      "checked_at": "2026-12-06T21:37:22.614403Z"
     }
   ],
   "control_notes": {
