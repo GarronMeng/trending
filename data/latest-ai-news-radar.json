@@ -1,53 +1,156 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-07T14:16:28.741586Z",
+  "generated_at": "2026-12-07T20:01:17.920852Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 5,
+  "item_count": 9,
   "groups": {
+    "official": {
+      "group": "official",
+      "count": 2,
+      "top_sources": [
+        [
+          "GitHub AI & ML",
+          1
+        ],
+        [
+          "Google AI Blog",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          2
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "agents",
+          1
+        ],
+        [
+          "workflow",
+          1
+        ],
+        [
+          "copilot",
+          1
+        ],
+        [
+          "eval",
+          1
+        ]
+      ]
+    },
     "aggregate": {
       "group": "aggregate",
-      "count": 5,
+      "count": 7,
       "top_sources": [
         [
           "AI Hot",
-          5
+          7
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          5
+          7
         ],
         [
           "anthropic",
-          4
+          5
         ],
         [
           "claude",
-          2
+          3
         ],
         [
           "openai",
+          3
+        ],
+        [
+          "智能体",
           2
+        ],
+        [
+          "copilot",
+          1
         ],
         [
           "开发者",
           1
         ],
         [
-          "hugging face",
-          1
-        ],
-        [
-          "人工智能",
+          "chatgpt",
           1
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "ae3540b6d056933007432ffa726b14fc9291d77f",
+      "source_id": "github-ai-ml",
+      "source_name": "GitHub AI & ML",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 4,
+      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
+      "published_at": "2026-12-07T16:54:29Z",
+      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:agent",
+        "strong:agents",
+        "weak:workflow",
+        "weak:copilot",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "d319b37bcca2f02863e826c8688423cd58426cd7",
+      "source_id": "google-ai",
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
+      "published_at": "2026-12-07T18:00:00Z",
+      "summary": "Abstract intersecting boxes",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "weak:eval",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "4141d177eaad9f0d918340b80a81c38aced19be6",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+      "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+      "published_at": "2026-12-07T16:54:29Z",
+      "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:claude",
+        "strong:智能体",
+        "weak:copilot",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "10ac29c5a077c2e076e8fa1c05080af20b5f3f74",
       "source_id": "aihot",
@@ -64,6 +167,63 @@
         "strong:anthropic",
         "strong:claude",
         "weak:开发者",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "68e68d0ee666744c2f45375f385f908449fffc89",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
+      "url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
+      "published_at": "2026-12-07T17:35:53Z",
+      "summary": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "3e5d11727d0d438d93afce7d21ffdbc579f01f82",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "法官拒绝封存 ChatGPT 对话记录后，OpenAI 申请驳回校园枪击相关诉讼",
+      "url": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
+      "published_at": "2026-12-07T15:47:33Z",
+      "summary": "OpenAI 周一向联邦法院申请驳回与 Tumbler Ridge 校园枪击案相关的诉讼，辩称其没有义务向执法部门预警射手与 ChatGPT 的交互或其犯罪行为，也不承担类似心理治疗师的特殊警示义务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "523ff9fcd039e0eb3436e80853aefe4fce05f911",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+      "url": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
+      "published_at": "2026-12-07T00:00:00Z",
+      "summary": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。 🔗 阅读原文 via AIHOT · https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:智能体",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -105,44 +265,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "e4e7f3ddcd5d805ae9a37b067aeb801be3151dfe",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
-      "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
-      "published_at": "2026-12-06T19:05:28Z",
-      "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。 🔗 阅读原文 via AIHOT · https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "d256f26f0e86cd09d8a350863eae067ad61604c7",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
-      "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
-      "published_at": "2026-12-06T17:10:26Z",
-      "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:hugging face",
-        "strong:人工智能",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -155,8 +277,8 @@
       "fetched_count": 1447,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 515,
-      "checked_at": "2026-12-07T14:16:24.496231Z"
+      "latency_ms": 435,
+      "checked_at": "2026-12-07T20:01:14.774811Z"
     },
     {
       "source_id": "openai-skills",
@@ -167,8 +289,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 211,
-      "checked_at": "2026-12-07T14:16:24.707528Z"
+      "latency_ms": 431,
+      "checked_at": "2026-12-07T20:01:15.206104Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -179,8 +301,8 @@
       "fetched_count": 292,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 114,
-      "checked_at": "2026-12-07T14:16:24.825074Z"
+      "latency_ms": 93,
+      "checked_at": "2026-12-07T20:01:15.302600Z"
     },
     {
       "source_id": "google-deepmind",
@@ -191,8 +313,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 230,
-      "checked_at": "2026-12-07T14:16:25.057273Z"
+      "latency_ms": 101,
+      "checked_at": "2026-12-07T20:01:15.404764Z"
     },
     {
       "source_id": "google-ai",
@@ -201,10 +323,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 275,
-      "checked_at": "2026-12-07T14:16:25.333465Z"
+      "latency_ms": 127,
+      "checked_at": "2026-12-07T20:01:15.532179Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -212,11 +334,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 928,
+      "fetched_count": 929,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 243,
-      "checked_at": "2026-12-07T14:16:25.588132Z"
+      "latency_ms": 234,
+      "checked_at": "2026-12-07T20:01:15.775924Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -225,10 +347,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 258,
-      "checked_at": "2026-12-07T14:16:25.847233Z"
+      "latency_ms": 164,
+      "checked_at": "2026-12-07T20:01:15.940365Z"
     },
     {
       "source_id": "github-changelog",
@@ -239,8 +361,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 38,
-      "checked_at": "2026-12-07T14:16:25.886155Z"
+      "latency_ms": 30,
+      "checked_at": "2026-12-07T20:01:15.971217Z"
     },
     {
       "source_id": "aihot",
@@ -249,10 +371,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 5,
+      "kept_count": 7,
       "error": null,
-      "latency_ms": 2846,
-      "checked_at": "2026-12-07T14:16:28.733516Z"
+      "latency_ms": 1940,
+      "checked_at": "2026-12-07T20:01:17.912845Z"
     }
   ],
   "control_notes": {
