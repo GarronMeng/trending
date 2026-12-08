@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-08T14:56:30.971331Z",
+  "generated_at": "2026-12-08T18:55:29.936853Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 9,
+  "item_count": 13,
   "groups": {
     "official": {
       "group": "official",
@@ -12,11 +12,7 @@
       "top_sources": [
         [
           "OpenAI News",
-          1
-        ],
-        [
-          "GitHub AI & ML",
-          1
+          2
         ],
         [
           "Google AI Blog",
@@ -29,6 +25,10 @@
           3
         ],
         [
+          "codex",
+          2
+        ],
+        [
           "openai",
           1
         ],
@@ -37,51 +37,59 @@
           1
         ],
         [
-          "codex",
-          1
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "agents",
-          1
-        ],
-        [
-          "workflow",
-          1
-        ],
-        [
-          "copilot",
-          1
-        ],
-        [
-          "eval",
+          "gemini",
           1
         ]
       ]
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 6,
+      "count": 10,
       "top_sources": [
         [
           "AI Hot",
-          6
+          10
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          6
+          10
         ],
         [
           "claude",
-          4
+          6
         ],
         [
           "anthropic",
+          5
+        ],
+        [
+          "agent",
+          4
+        ],
+        [
+          "智能体",
+          3
+        ],
+        [
+          "开发者",
+          2
+        ],
+        [
+          "gemini",
+          2
+        ],
+        [
+          "api",
+          2
+        ],
+        [
+          "API",
+          2
+        ],
+        [
+          "评测",
           2
         ],
         [
@@ -89,35 +97,7 @@
           1
         ],
         [
-          "gemini",
-          1
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
           "工作流",
-          1
-        ],
-        [
-          "智能体",
-          1
-        ],
-        [
-          "copilot",
-          1
-        ],
-        [
-          "llm",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "开发者",
           1
         ]
       ]
@@ -145,23 +125,24 @@
       "is_ai_related": true
     },
     {
-      "id": "ae3540b6d056933007432ffa726b14fc9291d77f",
-      "source_id": "github-ai-ml",
-      "source_name": "GitHub AI & ML",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 4,
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost",
-      "published_at": "2026-12-07T16:54:29Z",
-      "summary": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index. The post Copilot Fusion: #1 among coding agents, at one-third the cost appeared first on The GitHub Blog .",
-      "relevance_score": 7,
+      "id": "1a7f8d1fb4643196027c1449c635f484ed74f77a",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+      "url": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
+      "published_at": "2026-12-08T12:00:00Z",
+      "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
+      "relevance_score": 8,
       "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
         "strong:agent",
-        "strong:agents",
-        "weak:workflow",
-        "weak:copilot",
-        "source_prior:official_ai"
+        "strong:智能体",
+        "weak:开发者",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -188,60 +169,98 @@
       "is_ai_related": true
     },
     {
-      "id": "d319b37bcca2f02863e826c8688423cd58426cd7",
-      "source_id": "google-ai",
-      "source_name": "Google AI Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027",
-      "published_at": "2026-12-07T18:00:00Z",
-      "summary": "Abstract intersecting boxes",
-      "relevance_score": 2,
-      "relevance_reasons": [
-        "weak:eval",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "4141d177eaad9f0d918340b80a81c38aced19be6",
+      "id": "93135494f4efd3509ea7929bf6885ea5bca587bb",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
-      "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
-      "published_at": "2026-12-07T16:54:29Z",
-      "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
-      "relevance_score": 4,
+      "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
+      "url": "https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
+      "published_at": "2026-12-08T17:23:38Z",
+      "summary": "Anthropic 开发者关系团队成员介绍 Claude Code 的 worktree 隔离用法：claude --worktree {name} 给会话独立的文件夹和分支。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
+      "relevance_score": 6,
       "relevance_reasons": [
+        "strong:anthropic",
         "strong:claude",
-        "strong:智能体",
-        "weak:copilot",
+        "strong:agent",
+        "weak:开发者",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
     {
-      "id": "91984f3c4e531a8d53c17f26a559b4c2f2727df2",
+      "id": "03ba48c6ef8d4f42464c43d9e7d8c8a215c9fdc8",
+      "source_id": "google-ai",
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
+      "published_at": "2026-12-08T17:00:00Z",
+      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "c2d49be948141bd3f0f4d2349c568e7a853f296f",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
+      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
+      "published_at": "2026-12-08T08:00:00Z",
+      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:codex",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "60e377b7bebeedf650b2965722b5b84867da15ef",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下",
-      "url": "https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf",
-      "published_at": "2026-12-07T16:00:00Z",
-      "summary": "Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf",
-      "relevance_score": 4,
+      "title": "Anthropic 推出开放标准 Workload Authorization Grant，让 Agent 以独立身份安全访问系统",
+      "url": "https://aihot.news/items/a1kcx3a3tk5qpwhhggqxzm6tq",
+      "published_at": "2026-12-08T00:00:00Z",
+      "summary": "Anthropic 发布对开放标准 Workload Authorization Grant（WAG）的支持，该标准基于 OAuth，让每个 Agent 拥有可追溯的短期凭证和按权限限定的访问，无需共享 API key。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a1kcx3a3tk5qpwhhggqxzm6tq",
+      "relevance_score": 5,
       "relevance_reasons": [
-        "strong:llm",
+        "strong:anthropic",
+        "strong:agent",
         "weak:api",
-        "weak:开发者",
         "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "a891a723142bc8b153d50e6c10a283dcb571a8a6",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
+      "url": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
+      "published_at": "2026-12-08T07:00:00Z",
+      "summary": "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:智能体",
+        "strong:多模态",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -266,16 +285,36 @@
       "is_ai_related": true
     },
     {
-      "id": "68e68d0ee666744c2f45375f385f908449fffc89",
+      "id": "271856b26975a48cb7ec3e64eb1c9de7c656dcf5",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Claude Code 推出 advisor 功能，可在关键节点引入另一个模型提供建议",
-      "url": "https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
-      "published_at": "2026-12-07T17:35:53Z",
-      "summary": "Anthropic 的 Ado Kukic 介绍 Claude Code 新的 advisor 功能：用户指定顾问模型，Claude 在选择方案前、同一错误反复出现时、说 done 之前等时机调用它，顾问能看到完整对话和工具调用结果并返回建议；若建议与证据冲突，Claude 会说明而不盲从。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kxef0jx6pfcpc567rswg6ftfh",
+      "title": "Gemini Nano Banana 3 图像模型正式在付费层 GA，Lyria RealTime 将于 12 月 15 日停用",
+      "url": "https://aihot.news/items/xcef4p7sb7sqy4xqf3hxuxyxz",
+      "published_at": "2026-12-08T00:00:00Z",
+      "summary": "Google 在 Gemini API 更新日志中宣布 Gemini Nano Banana 3（gemini-nano-banana-3）正式 GA，仅付费层可用，支持 Interactions API 和 generateContent。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xcef4p7sb7sqy4xqf3hxuxyxz",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "weak:api",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "1fc0cf0744017281ae1ca216039a43159d213edf",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 更新 Usage Policy 并扩展密码分析网络安全防护",
+      "url": "https://aihot.news/items/xebijq66o0i3myqio2m3ya4d3",
+      "published_at": "2026-12-08T00:00:00Z",
+      "summary": "Anthropic 于 12 月 8 日宣布扩展网络安全防护并更新 Usage Policy，禁止使用 Claude 开发破解广泛使用密码学的新方法或求解其依赖的数学问题。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xebijq66o0i3myqio2m3ya4d3",
       "relevance_score": 3,
       "relevance_reasons": [
         "strong:anthropic",
@@ -285,20 +324,39 @@
       "is_ai_related": true
     },
     {
-      "id": "219b293705758b87915c842fc17cd09e16e2c5d0",
+      "id": "dbb9b40f51301d38b022686c8cdad37f900b9faf",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
-      "url": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
-      "published_at": "2026-12-07T15:47:33Z",
-      "summary": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。 🔗 阅读原文 via AIHOT · https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
-      "relevance_score": 3,
+      "title": "Factory 发布企业智能体基准 FEII v1.0 并公布首个模型排行榜",
+      "url": "https://aihot.news/items/um0w20znu53rsuvwpwr7c75mb",
+      "published_at": "2026-12-08T00:00:00Z",
+      "summary": "Factory 发布 Factory Enterprise Intelligence Index（FEII）v1.0，包含 61 个经审核的企业级软件工程任务，涵盖五个套件，并在 Factory harness 上评测通过率与每任务 credits 的平衡。 🔗 阅读原文 via AIHOT · https://aihot.news/items/um0w20znu53rsuvwpwr7c75mb",
+      "relevance_score": 2,
       "relevance_reasons": [
-        "strong:openai",
-        "strong:chatgpt",
+        "strong:智能体",
+        "weak:评测",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "5dc211fb8c00cd074628ffc8f1a879954641ac6b",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5",
+      "url": "https://aihot.news/items/cnke140kohg990jnaiicqriyo",
+      "published_at": "2026-12-07T23:00:00Z",
+      "summary": "英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现其表现与 2026 年 6 月发布的闭源模型 Claude Mythos 5 相当。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cnke140kohg990jnaiicqriyo",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "strong:claude",
+        "weak:评测",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -311,11 +369,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1448,
-      "kept_count": 1,
+      "fetched_count": 1449,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 670,
-      "checked_at": "2026-12-08T14:56:25.908820Z"
+      "latency_ms": 423,
+      "checked_at": "2026-12-08T18:55:26.148714Z"
     },
     {
       "source_id": "openai-skills",
@@ -326,8 +384,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 330,
-      "checked_at": "2026-12-08T14:56:26.239363Z"
+      "latency_ms": 495,
+      "checked_at": "2026-12-08T18:55:26.644417Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -338,8 +396,8 @@
       "fetched_count": 292,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 133,
-      "checked_at": "2026-12-08T14:56:26.376846Z"
+      "latency_ms": 142,
+      "checked_at": "2026-12-08T18:55:26.790483Z"
     },
     {
       "source_id": "google-deepmind",
@@ -350,8 +408,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 304,
-      "checked_at": "2026-12-08T14:56:26.682767Z"
+      "latency_ms": 114,
+      "checked_at": "2026-12-08T18:55:26.906366Z"
     },
     {
       "source_id": "google-ai",
@@ -362,8 +420,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 200,
-      "checked_at": "2026-12-08T14:56:26.883603Z"
+      "latency_ms": 161,
+      "checked_at": "2026-12-08T18:55:27.067849Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -374,8 +432,8 @@
       "fetched_count": 930,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 333,
-      "checked_at": "2026-12-08T14:56:27.230449Z"
+      "latency_ms": 238,
+      "checked_at": "2026-12-08T18:55:27.316206Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -384,10 +442,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 213,
-      "checked_at": "2026-12-08T14:56:27.443872Z"
+      "latency_ms": 188,
+      "checked_at": "2026-12-08T18:55:27.505040Z"
     },
     {
       "source_id": "github-changelog",
@@ -398,8 +456,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 48,
-      "checked_at": "2026-12-08T14:56:27.493023Z"
+      "latency_ms": 39,
+      "checked_at": "2026-12-08T18:55:27.545060Z"
     },
     {
       "source_id": "aihot",
@@ -408,10 +466,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 6,
+      "kept_count": 10,
       "error": null,
-      "latency_ms": 3468,
-      "checked_at": "2026-12-08T14:56:30.962747Z"
+      "latency_ms": 2382,
+      "checked_at": "2026-12-08T18:55:29.928392Z"
     }
   ],
   "control_notes": {
