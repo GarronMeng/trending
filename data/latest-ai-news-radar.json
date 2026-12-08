@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-07T22:01:13.984492Z",
+  "generated_at": "2026-12-08T03:20:11.452493Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 8,
+  "item_count": 7,
   "groups": {
     "official": {
       "group": "official",
@@ -48,40 +48,60 @@
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 6,
+      "count": 5,
       "top_sources": [
         [
           "AI Hot",
-          6
+          5
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          6
-        ],
-        [
-          "anthropic",
-          4
-        ],
-        [
-          "openai",
-          3
+          5
         ],
         [
           "claude",
-          2
+          3
+        ],
+        [
+          "codex",
+          1
+        ],
+        [
+          "gemini",
+          1
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "工作流",
+          1
         ],
         [
           "智能体",
-          2
+          1
         ],
         [
           "copilot",
           1
         ],
         [
-          "chatgpt",
+          "llm",
+          1
+        ],
+        [
+          "api",
+          1
+        ],
+        [
+          "开发者",
+          1
+        ],
+        [
+          "API",
           1
         ]
       ]
@@ -106,6 +126,28 @@
         "weak:workflow",
         "weak:copilot",
         "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "5eab2dbaa5735529a7e2009b0bd279ffee7db92c",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "卡兹克分享100倍优化Prompt及Gemini探索加Claude验证的工作流",
+      "url": "https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
+      "published_at": "2026-12-07T23:56:00Z",
+      "summary": "作者分享近期社区流行的100倍优化Prompt，核心是给出妄想式目标让Agent跳出原有架构思考，并附上可复制的万能模板。作者用Gemini 4 Neon探索、Claude Fable 5.2独立验证、Codex实现的固定工作流优化AIHOT，合并9个PR上线；并提醒Gemini幻觉多，验证时须让模型直接查看原始代码和数据。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dmhlwljx5oikwp2p46y9l0618",
+      "relevance_score": 8,
+      "relevance_reasons": [
+        "strong:claude",
+        "strong:codex",
+        "strong:gemini",
+        "strong:agent",
+        "weak:工作流",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -148,6 +190,27 @@
       "is_ai_related": true
     },
     {
+      "id": "91984f3c4e531a8d53c17f26a559b4c2f2727df2",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Preferred Networks 推出翻译专用 LLM PLaMo 3 Translate 8B API，价格低至海外翻译 API 的 1/30 以下",
+      "url": "https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf",
+      "published_at": "2026-12-07T16:00:00Z",
+      "summary": "Preferred Networks 于当日开放翻译特化型 LLM PLaMo 3 Translate 8B 的 API，开发者无需自备 GPU 即可通过 PLaMo 服务器对网站、应用、游戏等实现 53 种语言的高质量自动翻译。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hknqa4a6he7eogo0c6113vbmf",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:llm",
+        "weak:api",
+        "weak:开发者",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "68e68d0ee666744c2f45375f385f908449fffc89",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -184,63 +247,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "523ff9fcd039e0eb3436e80853aefe4fce05f911",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
-      "url": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
-      "published_at": "2026-12-07T00:00:00Z",
-      "summary": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。 🔗 阅读原文 via AIHOT · https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "fec7f90ca931f460cc59e92a1797a2112fac6127",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
-      "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
-      "published_at": "2026-12-06T23:56:00Z",
-      "summary": "作者梳理了近期AI与密码学危机的完整时间线。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:anthropic",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "290cd685927b155da0ccba307121a3b8b4cc77b3",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
-      "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-      "published_at": "2026-12-06T22:56:58Z",
-      "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。 🔗 阅读原文 via AIHOT · https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:anthropic",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -253,8 +259,8 @@
       "fetched_count": 1447,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 695,
-      "checked_at": "2026-12-07T22:01:10.379879Z"
+      "latency_ms": 389,
+      "checked_at": "2026-12-08T03:20:10.080465Z"
     },
     {
       "source_id": "openai-skills",
@@ -265,8 +271,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 179,
-      "checked_at": "2026-12-07T22:01:10.559792Z"
+      "latency_ms": 157,
+      "checked_at": "2026-12-08T03:20:10.238526Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -277,8 +283,8 @@
       "fetched_count": 292,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 87,
-      "checked_at": "2026-12-07T22:01:10.650612Z"
+      "latency_ms": 73,
+      "checked_at": "2026-12-08T03:20:10.314401Z"
     },
     {
       "source_id": "google-deepmind",
@@ -289,8 +295,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 200,
-      "checked_at": "2026-12-07T22:01:10.851722Z"
+      "latency_ms": 48,
+      "checked_at": "2026-12-08T03:20:10.363868Z"
     },
     {
       "source_id": "google-ai",
@@ -301,8 +307,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 182,
-      "checked_at": "2026-12-07T22:01:11.034390Z"
+      "latency_ms": 106,
+      "checked_at": "2026-12-08T03:20:10.470413Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -313,8 +319,8 @@
       "fetched_count": 929,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 203,
-      "checked_at": "2026-12-07T22:01:11.247807Z"
+      "latency_ms": 151,
+      "checked_at": "2026-12-08T03:20:10.630095Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -325,8 +331,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 187,
-      "checked_at": "2026-12-07T22:01:11.435856Z"
+      "latency_ms": 93,
+      "checked_at": "2026-12-08T03:20:10.723795Z"
     },
     {
       "source_id": "github-changelog",
@@ -337,8 +343,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 33,
-      "checked_at": "2026-12-07T22:01:11.469270Z"
+      "latency_ms": 22,
+      "checked_at": "2026-12-08T03:20:10.745979Z"
     },
     {
       "source_id": "aihot",
@@ -347,10 +353,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 6,
+      "kept_count": 5,
       "error": null,
-      "latency_ms": 2506,
-      "checked_at": "2026-12-07T22:01:13.976517Z"
+      "latency_ms": 699,
+      "checked_at": "2026-12-08T03:20:11.446075Z"
     }
   ],
   "control_notes": {
