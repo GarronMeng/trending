@@ -1,28 +1,32 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-09T17:24:21.766974Z",
+  "generated_at": "2026-12-09T21:30:15.492758Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 13,
+  "item_count": 17,
   "groups": {
     "official": {
       "group": "official",
-      "count": 5,
+      "count": 6,
       "top_sources": [
         [
-          "Hugging Face Blog",
+          "OpenAI News",
           3
         ],
         [
-          "OpenAI News",
+          "Hugging Face Blog",
           2
+        ],
+        [
+          "GitHub AI & ML",
+          1
         ]
       ],
       "top_keywords": [
         [
           "official_ai",
-          5
+          6
         ],
         [
           "agent",
@@ -37,35 +41,59 @@
           2
         ],
         [
-          "eval",
+          "chatgpt",
           2
         ],
         [
           "codex",
+          1
+        ],
+        [
+          "eval",
+          1
+        ],
+        [
+          "developer",
           1
         ]
       ]
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 6,
+      "count": 9,
       "top_sources": [
         [
           "AI Hot",
-          6
+          9
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          6
-        ],
-        [
-          "openai",
-          3
+          9
         ],
         [
           "claude",
+          5
+        ],
+        [
+          "api",
+          4
+        ],
+        [
+          "openai",
+          4
+        ],
+        [
+          "anthropic",
+          3
+        ],
+        [
+          "agent",
+          3
+        ],
+        [
+          "API",
           3
         ],
         [
@@ -73,31 +101,19 @@
           2
         ],
         [
-          "agent",
+          "codex",
           2
         ],
         [
-          "anthropic",
-          1
-        ],
-        [
           "开发者",
+          2
+        ],
+        [
+          "agents",
           1
         ],
         [
-          "智能体",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
-          1
-        ],
-        [
-          "codex",
+          "tool",
           1
         ]
       ]
@@ -153,6 +169,48 @@
       "is_ai_related": true
     },
     {
+      "id": "2e5b36fc4afa58f26ce3cd8fcdebf5790cb65493",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 在 Messages API 推出异步工具，Claude 等待工具时可持续工作",
+      "url": "https://aihot.news/items/ovxoycyqk19dgpxctzeitg4ft",
+      "published_at": "2026-12-09T00:00:00Z",
+      "summary": "Anthropic 发布异步工具（async tools），在 Messages API 正式可用，Claude Managed Agents（公测）中也支持。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ovxoycyqk19dgpxctzeitg4ft",
+      "relevance_score": 9,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "strong:agent",
+        "strong:agents",
+        "weak:api",
+        "weak:tool",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "9aea2f36290f16b0f1306dc3fad44f7b49f3aa9a",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "published_at": "2026-12-09T18:00:00Z",
+      "summary": "Learn how OpenAI and Moonshot are strengthening ChatGPT safeguards with in-chat warnings and temporary account pauses to help prevent violence-related harm.",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "5b9a5c43c7f771489b598368ec04f012419075ca",
       "source_id": "huggingface-blog",
       "source_name": "Hugging Face Blog",
@@ -172,19 +230,19 @@
       "is_ai_related": true
     },
     {
-      "id": "977debd33b62707bfe0cc87256058bd2ca0ec722",
+      "id": "e5e913bf27b490c424d26d270172d3d18764c9e5",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "source_type": "official_rss",
       "source_group": "official",
       "source_weight": 5,
-      "title": "Scaling a coordinated response to critical vulnerabilities",
-      "url": "https://openai.com/index/vulnerability-response-with-ai",
-      "published_at": "2026-12-08T18:00:00Z",
-      "summary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks across software products, and test defenses before patches are available.",
+      "title": "How much water and electricity does AI use?",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
+      "published_at": "2026-12-09T09:00:00Z",
+      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
       "relevance_score": 5,
       "relevance_reasons": [
-        "strong:openai",
+        "strong:chatgpt",
         "strong:codex",
         "source_prior:official_ai"
       ],
@@ -212,6 +270,28 @@
       "is_ai_related": true
     },
     {
+      "id": "7ca02e2891913d3c60ffebf225347be11ee2bfb6",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告",
+      "url": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
+      "published_at": "2026-12-09T09:00:00Z",
+      "summary": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "strong:codex",
+        "weak:api",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "73830efdc97b920d78d12360819861c88e5b15c4",
       "source_id": "huggingface-blog",
       "source_name": "Hugging Face Blog",
@@ -231,19 +311,41 @@
       "is_ai_related": true
     },
     {
-      "id": "92cdba8cbaefa1e9ccd6a2004c153b82859ac220",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
+      "id": "b5404b914f20bf9e71062d947f7c6438dc7f2c59",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 推出 Claude Code 云端定时任务，支持定时、GitHub 事件和 /fire API 触发",
+      "url": "https://aihot.news/items/rmhex6paz84r343ev166qjuj8",
+      "published_at": "2026-12-09T17:50:37Z",
+      "summary": "Anthropic 开发者关系员工 Ado Kukic 介绍 Claude Code 云端定时任务（前称 routine）：保存的提示词、仓库、环境和连接器可按计划、GitHub 事件或带 bearer token 的 /fire API 端点触发。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rmhex6paz84r343ev166qjuj8",
+      "relevance_score": 6,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "weak:api",
+        "weak:开发者",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "4b0d3249de9da95939eb71c7b09ea2efc5c266a3",
+      "source_id": "github-ai-ml",
+      "source_name": "GitHub AI & ML",
       "source_type": "official_rss",
       "source_group": "official",
-      "source_weight": 5,
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
-      "published_at": "2026-12-08T20:06:21Z",
-      "summary": null,
+      "source_weight": 4,
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing",
+      "published_at": "2026-12-09T18:29:37Z",
+      "summary": "We sat down with computational artist and developer Char Stiles to discuss what it means to keep learning without limiting yourself. The post Creative coding from algoraves to quantum computing appeared first on The GitHub Blog .",
       "relevance_score": 2,
       "relevance_reasons": [
-        "weak:eval",
+        "weak:developer",
         "source_prior:official_ai"
       ],
       "is_ai_related": true
@@ -389,11 +491,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1451,
-      "kept_count": 2,
+      "fetched_count": 1453,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 483,
-      "checked_at": "2026-12-09T17:24:17.344672Z"
+      "latency_ms": 602,
+      "checked_at": "2026-12-09T21:30:11.362016Z"
     },
     {
       "source_id": "openai-skills",
@@ -404,8 +506,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 232,
-      "checked_at": "2026-12-09T17:24:17.577711Z"
+      "latency_ms": 202,
+      "checked_at": "2026-12-09T21:30:11.565014Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -416,8 +518,8 @@
       "fetched_count": 292,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 90,
-      "checked_at": "2026-12-09T17:24:17.671814Z"
+      "latency_ms": 123,
+      "checked_at": "2026-12-09T21:30:11.693070Z"
     },
     {
       "source_id": "google-deepmind",
@@ -428,8 +530,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 231,
-      "checked_at": "2026-12-09T17:24:17.904930Z"
+      "latency_ms": 178,
+      "checked_at": "2026-12-09T21:30:11.872606Z"
     },
     {
       "source_id": "google-ai",
@@ -440,8 +542,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 382,
-      "checked_at": "2026-12-09T17:24:18.287555Z"
+      "latency_ms": 212,
+      "checked_at": "2026-12-09T21:30:12.085741Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -449,11 +551,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 931,
-      "kept_count": 3,
+      "fetched_count": 932,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 292,
-      "checked_at": "2026-12-09T17:24:18.590398Z"
+      "latency_ms": 375,
+      "checked_at": "2026-12-09T21:30:12.475222Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -462,10 +564,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 264,
-      "checked_at": "2026-12-09T17:24:18.855452Z"
+      "latency_ms": 184,
+      "checked_at": "2026-12-09T21:30:12.659779Z"
     },
     {
       "source_id": "github-changelog",
@@ -476,8 +578,8 @@
       "fetched_count": 10,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 26,
-      "checked_at": "2026-12-09T17:24:18.882736Z"
+      "latency_ms": 38,
+      "checked_at": "2026-12-09T21:30:12.698257Z"
     },
     {
       "source_id": "aihot",
@@ -486,10 +588,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 6,
+      "kept_count": 9,
       "error": null,
-      "latency_ms": 2875,
-      "checked_at": "2026-12-09T17:24:21.758833Z"
+      "latency_ms": 2784,
+      "checked_at": "2026-12-09T21:30:15.484361Z"
     }
   ],
   "control_notes": {
