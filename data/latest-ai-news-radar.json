@@ -1,18 +1,18 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-09T00:32:00.701134Z",
+  "generated_at": "2026-12-09T08:55:15.597268Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 14,
+  "item_count": 12,
   "groups": {
     "official": {
       "group": "official",
-      "count": 5,
+      "count": 3,
       "top_sources": [
         [
           "OpenAI News",
-          3
+          1
         ],
         [
           "Google AI Blog",
@@ -26,18 +26,14 @@
       "top_keywords": [
         [
           "official_ai",
-          5
-        ],
-        [
-          "codex",
           3
         ],
         [
           "openai",
-          2
+          1
         ],
         [
-          "chatgpt",
+          "codex",
           1
         ],
         [
@@ -66,23 +62,23 @@
         ],
         [
           "claude",
-          4
+          5
         ],
         [
           "anthropic",
-          3
+          4
         ],
         [
           "agent",
           3
         ],
         [
-          "智能体",
-          2
+          "开发者",
+          3
         ],
         [
-          "开发者",
-          2
+          "智能体",
+          1
         ],
         [
           "gemini",
@@ -102,10 +98,6 @@
         ],
         [
           "codex",
-          1
-        ],
-        [
-          "多模态",
           1
         ]
       ]
@@ -140,26 +132,6 @@
     }
   },
   "items": [
-    {
-      "id": "2abba3cef1383a1dbf581edc57a31945feb01e1d",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Millennium expands access to OpenAI models and expertise",
-      "url": "https://openai.com/index/millennium-expands-openai-access",
-      "published_at": "2026-12-08T05:00:00Z",
-      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:chatgpt",
-        "strong:codex",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
     {
       "id": "977debd33b62707bfe0cc87256058bd2ca0ec722",
       "source_id": "openai-news",
@@ -241,24 +213,6 @@
       "is_ai_related": true
     },
     {
-      "id": "c2d49be948141bd3f0f4d2349c568e7a853f296f",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Perplexity builds and secures AI search with Codex and Daybreak",
-      "url": "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
-      "published_at": "2026-12-08T08:00:00Z",
-      "summary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, while its engineers build software with Codex and Daybreak.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:codex",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "92cdba8cbaefa1e9ccd6a2004c153b82859ac220",
       "source_id": "huggingface-blog",
       "source_name": "Hugging Face Blog",
@@ -273,6 +227,26 @@
       "relevance_reasons": [
         "weak:eval",
         "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "5bbd9e8f5278d039d3b4ffcf453840f5fabe8aed",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 员工演示 Claude artifact 连接应用的使用方式与权限控制",
+      "url": "https://aihot.news/items/mrq0eibgqalokxhfren2xxklk",
+      "published_at": "2026-12-09T00:37:08Z",
+      "summary": "Anthropic 开发者关系员工 Ado 演示 Claude artifact 如何连接外部应用：首次使用时 Claude 会列出将调用的应用和工具并请求批准，可单独关闭某个工具，让看板只能读 Asana 而不能修改，自定义 connector 也支持。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mrq0eibgqalokxhfren2xxklk",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "weak:开发者",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -388,25 +362,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "a891a723142bc8b153d50e6c10a283dcb571a8a6",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
-      "url": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
-      "published_at": "2026-12-08T07:00:00Z",
-      "summary": "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。 🔗 阅读原文 via AIHOT · https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:智能体",
-        "strong:多模态",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -417,10 +372,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1450,
-      "kept_count": 3,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 370,
-      "checked_at": "2026-12-09T00:31:57.613185Z"
+      "latency_ms": 380,
+      "checked_at": "2026-12-09T08:55:08.159520Z"
     },
     {
       "source_id": "openai-skills",
@@ -431,8 +386,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 185,
-      "checked_at": "2026-12-09T00:31:57.798717Z"
+      "latency_ms": 288,
+      "checked_at": "2026-12-09T08:55:08.448203Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -443,8 +398,8 @@
       "fetched_count": 292,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 70,
-      "checked_at": "2026-12-09T00:31:57.871501Z"
+      "latency_ms": 85,
+      "checked_at": "2026-12-09T08:55:08.536598Z"
     },
     {
       "source_id": "google-deepmind",
@@ -455,8 +410,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 191,
-      "checked_at": "2026-12-09T00:31:58.063636Z"
+      "latency_ms": 218,
+      "checked_at": "2026-12-09T08:55:08.755743Z"
     },
     {
       "source_id": "google-ai",
@@ -467,8 +422,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 182,
-      "checked_at": "2026-12-09T00:31:58.245988Z"
+      "latency_ms": 186,
+      "checked_at": "2026-12-09T08:55:08.942713Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -479,8 +434,8 @@
       "fetched_count": 930,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 266,
-      "checked_at": "2026-12-09T00:31:58.520518Z"
+      "latency_ms": 250,
+      "checked_at": "2026-12-09T08:55:09.200868Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -491,8 +446,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 201,
-      "checked_at": "2026-12-09T00:31:58.722388Z"
+      "latency_ms": 205,
+      "checked_at": "2026-12-09T08:55:09.406072Z"
     },
     {
       "source_id": "github-changelog",
@@ -503,8 +458,8 @@
       "fetched_count": 10,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 28,
-      "checked_at": "2026-12-09T00:31:58.751075Z"
+      "latency_ms": 40,
+      "checked_at": "2026-12-09T08:55:09.447115Z"
     },
     {
       "source_id": "aihot",
@@ -515,8 +470,8 @@
       "fetched_count": 50,
       "kept_count": 7,
       "error": null,
-      "latency_ms": 1941,
-      "checked_at": "2026-12-09T00:32:00.692930Z"
+      "latency_ms": 6141,
+      "checked_at": "2026-12-09T08:55:15.589104Z"
     }
   ],
   "control_notes": {
