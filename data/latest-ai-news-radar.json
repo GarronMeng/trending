@@ -1,87 +1,91 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-09T08:55:15.597268Z",
+  "generated_at": "2026-12-09T17:24:21.766974Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 12,
+  "item_count": 13,
   "groups": {
     "official": {
       "group": "official",
-      "count": 3,
+      "count": 5,
       "top_sources": [
         [
-          "OpenAI News",
-          1
-        ],
-        [
-          "Google AI Blog",
-          1
-        ],
-        [
           "Hugging Face Blog",
-          1
+          3
+        ],
+        [
+          "OpenAI News",
+          2
         ]
       ],
       "top_keywords": [
         [
           "official_ai",
-          3
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "codex",
-          1
-        ],
-        [
-          "gemini",
-          1
-        ],
-        [
-          "eval",
-          1
-        ]
-      ]
-    },
-    "aggregate": {
-      "group": "aggregate",
-      "count": 7,
-      "top_sources": [
-        [
-          "AI Hot",
-          7
-        ]
-      ],
-      "top_keywords": [
-        [
-          "aggregate_noise",
-          7
-        ],
-        [
-          "claude",
           5
-        ],
-        [
-          "anthropic",
-          4
         ],
         [
           "agent",
           3
         ],
         [
-          "开发者",
+          "openai",
+          2
+        ],
+        [
+          "agents",
+          2
+        ],
+        [
+          "eval",
+          2
+        ],
+        [
+          "codex",
+          1
+        ]
+      ]
+    },
+    "aggregate": {
+      "group": "aggregate",
+      "count": 6,
+      "top_sources": [
+        [
+          "AI Hot",
+          6
+        ]
+      ],
+      "top_keywords": [
+        [
+          "aggregate_noise",
+          6
+        ],
+        [
+          "openai",
           3
         ],
         [
-          "智能体",
-          1
+          "claude",
+          3
         ],
         [
           "gemini",
+          2
+        ],
+        [
+          "agent",
+          2
+        ],
+        [
+          "anthropic",
+          1
+        ],
+        [
+          "开发者",
+          1
+        ],
+        [
+          "智能体",
           1
         ],
         [
@@ -90,10 +94,6 @@
         ],
         [
           "API",
-          1
-        ],
-        [
-          "openai",
           1
         ],
         [
@@ -133,6 +133,45 @@
   },
   "items": [
     {
+      "id": "e28f8c4790cdff57d1fea36b7c049f72e92742b5",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra",
+      "published_at": "2026-12-09T16:00:00Z",
+      "summary": "Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:agent",
+        "strong:agents",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "5b9a5c43c7f771489b598368ec04f012419075ca",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Agents That Wake Up: How CUGA Listens, Acts and Reports Back",
+      "url": "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up",
+      "published_at": "2026-12-09T17:04:49Z",
+      "summary": null,
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:agent",
+        "strong:agents",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "977debd33b62707bfe0cc87256058bd2ca0ec722",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
@@ -152,62 +191,41 @@
       "is_ai_related": true
     },
     {
-      "id": "1a7f8d1fb4643196027c1449c635f484ed74f77a",
+      "id": "9042c20c63fc89d914c05f316d8214d0d51a9123",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
-      "url": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
-      "published_at": "2026-12-08T12:00:00Z",
-      "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
-      "relevance_score": 8,
+      "title": "Google 宣布 Gemini agent for business 今日起全球推出",
+      "url": "https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss",
+      "published_at": "2026-12-09T16:54:04Z",
+      "summary": "Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全",
+      "relevance_score": 7,
       "relevance_reasons": [
-        "strong:anthropic",
+        "strong:openai",
         "strong:claude",
+        "strong:gemini",
         "strong:agent",
-        "strong:智能体",
-        "weak:开发者",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
     {
-      "id": "93135494f4efd3509ea7929bf6885ea5bca587bb",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支",
-      "url": "https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
-      "published_at": "2026-12-08T17:23:38Z",
-      "summary": "Anthropic 开发者关系团队成员介绍 Claude Code 的 worktree 隔离用法：claude --worktree {name} 给会话独立的文件夹和分支。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ewswcipwwavjx1t28xetg0tae",
-      "relevance_score": 6,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "strong:agent",
-        "weak:开发者",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "03ba48c6ef8d4f42464c43d9e7d8c8a215c9fdc8",
-      "source_id": "google-ai",
-      "source_name": "Google AI Blog",
+      "id": "73830efdc97b920d78d12360819861c88e5b15c4",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
       "source_type": "official_rss",
       "source_group": "official",
       "source_weight": 5,
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics",
-      "published_at": "2026-12-08T17:00:00Z",
-      "summary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
-      "relevance_score": 3,
+      "title": "Can Your Agent's Memory Find the Answer? Introducing recall-eval",
+      "url": "https://huggingface.co/blog/recall-eval",
+      "published_at": "2026-12-09T00:00:00Z",
+      "summary": null,
+      "relevance_score": 4,
       "relevance_reasons": [
-        "strong:gemini",
+        "strong:agent",
+        "weak:eval",
         "source_prior:official_ai"
       ],
       "is_ai_related": true
@@ -265,6 +283,25 @@
       "relevance_reasons": [
         "weak:workflow",
         "source:actions"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "fae5b0a833eabc6fb4e8023f1d5750cfc516012f",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计",
+      "url": "https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w",
+      "published_at": "2026-12-09T16:00:00Z",
+      "summary": "OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数十次迭代将吸能提升近一倍且重量更轻；在前脸上部面板优化中约 24 小时测试数十个设计，局部压力损失降低 12.8%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -343,25 +380,6 @@
         "weak:API"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "98682eee0d93c7ac7155a682cbd5dd8e45b544fe",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
-      "url": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
-      "published_at": "2026-12-08T12:00:00Z",
-      "summary": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mubutyih473hx06juaj7ii87n",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -371,11 +389,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1450,
-      "kept_count": 1,
+      "fetched_count": 1451,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 380,
-      "checked_at": "2026-12-09T08:55:08.159520Z"
+      "latency_ms": 483,
+      "checked_at": "2026-12-09T17:24:17.344672Z"
     },
     {
       "source_id": "openai-skills",
@@ -386,8 +404,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 288,
-      "checked_at": "2026-12-09T08:55:08.448203Z"
+      "latency_ms": 232,
+      "checked_at": "2026-12-09T17:24:17.577711Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -398,8 +416,8 @@
       "fetched_count": 292,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 85,
-      "checked_at": "2026-12-09T08:55:08.536598Z"
+      "latency_ms": 90,
+      "checked_at": "2026-12-09T17:24:17.671814Z"
     },
     {
       "source_id": "google-deepmind",
@@ -410,8 +428,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 218,
-      "checked_at": "2026-12-09T08:55:08.755743Z"
+      "latency_ms": 231,
+      "checked_at": "2026-12-09T17:24:17.904930Z"
     },
     {
       "source_id": "google-ai",
@@ -420,10 +438,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 186,
-      "checked_at": "2026-12-09T08:55:08.942713Z"
+      "latency_ms": 382,
+      "checked_at": "2026-12-09T17:24:18.287555Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -431,11 +449,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 930,
-      "kept_count": 1,
+      "fetched_count": 931,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 250,
-      "checked_at": "2026-12-09T08:55:09.200868Z"
+      "latency_ms": 292,
+      "checked_at": "2026-12-09T17:24:18.590398Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -446,8 +464,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 205,
-      "checked_at": "2026-12-09T08:55:09.406072Z"
+      "latency_ms": 264,
+      "checked_at": "2026-12-09T17:24:18.855452Z"
     },
     {
       "source_id": "github-changelog",
@@ -458,8 +476,8 @@
       "fetched_count": 10,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 40,
-      "checked_at": "2026-12-09T08:55:09.447115Z"
+      "latency_ms": 26,
+      "checked_at": "2026-12-09T17:24:18.882736Z"
     },
     {
       "source_id": "aihot",
@@ -468,10 +486,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 7,
+      "kept_count": 6,
       "error": null,
-      "latency_ms": 6141,
-      "checked_at": "2026-12-09T08:55:15.589104Z"
+      "latency_ms": 2875,
+      "checked_at": "2026-12-09T17:24:21.758833Z"
     }
   ],
   "control_notes": {

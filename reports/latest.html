@@ -43,17 +43,43 @@
       <h1>Garron AI News Radar</h1>
       <p class="subtitle">基于 AI News Radar 逻辑重构：先判断信源，再抓取、归一化、去重、AI 强相关过滤、健康监测，最后输出静态 JSON 和 HTML。当前页面不依赖任何 LLM API Key。</p>
       <div class="stats">
-        <div class="stat"><b>12</b><span>24h 高信号条目</span></div>
-        <div class="stat"><b>3</b><span>官方源条目</span></div>
-        <div class="stat"><b>7</b><span>聚合源条目</span></div>
+        <div class="stat"><b>13</b><span>24h 高信号条目</span></div>
+        <div class="stat"><b>5</b><span>官方源条目</span></div>
+        <div class="stat"><b>6</b><span>聚合源条目</span></div>
         <div class="stat"><b>9/9</b><span>健康信源</span></div>
       </div>
     </div>
   </header>
   <main class="wrap">
     <section>
-      <div class="section-title"><h2>AI 强相关</h2><p>窗口：最近 24 小时；生成：2026-12-09T08:55:15.598700Z</p></div>
+      <div class="section-title"><h2>AI 强相关</h2><p>窗口：最近 24 小时；生成：2026-12-09T17:24:21.768625Z</p></div>
       <div class="grid">
+    <article class="card">
+      <div class="meta">
+        <span>OpenAI News</span>
+        <span>official_rss</span>
+        <span>2026-12-09T16:00:00Z</span>
+        <strong>Score 7</strong>
+      </div>
+      <h3><a href="https://openai.com/index/mazda-openai-automotive-design-astra" target="_blank" rel="noreferrer">How Mazda and OpenAI are rethinking automotive design with Astra</a></h3>
+      <p class='summary'>Mazda and OpenAI explore AI agents for automotive design, using simulations to test crash components, improve aerodynamics, and inform future research.</p>
+      <div class="tags"><span>strong:openai</span><span>strong:agent</span><span>strong:agents</span><span>source_prior:official_ai</span></div>
+    </article>
+    
+
+    <article class="card">
+      <div class="meta">
+        <span>Hugging Face Blog</span>
+        <span>official_rss</span>
+        <span>2026-12-09T17:04:49Z</span>
+        <strong>Score 5</strong>
+      </div>
+      <h3><a href="https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up" target="_blank" rel="noreferrer">Agents That Wake Up: How CUGA Listens, Acts and Reports Back</a></h3>
+      
+      <div class="tags"><span>strong:agent</span><span>strong:agents</span><span>source_prior:official_ai</span></div>
+    </article>
+    
+
     <article class="card">
       <div class="meta">
         <span>OpenAI News</span>
@@ -71,38 +97,25 @@
       <div class="meta">
         <span>AI Hot</span>
         <span>public_feed</span>
-        <span>2026-12-08T12:00:00Z</span>
-        <strong>Score 8</strong>
+        <span>2026-12-09T16:54:04Z</span>
+        <strong>Score 7</strong>
       </div>
-      <h3><a href="https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37" target="_blank" rel="noreferrer">Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令</a></h3>
-      <p class='summary'>Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37</p>
-      <div class="tags"><span>strong:anthropic</span><span>strong:claude</span><span>strong:agent</span><span>strong:智能体</span><span>weak:开发者</span></div>
+      <h3><a href="https://aihot.news/items/c7mjld28rsiewm5w08u7v9nss" target="_blank" rel="noreferrer">Google 宣布 Gemini agent for business 今日起全球推出</a></h3>
+      <p class='summary'>Sundar Pichai 宣布 Gemini agent for business 于当日开始全球推出。其引用帖介绍：该工作通用智能体可回答问题、处理知识工作、生成图像媒体并编写运行代码，可在 Web、移动端、CLI、Google Workspace 等入口调用，将推出个人与团队两种形式的 minis，开始接入 Gmail、Docs、Sheets 等 Workspace 应用，支持 Gemini 4 Neon 并动态路由 Gemini 4 Argon 和 Gemini 4 Hydrogen，管理员可选用 Claude Opus 5.5 与 Claude Sonnet 5.5，OpenAI 模型下周起陆续开放，并配有管理控制台、微 VM 沙箱、Agent Gateway 与 Model Armor 等治理与安全</p>
+      <div class="tags"><span>strong:openai</span><span>strong:claude</span><span>strong:gemini</span><span>strong:agent</span><span>source_penalty:aggregate_noise</span></div>
     </article>
     
 
     <article class="card">
       <div class="meta">
-        <span>AI Hot</span>
-        <span>public_feed</span>
-        <span>2026-12-08T17:23:38Z</span>
-        <strong>Score 6</strong>
-      </div>
-      <h3><a href="https://aihot.news/items/ewswcipwwavjx1t28xetg0tae" target="_blank" rel="noreferrer">Claude Code 实用技巧：用 worktree 让会话和 subagent 各自隔离文件夹与分支</a></h3>
-      <p class='summary'>Anthropic 开发者关系团队成员介绍 Claude Code 的 worktree 隔离用法：claude --worktree {name} 给会话独立的文件夹和分支。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ewswcipwwavjx1t28xetg0tae</p>
-      <div class="tags"><span>strong:anthropic</span><span>strong:claude</span><span>strong:agent</span><span>weak:开发者</span><span>source_penalty:aggregate_noise</span></div>
-    </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>Google AI Blog</span>
+        <span>Hugging Face Blog</span>
         <span>official_rss</span>
-        <span>2026-12-08T17:00:00Z</span>
-        <strong>Score 3</strong>
+        <span>2026-12-09T00:00:00Z</span>
+        <strong>Score 4</strong>
       </div>
-      <h3><a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics" target="_blank" rel="noreferrer">See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</a></h3>
-      <p class='summary'>Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.</p>
-      <div class="tags"><span>strong:gemini</span><span>source_prior:official_ai</span></div>
+      <h3><a href="https://huggingface.co/blog/recall-eval" target="_blank" rel="noreferrer">Can Your Agent&#x27;s Memory Find the Answer? Introducing recall-eval</a></h3>
+      
+      <div class="tags"><span>strong:agent</span><span>weak:eval</span><span>source_prior:official_ai</span></div>
     </article>
     
 
@@ -142,6 +155,19 @@
       <h3><a href="https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs" target="_blank" rel="noreferrer">Secret scanning for GitHub Actions workflow logs is generally available</a></h3>
       <p class='summary'>Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .</p>
       <div class="tags"><span>weak:workflow</span><span>source:actions</span></div>
+    </article>
+    
+
+    <article class="card">
+      <div class="meta">
+        <span>AI Hot</span>
+        <span>public_feed</span>
+        <span>2026-12-09T16:00:00Z</span>
+        <strong>Score 3</strong>
+      </div>
+      <h3><a href="https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w" target="_blank" rel="noreferrer">OpenAI 复盘与 Mazda 用 Astra 优化汽车空气动力学与碰撞结构设计</a></h3>
+      <p class='summary'>OpenAI 介绍与 Mazda 合作中如何用 Astra 智能体做汽车工程设计。在碰撞吸能盒设计中，Astra 经数十次迭代将吸能提升近一倍且重量更轻；在前脸上部面板优化中约 24 小时测试数十个设计，局部压力损失降低 12.8%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e0zurws4sf0o9uwg8jvhn3e4w</p>
+      <div class="tags"><span>strong:openai</span><span>strong:智能体</span><span>source_penalty:aggregate_noise</span></div>
     </article>
     
 
@@ -195,34 +221,21 @@
       <p class='summary'>You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .</p>
       <div class="tags"><span>weak:api</span><span>weak:API</span></div>
     </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>AI Hot</span>
-        <span>public_feed</span>
-        <span>2026-12-08T12:00:00Z</span>
-        <strong>Score 3</strong>
-      </div>
-      <h3><a href="https://aihot.news/items/mubutyih473hx06juaj7ii87n" target="_blank" rel="noreferrer">Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上</a></h3>
-      <p class='summary'>Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mubutyih473hx06juaj7ii87n</p>
-      <div class="tags"><span>strong:anthropic</span><span>strong:claude</span><span>source_penalty:aggregate_noise</span></div>
-    </article>
     </div>
     </section>
     <section>
       <div class="section-title"><h2>信源健康状态</h2><p>用来决定下一轮要增删哪些源。</p></div>
       <table>
         <thead><tr><th>Source</th><th>Type</th><th>Status</th><th>Fetched</th><th>Kept</th><th>Latency</th><th>Error</th></tr></thead>
-        <tbody><tr><td>OpenAI News</td><td>official_rss</td><td class='ok'>OK</td><td>1450</td><td>1</td><td>380ms</td><td></td></tr>
-<tr><td>OpenAI Skills Commits</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>288ms</td><td></td></tr>
-<tr><td>Anthropic News via Olshansk RSS</td><td>public_feed</td><td class='ok'>OK</td><td>292</td><td>0</td><td>85ms</td><td></td></tr>
-<tr><td>Google DeepMind</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>218ms</td><td></td></tr>
-<tr><td>Google AI Blog</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>1</td><td>186ms</td><td></td></tr>
-<tr><td>Hugging Face Blog</td><td>official_rss</td><td class='ok'>OK</td><td>930</td><td>1</td><td>250ms</td><td></td></tr>
-<tr><td>GitHub AI &amp; ML</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>0</td><td>205ms</td><td></td></tr>
-<tr><td>GitHub Changelog</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>2</td><td>40ms</td><td></td></tr>
-<tr><td>AI Hot</td><td>public_feed</td><td class='ok'>OK</td><td>50</td><td>7</td><td>6141ms</td><td></td></tr></tbody>
+        <tbody><tr><td>OpenAI News</td><td>official_rss</td><td class='ok'>OK</td><td>1451</td><td>2</td><td>483ms</td><td></td></tr>
+<tr><td>OpenAI Skills Commits</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>232ms</td><td></td></tr>
+<tr><td>Anthropic News via Olshansk RSS</td><td>public_feed</td><td class='ok'>OK</td><td>292</td><td>0</td><td>90ms</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>231ms</td><td></td></tr>
+<tr><td>Google AI Blog</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>382ms</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>official_rss</td><td class='ok'>OK</td><td>931</td><td>3</td><td>292ms</td><td></td></tr>
+<tr><td>GitHub AI &amp; ML</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>0</td><td>264ms</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>2</td><td>26ms</td><td></td></tr>
+<tr><td>AI Hot</td><td>public_feed</td><td class='ok'>OK</td><td>50</td><td>6</td><td>2875ms</td><td></td></tr></tbody>
       </table>
     </section>
   </main>
