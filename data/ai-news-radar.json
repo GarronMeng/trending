@@ -1,6 +1,6 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-09T21:30:15.492758Z",
+  "generated_at": "2026-12-09T23:35:37.773045Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
@@ -8,7 +8,7 @@
   "groups": {
     "official": {
       "group": "official",
-      "count": 6,
+      "count": 7,
       "top_sources": [
         [
           "OpenAI News",
@@ -19,6 +19,10 @@
           2
         ],
         [
+          "Google AI Blog",
+          1
+        ],
+        [
           "GitHub AI & ML",
           1
         ]
@@ -26,10 +30,14 @@
       "top_keywords": [
         [
           "official_ai",
-          6
+          7
         ],
         [
           "agent",
+          4
+        ],
+        [
+          "agents",
           3
         ],
         [
@@ -37,12 +45,12 @@
           2
         ],
         [
-          "agents",
+          "chatgpt",
           2
         ],
         [
-          "chatgpt",
-          2
+          "gemini",
+          1
         ],
         [
           "codex",
@@ -73,15 +81,19 @@
           9
         ],
         [
-          "claude",
+          "api",
           5
         ],
         [
-          "api",
+          "claude",
           4
         ],
         [
-          "openai",
+          "gemini",
+          4
+        ],
+        [
+          "API",
           4
         ],
         [
@@ -93,16 +105,8 @@
           3
         ],
         [
-          "API",
+          "openai",
           3
-        ],
-        [
-          "gemini",
-          2
-        ],
-        [
-          "codex",
-          2
         ],
         [
           "开发者",
@@ -115,39 +119,51 @@
         [
           "tool",
           1
+        ],
+        [
+          "chatgpt",
+          1
         ]
       ]
     },
     "developer": {
       "group": "developer",
-      "count": 2,
+      "count": 1,
       "top_sources": [
         [
           "GitHub Changelog",
-          2
+          1
         ]
       ],
       "top_keywords": [
         [
-          "workflow",
-          1
-        ],
-        [
-          "actions",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
-          1
+          "copilot",
+          2
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "dc8516450efcf238f280c90dd9c69f99fc080004",
+      "source_id": "google-ai",
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
+      "published_at": "2026-12-09T22:30:00Z",
+      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:agent",
+        "strong:agents",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "e28f8c4790cdff57d1fea36b7c049f72e92742b5",
       "source_id": "openai-news",
@@ -333,6 +349,45 @@
       "is_ai_related": true
     },
     {
+      "id": "1dd189d0e98ae47d54880215b8067039e97bb49d",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型",
+      "url": "https://aihot.news/items/sn59cjcw6fhpxaeobr1owdcxy",
+      "published_at": "2026-12-09T22:34:48Z",
+      "summary": "OpenClaw 宣布 12.6+ 版本正式支持在产品内直接使用 Google AI Ultra 订阅，并获得 GoogleDeepMind 官方支持。用户可直接用 Gemini 4 模型，无需 API key，目前以 pilot 形式提供，采用独立用量额度，只需 Sign in with Google 登录。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sn59cjcw6fhpxaeobr1owdcxy",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:deepmind",
+        "weak:api",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "eae42474afb623723eaaf9350c2b439ba037990a",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Severity filters for GitHub Copilot code review",
+      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
+      "published_at": "2026-12-09T22:36:10Z",
+      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "4b0d3249de9da95939eb71c7b09ea2efc5c266a3",
       "source_id": "github-ai-ml",
       "source_name": "GitHub AI & ML",
@@ -371,20 +426,21 @@
       "is_ai_related": true
     },
     {
-      "id": "37ae0bd073cba91278dc78eae340b55497521def",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Secret scanning for GitHub Actions workflow logs is generally available",
-      "url": "https://blog.github.com/changelog/2026-12-08-secret-scanning-alerts-for-github-actions-workflow-logs",
-      "published_at": "2026-12-08T21:48:06Z",
-      "summary": "Secret scanning alerts for GitHub Actions workflow logs are now generally available. They flag supported secrets exposed in workflow logs, in addition to the masking that Actions already applies. The post Secret scanning for GitHub Actions workflow logs is generally available appeared first on The GitHub Blog .",
+      "id": "49591ae041310d56f7cc84a1f1c5ec140c0b5d1d",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
+      "url": "https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
+      "published_at": "2026-12-09T22:30:00Z",
+      "summary": "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
       "relevance_score": 3,
       "relevance_reasons": [
-        "weak:workflow",
-        "source:actions"
+        "strong:gemini",
+        "strong:agent",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -426,62 +482,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "3d0a48db488de78176d7ccee26305c78ed32db98",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "MiniMax 发布 MiniMax Code：同等质量下 Token 消耗降低 57.1% 并开源",
-      "url": "https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m",
-      "published_at": "2026-12-08T23:30:00Z",
-      "summary": "MiniMax 发布 Agent 产品 MiniMax Code，在覆盖软件工程、终端、浏览器与桌面操作、深度检索的 230 个综合任务上盲测 8 款主流 Harness，得分 57.59% 与最高分 Claude Code（58.18%）统计无显著差异，单任务 Token 减少 57.1%，加权成本降低 55.1%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cwf72hyplnzxg3b1dkxjnt95m",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:claude",
-        "strong:agent",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "428250b252cb70ff4ceed8cb40dd1ee7350caffc",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenAI 用 Codex 协助发现并追踪 Windows .NET Framework 漏洞，Microsoft 已修复",
-      "url": "https://aihot.news/items/exxx79ket9f3us35yfxxv8k6v",
-      "published_at": "2026-12-08T22:31:03Z",
-      "summary": "OpenAI 宣布 Microsoft 已修复 @SLCyberSec 用 Codex 和 Daybreak 模型发现的 Windows .NET Framework 严重漏洞，OpenAI 协调了响应。 🔗 阅读原文 via AIHOT · https://aihot.news/items/exxx79ket9f3us35yfxxv8k6v",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:codex",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "c6f4610dfaf012acb859b2bd4a2405b2e9d35bb8",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Manage custom pattern dry runs via REST API",
-      "url": "https://blog.github.com/changelog/2026-12-08-manage-custom-pattern-dry-runs-via-rest-api",
-      "published_at": "2026-12-08T21:56:25Z",
-      "summary": "You can now start, monitor, and request cancellation of secret scanning custom pattern dry runs with the REST API. The post Manage custom pattern dry runs via REST API appeared first on The GitHub Blog .",
-      "relevance_score": 2,
-      "relevance_reasons": [
-        "weak:api",
-        "weak:API"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -494,8 +494,8 @@
       "fetched_count": 1453,
       "kept_count": 3,
       "error": null,
-      "latency_ms": 602,
-      "checked_at": "2026-12-09T21:30:11.362016Z"
+      "latency_ms": 589,
+      "checked_at": "2026-12-09T23:35:34.217263Z"
     },
     {
       "source_id": "openai-skills",
@@ -506,8 +506,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 202,
-      "checked_at": "2026-12-09T21:30:11.565014Z"
+      "latency_ms": 240,
+      "checked_at": "2026-12-09T23:35:34.458262Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -518,8 +518,8 @@
       "fetched_count": 292,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 123,
-      "checked_at": "2026-12-09T21:30:11.693070Z"
+      "latency_ms": 120,
+      "checked_at": "2026-12-09T23:35:34.582496Z"
     },
     {
       "source_id": "google-deepmind",
@@ -530,8 +530,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 178,
-      "checked_at": "2026-12-09T21:30:11.872606Z"
+      "latency_ms": 243,
+      "checked_at": "2026-12-09T23:35:34.827353Z"
     },
     {
       "source_id": "google-ai",
@@ -540,10 +540,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 212,
-      "checked_at": "2026-12-09T21:30:12.085741Z"
+      "latency_ms": 185,
+      "checked_at": "2026-12-09T23:35:35.013194Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -554,8 +554,8 @@
       "fetched_count": 932,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 375,
-      "checked_at": "2026-12-09T21:30:12.475222Z"
+      "latency_ms": 261,
+      "checked_at": "2026-12-09T23:35:35.287861Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -566,8 +566,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 184,
-      "checked_at": "2026-12-09T21:30:12.659779Z"
+      "latency_ms": 195,
+      "checked_at": "2026-12-09T23:35:35.484080Z"
     },
     {
       "source_id": "github-changelog",
@@ -576,10 +576,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 38,
-      "checked_at": "2026-12-09T21:30:12.698257Z"
+      "latency_ms": 29,
+      "checked_at": "2026-12-09T23:35:35.514191Z"
     },
     {
       "source_id": "aihot",
@@ -590,8 +590,8 @@
       "fetched_count": 50,
       "kept_count": 9,
       "error": null,
-      "latency_ms": 2784,
-      "checked_at": "2026-12-09T21:30:15.484361Z"
+      "latency_ms": 2248,
+      "checked_at": "2026-12-09T23:35:37.763724Z"
     }
   ],
   "control_notes": {
