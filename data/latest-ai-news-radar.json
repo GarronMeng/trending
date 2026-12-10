@@ -1,18 +1,18 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-10T04:53:16.788697Z",
+  "generated_at": "2026-12-10T12:23:58.987026Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 16,
+  "item_count": 15,
   "groups": {
     "official": {
       "group": "official",
-      "count": 6,
+      "count": 5,
       "top_sources": [
         [
           "OpenAI News",
-          3
+          2
         ],
         [
           "Google AI Blog",
@@ -30,7 +30,7 @@
       "top_keywords": [
         [
           "official_ai",
-          6
+          5
         ],
         [
           "agent",
@@ -45,15 +45,11 @@
           2
         ],
         [
-          "chatgpt",
-          2
-        ],
-        [
           "gemini",
           1
         ],
         [
-          "codex",
+          "chatgpt",
           1
         ],
         [
@@ -64,17 +60,17 @@
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 9,
+      "count": 8,
       "top_sources": [
         [
           "AI Hot",
-          9
+          8
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          9
+          8
         ],
         [
           "claude",
@@ -90,22 +86,6 @@
         ],
         [
           "openai",
-          3
-        ],
-        [
-          "api",
-          3
-        ],
-        [
-          "API",
-          3
-        ],
-        [
-          "codex",
-          2
-        ],
-        [
-          "chatgpt",
           2
         ],
         [
@@ -113,7 +93,23 @@
           2
         ],
         [
+          "api",
+          2
+        ],
+        [
+          "API",
+          2
+        ],
+        [
+          "codex",
+          1
+        ],
+        [
           "开发者",
+          1
+        ],
+        [
+          "chatgpt",
           1
         ],
         [
@@ -124,17 +120,17 @@
     },
     "developer": {
       "group": "developer",
-      "count": 1,
+      "count": 2,
       "top_sources": [
         [
           "GitHub Changelog",
-          1
+          2
         ]
       ],
       "top_keywords": [
         [
           "copilot",
-          2
+          4
         ]
       ]
     }
@@ -219,25 +215,6 @@
       "is_ai_related": true
     },
     {
-      "id": "e5e913bf27b490c424d26d270172d3d18764c9e5",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "How much water and electricity does AI use?",
-      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use",
-      "published_at": "2026-12-09T09:00:00Z",
-      "summary": "New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:chatgpt",
-        "strong:codex",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "a5fc49dad8dd395d70941581dc6e8fb5e6024d0a",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -275,28 +252,6 @@
         "strong:claude",
         "strong:gemini",
         "strong:agent",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "7ca02e2891913d3c60ffebf225347be11ee2bfb6",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenAI 发布 ChatGPT 与 Codex 单次查询水电消耗研究报告",
-      "url": "https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
-      "published_at": "2026-12-09T09:00:00Z",
-      "summary": "OpenAI 发布基于 2026 年 7 月真实请求的数据中心研究报告，估算 ChatGPT 和 Codex 单次查询的资源消耗。典型查询用电 0.33 瓦时，数据中心用水中位数 0.002 毫升；报告称是首个同时统计数据中心用水和发电用水的行业研究。数据覆盖其推理容量约四分之一，未含训练、API 流量等；3 至 7 月平均每查询用电下降 27%，数据中心用水下降 49%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tjukcpsv6j7yvmdeggqszfife",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:chatgpt",
-        "strong:codex",
-        "weak:api",
-        "weak:API",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -361,6 +316,24 @@
         "weak:api",
         "weak:API",
         "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "caaf1bfcf34044045b0278b1e1ffa1c2c87a3487",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Work with Word, Excel and PowerPoint files in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
+      "published_at": "2026-12-10T06:51:01Z",
+      "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in the GitHub Copilot app appeared first on The GitHub Blog .",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "weak:copilot",
+        "source:copilot"
       ],
       "is_ai_related": true
     },
@@ -466,10 +439,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1453,
-      "kept_count": 3,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 591,
-      "checked_at": "2026-12-10T04:53:09.445512Z"
+      "latency_ms": 618,
+      "checked_at": "2026-12-10T12:23:54.742027Z"
     },
     {
       "source_id": "openai-skills",
@@ -480,8 +453,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 258,
-      "checked_at": "2026-12-10T04:53:09.704750Z"
+      "latency_ms": 193,
+      "checked_at": "2026-12-10T12:23:54.935942Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -492,8 +465,8 @@
       "fetched_count": 292,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 114,
-      "checked_at": "2026-12-10T04:53:09.823264Z"
+      "latency_ms": 122,
+      "checked_at": "2026-12-10T12:23:55.062050Z"
     },
     {
       "source_id": "google-deepmind",
@@ -504,8 +477,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 182,
-      "checked_at": "2026-12-10T04:53:10.006844Z"
+      "latency_ms": 267,
+      "checked_at": "2026-12-10T12:23:55.330892Z"
     },
     {
       "source_id": "google-ai",
@@ -516,8 +489,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 194,
-      "checked_at": "2026-12-10T04:53:10.201763Z"
+      "latency_ms": 199,
+      "checked_at": "2026-12-10T12:23:55.530543Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -528,8 +501,8 @@
       "fetched_count": 932,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 324,
-      "checked_at": "2026-12-10T04:53:10.540382Z"
+      "latency_ms": 371,
+      "checked_at": "2026-12-10T12:23:55.914814Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -540,8 +513,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 150,
-      "checked_at": "2026-12-10T04:53:10.691544Z"
+      "latency_ms": 182,
+      "checked_at": "2026-12-10T12:23:56.097973Z"
     },
     {
       "source_id": "github-changelog",
@@ -550,10 +523,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 28,
-      "checked_at": "2026-12-10T04:53:10.720684Z"
+      "latency_ms": 33,
+      "checked_at": "2026-12-10T12:23:56.132206Z"
     },
     {
       "source_id": "aihot",
@@ -562,10 +535,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 9,
+      "kept_count": 8,
       "error": null,
-      "latency_ms": 6057,
-      "checked_at": "2026-12-10T04:53:16.779353Z"
+      "latency_ms": 2844,
+      "checked_at": "2026-12-10T12:23:58.978169Z"
     }
   ],
   "control_notes": {
