@@ -1,76 +1,24 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-10T18:58:03.257879Z",
+  "generated_at": "2026-12-10T23:17:53.009829Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 19,
+  "item_count": 18,
   "groups": {
-    "official": {
-      "group": "official",
-      "count": 5,
-      "top_sources": [
-        [
-          "Google AI Blog",
-          2
-        ],
-        [
-          "OpenAI News",
-          2
-        ],
-        [
-          "Hugging Face Blog",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "official_ai",
-          5
-        ],
-        [
-          "openai",
-          2
-        ],
-        [
-          "gemini",
-          1
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "agents",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
-          1
-        ],
-        [
-          "eval",
-          1
-        ]
-      ]
-    },
     "aggregate": {
       "group": "aggregate",
-      "count": 9,
+      "count": 7,
       "top_sources": [
         [
           "AI Hot",
-          9
+          7
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          9
+          7
         ],
         [
           "claude",
@@ -81,15 +29,7 @@
           4
         ],
         [
-          "gemini",
-          3
-        ],
-        [
           "agent",
-          3
-        ],
-        [
-          "智能体",
           2
         ],
         [
@@ -97,7 +37,15 @@
           1
         ],
         [
+          "gemini",
+          1
+        ],
+        [
           "openai",
+          1
+        ],
+        [
+          "智能体",
           1
         ],
         [
@@ -109,11 +57,51 @@
           1
         ],
         [
-          "deepmind",
+          "copilot",
           1
         ],
         [
+          "开发者",
+          1
+        ]
+      ]
+    },
+    "official": {
+      "group": "official",
+      "count": 6,
+      "top_sources": [
+        [
+          "OpenAI News",
+          4
+        ],
+        [
+          "Google AI Blog",
+          1
+        ],
+        [
+          "Hugging Face Blog",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          6
+        ],
+        [
+          "openai",
+          4
+        ],
+        [
           "api",
+          1
+        ],
+        [
+          "API",
+          1
+        ],
+        [
+          "eval",
           1
         ]
       ]
@@ -133,6 +121,10 @@
           8
         ],
         [
+          "tool",
+          1
+        ],
+        [
           "agent",
           1
         ]
@@ -140,26 +132,6 @@
     }
   },
   "items": [
-    {
-      "id": "dc8516450efcf238f280c90dd9c69f99fc080004",
-      "source_id": "google-ai",
-      "source_name": "Google AI Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents",
-      "published_at": "2026-12-09T22:30:00Z",
-      "summary": "Minimal editorial banner showing the Gemini spark alongside Google AI Ultra, the line Use Gemini 4 directly in participating coding agents, and chips for Amp Code, fx from Vercel, Hermes Agent, omp, OpenClaw, OpenCode, and Pi.",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:agent",
-        "strong:agents",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
     {
       "id": "a5fc49dad8dd395d70941581dc6e8fb5e6024d0a",
       "source_id": "aihot",
@@ -237,6 +209,61 @@
       "is_ai_related": true
     },
     {
+      "id": "bf64530807bbf966514d0858a6b0d53a61494df4",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Additional privacy information for Australian users",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "published_at": "2026-12-10T12:00:00Z",
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "a4d24dde0314e7e15f574a6bc55c2d64819ab4df",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Reconstructing molecular structures with AI",
+      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
+      "published_at": "2026-12-10T08:00:00Z",
+      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "c595e2a9576720a0e2ca4ffe829459e267c83419",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Programmatic tool calling in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
+      "published_at": "2026-12-10T19:34:24Z",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "weak:tool",
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "eb022577e6db4220dbd6bf10eeff42b6e77e7aad",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -251,26 +278,6 @@
       "relevance_reasons": [
         "strong:openai",
         "strong:anthropic",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "05d159c9348641cc4f61d80f5024fd7a35f7ddc8",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude Duet 结束研究预览正式上线",
-      "url": "https://aihot.news/items/hpmijnc6hrf18dk5dlukpy3pp",
-      "published_at": "2026-12-10T18:17:35Z",
-      "summary": "Anthropic 宣布 Claude Duet 结束研究预览，这是一款面向工作的主动式智能体，会主动检查邮箱、日历等已连接工具并接取任务，无需等待指派。该产品在超过 150 个国家和地区向 Pro、Max、Ultra 和 Team 订阅用户开放，无需等候名单。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hpmijnc6hrf18dk5dlukpy3pp",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
         "strong:智能体",
         "source_penalty:aggregate_noise"
       ],
@@ -311,27 +318,6 @@
       "relevance_reasons": [
         "weak:eval",
         "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "1dd189d0e98ae47d54880215b8067039e97bb49d",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenClaw 12.6+ 支持 Google AI Ultra 订阅直连 Gemini 4 模型",
-      "url": "https://aihot.news/items/sn59cjcw6fhpxaeobr1owdcxy",
-      "published_at": "2026-12-09T22:34:48Z",
-      "summary": "OpenClaw 宣布 12.6+ 版本正式支持在产品内直接使用 Google AI Ultra 订阅，并获得 GoogleDeepMind 官方支持。用户可直接用 Gemini 4 模型，无需 API key，目前以 pilot 形式提供，采用独立用量额度，只需 Sign in with Google 登录。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sn59cjcw6fhpxaeobr1owdcxy",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:deepmind",
-        "weak:api",
-        "weak:API",
-        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -382,24 +368,6 @@
       "url": "https://blog.github.com/changelog/2026-12-09-create-and-edit-word-excel-and-powerpoint-files-in-the-github-copilot-app",
       "published_at": "2026-12-10T06:51:01Z",
       "summary": "Not all your work happens in code, and now you can work with Word, Excel, and PowerPoint files without leaving the GitHub Copilot app. Draft a product plan, build a release presentation, or analyze p… The post Work with Word, Excel and PowerPoint files in the GitHub Copilot app appeared first on The GitHub Blog .",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "eae42474afb623723eaaf9350c2b439ba037990a",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Severity filters for GitHub Copilot code review",
-      "url": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga",
-      "published_at": "2026-12-09T22:36:10Z",
-      "summary": "You can now choose which comment severities GitHub Copilot code review posts on your pull requests, using a new repository setting. The post Severity filters for GitHub Copilot code review appeared first on The GitHub Blog .",
       "relevance_score": 3,
       "relevance_reasons": [
         "weak:copilot",
@@ -464,6 +432,25 @@
       "is_ai_related": true
     },
     {
+      "id": "63dc10e6ca6b73f59e7e1a7178a556113c9f7cb6",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude Duet 结束研究预览，正式向 Pro、Max、Ultra 和 Team 订阅者开放",
+      "url": "https://aihot.news/items/po0uc8rmzyaagf1jaf74y9wgp",
+      "published_at": "2026-12-10T00:00:00Z",
+      "summary": "Anthropic 宣布 Claude Duet 正式结束研究预览，取消等待名单，向 Pro、Max、Ultra 和 Team 订阅者开放，支持 iOS、Android、Mac 和网页，暂不覆盖 EEA、英国和瑞士。相比预览版，正式版完成更多工作、减少打扰、与其他 Claude 产品整合更深、展示更多执行过程；发送邮件或购买等重要操作会先询问用户，但已排定的任务不会每次都问。 🔗 阅读原文 via AIHOT · https://aihot.news/items/po0uc8rmzyaagf1jaf74y9wgp",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "f61ca6bcd3a41f1d3f39c90a676e155b1d1ded1a",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -481,25 +468,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "49591ae041310d56f7cc84a1f1c5ec140c0b5d1d",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Google AI Ultra 订阅者可在 Amp、OpenCode 等第三方编码 Agent 中使用 Gemini 4",
-      "url": "https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
-      "published_at": "2026-12-09T22:30:00Z",
-      "summary": "Google 推出试点，Google AI Ultra 订阅者可获独立月度额度，在 Amp、fx from Vercel、Hermes Agent、omp、OpenClaw、OpenCode 和 Pi 中直接使用 Gemini 4 模型，试点持续到 2027 年 1 月 9 日。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jtlb30g27wqyt8d2ost34n8b6",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:agent",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -509,11 +477,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1455,
-      "kept_count": 2,
+      "fetched_count": 1457,
+      "kept_count": 4,
       "error": null,
-      "latency_ms": 610,
-      "checked_at": "2026-12-10T18:57:59.253259Z"
+      "latency_ms": 580,
+      "checked_at": "2026-12-10T23:17:49.478263Z"
     },
     {
       "source_id": "openai-skills",
@@ -524,8 +492,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 206,
-      "checked_at": "2026-12-10T18:57:59.459838Z"
+      "latency_ms": 307,
+      "checked_at": "2026-12-10T23:17:49.785966Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -536,8 +504,8 @@
       "fetched_count": 292,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 125,
-      "checked_at": "2026-12-10T18:57:59.589508Z"
+      "latency_ms": 119,
+      "checked_at": "2026-12-10T23:17:49.908972Z"
     },
     {
       "source_id": "google-deepmind",
@@ -548,8 +516,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 462,
-      "checked_at": "2026-12-10T18:58:00.053143Z"
+      "latency_ms": 220,
+      "checked_at": "2026-12-10T23:17:50.130796Z"
     },
     {
       "source_id": "google-ai",
@@ -558,10 +526,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 159,
-      "checked_at": "2026-12-10T18:58:00.213283Z"
+      "latency_ms": 145,
+      "checked_at": "2026-12-10T23:17:50.277189Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -572,8 +540,8 @@
       "fetched_count": 935,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 286,
-      "checked_at": "2026-12-10T18:58:00.513592Z"
+      "latency_ms": 323,
+      "checked_at": "2026-12-10T23:17:50.611841Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -584,8 +552,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 215,
-      "checked_at": "2026-12-10T18:58:00.728850Z"
+      "latency_ms": 256,
+      "checked_at": "2026-12-10T23:17:50.868996Z"
     },
     {
       "source_id": "github-changelog",
@@ -596,8 +564,8 @@
       "fetched_count": 10,
       "kept_count": 5,
       "error": null,
-      "latency_ms": 32,
-      "checked_at": "2026-12-10T18:58:00.761784Z"
+      "latency_ms": 48,
+      "checked_at": "2026-12-10T23:17:50.918012Z"
     },
     {
       "source_id": "aihot",
@@ -606,10 +574,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 9,
+      "kept_count": 7,
       "error": null,
-      "latency_ms": 2485,
-      "checked_at": "2026-12-10T18:58:03.249297Z"
+      "latency_ms": 2083,
+      "checked_at": "2026-12-10T23:17:53.002527Z"
     }
   ],
   "control_notes": {
