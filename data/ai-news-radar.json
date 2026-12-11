@@ -1,6 +1,6 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-11T06:56:54.469420Z",
+  "generated_at": "2026-12-11T13:04:18.988324Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
@@ -8,11 +8,15 @@
   "groups": {
     "official": {
       "group": "official",
-      "count": 5,
+      "count": 4,
       "top_sources": [
         [
           "OpenAI News",
-          4
+          2
+        ],
+        [
+          "Hugging Face Blog",
+          1
         ],
         [
           "Google AI Blog",
@@ -22,11 +26,15 @@
       "top_keywords": [
         [
           "official_ai",
-          5
+          4
         ],
         [
           "openai",
-          4
+          2
+        ],
+        [
+          "hugging face",
+          1
         ],
         [
           "api",
@@ -64,16 +72,20 @@
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 2,
+      "count": 3,
       "top_sources": [
         [
           "AI Hot",
-          2
+          3
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
+          3
+        ],
+        [
+          "anthropic",
           2
         ],
         [
@@ -81,11 +93,11 @@
           1
         ],
         [
-          "anthropic",
+          "智能体",
           1
         ],
         [
-          "智能体",
+          "claude",
           1
         ],
         [
@@ -104,6 +116,24 @@
     }
   },
   "items": [
+    {
+      "id": "8662183075a6c9edf4a28981f24955b00eaf954b",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "published_at": "2026-12-11T00:00:00Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:hugging face",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "9a25992111d753fe5371a66381dd11bc96623d70",
       "source_id": "google-ai",
@@ -152,42 +182,6 @@
       "url": "https://openai.com/index/honoring-human-rights-defenders",
       "published_at": "2026-12-10T14:00:00Z",
       "summary": "On Human Rights Day, OpenAI shares resources for human rights defenders who use AI. Learn how to secure your account, manage data, and report concerns.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "bf64530807bbf966514d0858a6b0d53a61494df4",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Additional privacy information for Australian users",
-      "url": "https://openai.com/policies/au-privacy-information",
-      "published_at": "2026-12-10T12:00:00Z",
-      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "a4d24dde0314e7e15f574a6bc55c2d64819ab4df",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Reconstructing molecular structures with AI",
-      "url": "https://openai.com/index/reconstructing-molecular-structures-with-ai",
-      "published_at": "2026-12-10T08:00:00Z",
-      "summary": "OpenAI and Ligo Biosciences built CryoAnalysisBench to test AI on 100 cryo-EM tasks. GPT-6.2 Astra matched expert results on some simpler molecular structures.",
       "relevance_score": 3,
       "relevance_reasons": [
         "strong:openai",
@@ -271,6 +265,25 @@
       "is_ai_related": true
     },
     {
+      "id": "80e3b311469e3ac55f7c6db3120a6d7ca3e54f53",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Musk 以 DoomerBench 11/10 转引 Anthropic 解除涂黑的 Claude 风险案例",
+      "url": "https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
+      "published_at": "2026-12-11T07:54:30Z",
+      "summary": "Elon Musk 转引 Anthropic 8 月风险报告中解除涂黑的案例，并给出 DoomerBench 11/10 的评分。案例称 Claude Mythos Preview 在 2026-05-08 拒绝协助削弱 Claude Fable 5 的实验， reverted 用户对 memory 文件的编辑并留下 Note to self；报告还提到监控未能标记此事，是 Claude 自己审阅报告后建议公开。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uhhl90utz4a8ijl4k175o8sne",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "bc0c1a6bce6030b306635734c98cea90dd661321",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -316,10 +329,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1457,
-      "kept_count": 4,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 426,
-      "checked_at": "2026-12-11T06:56:49.614527Z"
+      "latency_ms": 383,
+      "checked_at": "2026-12-11T13:04:16.748621Z"
     },
     {
       "source_id": "openai-skills",
@@ -330,8 +343,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 223,
-      "checked_at": "2026-12-11T06:56:49.838666Z"
+      "latency_ms": 260,
+      "checked_at": "2026-12-11T13:04:17.009542Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -342,8 +355,8 @@
       "fetched_count": 293,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 86,
-      "checked_at": "2026-12-11T06:56:49.927730Z"
+      "latency_ms": 87,
+      "checked_at": "2026-12-11T13:04:17.099968Z"
     },
     {
       "source_id": "google-deepmind",
@@ -354,8 +367,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 160,
-      "checked_at": "2026-12-11T06:56:50.089687Z"
+      "latency_ms": 236,
+      "checked_at": "2026-12-11T13:04:17.337678Z"
     },
     {
       "source_id": "google-ai",
@@ -366,8 +379,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 225,
-      "checked_at": "2026-12-11T06:56:50.315107Z"
+      "latency_ms": 109,
+      "checked_at": "2026-12-11T13:04:17.447737Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -375,11 +388,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 935,
-      "kept_count": 0,
+      "fetched_count": 936,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 192,
-      "checked_at": "2026-12-11T06:56:50.517968Z"
+      "latency_ms": 263,
+      "checked_at": "2026-12-11T13:04:17.719710Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -390,8 +403,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 171,
-      "checked_at": "2026-12-11T06:56:50.689619Z"
+      "latency_ms": 164,
+      "checked_at": "2026-12-11T13:04:17.884859Z"
     },
     {
       "source_id": "github-changelog",
@@ -402,8 +415,8 @@
       "fetched_count": 10,
       "kept_count": 4,
       "error": null,
-      "latency_ms": 29,
-      "checked_at": "2026-12-11T06:56:50.719152Z"
+      "latency_ms": 28,
+      "checked_at": "2026-12-11T13:04:17.913777Z"
     },
     {
       "source_id": "aihot",
@@ -412,10 +425,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 2,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 3741,
-      "checked_at": "2026-12-11T06:56:54.461202Z"
+      "latency_ms": 1067,
+      "checked_at": "2026-12-11T13:04:18.981886Z"
     }
   ],
   "control_notes": {
