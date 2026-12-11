@@ -1,74 +1,14 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-10T23:17:53.009829Z",
+  "generated_at": "2026-12-11T01:46:18.888118Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 18,
+  "item_count": 12,
   "groups": {
-    "aggregate": {
-      "group": "aggregate",
-      "count": 7,
-      "top_sources": [
-        [
-          "AI Hot",
-          7
-        ]
-      ],
-      "top_keywords": [
-        [
-          "aggregate_noise",
-          7
-        ],
-        [
-          "claude",
-          5
-        ],
-        [
-          "anthropic",
-          4
-        ],
-        [
-          "agent",
-          2
-        ],
-        [
-          "codex",
-          1
-        ],
-        [
-          "gemini",
-          1
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "智能体",
-          1
-        ],
-        [
-          "chatgpt",
-          1
-        ],
-        [
-          "llm",
-          1
-        ],
-        [
-          "copilot",
-          1
-        ],
-        [
-          "开发者",
-          1
-        ]
-      ]
-    },
     "official": {
       "group": "official",
-      "count": 6,
+      "count": 5,
       "top_sources": [
         [
           "OpenAI News",
@@ -77,16 +17,12 @@
         [
           "Google AI Blog",
           1
-        ],
-        [
-          "Hugging Face Blog",
-          1
         ]
       ],
       "top_keywords": [
         [
           "official_ai",
-          6
+          5
         ],
         [
           "openai",
@@ -98,10 +34,6 @@
         ],
         [
           "API",
-          1
-        ],
-        [
-          "eval",
           1
         ]
       ]
@@ -129,30 +61,49 @@
           1
         ]
       ]
+    },
+    "aggregate": {
+      "group": "aggregate",
+      "count": 2,
+      "top_sources": [
+        [
+          "AI Hot",
+          2
+        ]
+      ],
+      "top_keywords": [
+        [
+          "aggregate_noise",
+          2
+        ],
+        [
+          "openai",
+          1
+        ],
+        [
+          "anthropic",
+          1
+        ],
+        [
+          "智能体",
+          1
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "copilot",
+          1
+        ],
+        [
+          "开发者",
+          1
+        ]
+      ]
     }
   },
   "items": [
-    {
-      "id": "a5fc49dad8dd395d70941581dc6e8fb5e6024d0a",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "卡兹克开源 Agent Cast Skill，让 Claude、GPT 和 Gemini 在原客户端里互相派活协同",
-      "url": "https://aihot.news/items/h0vjq2ogi3wrfrya4jbqn58gp",
-      "published_at": "2026-12-09T23:56:00Z",
-      "summary": "作者开源了名为 Agent Cast 的 Skill（MIT 协议，地址 https://github.com/KKKKhazix/khazix-skills/tree/main/agent-cast），让用户在 Claude Code、Codex、Antigravity 等原有 Agent 客户端中用一句话调用其他 Agent 协同，无需切换窗口复制粘贴。 🔗 阅读原文 via AIHOT · https://aihot.news/items/h0vjq2ogi3wrfrya4jbqn58gp",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:claude",
-        "strong:codex",
-        "strong:gemini",
-        "strong:agent",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
     {
       "id": "9a25992111d753fe5371a66381dd11bc96623d70",
       "source_id": "google-ai",
@@ -254,7 +205,7 @@
       "title": "Programmatic tool calling in GitHub Copilot",
       "url": "https://blog.github.com/changelog/2026-12-10-programmatic-tool-calling-in-github-copilot",
       "published_at": "2026-12-10T19:34:24Z",
-      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
+      "summary": "You can now opt in to programmatic tool calling in GitHub Copilot CLI, the GitHub Copilot app, Visual Studio Code, and the Copilot SDK, available in public preview. The post Programmatic tool calling in GitHub Copilot appeared first on The GitHub Blog .",
       "relevance_score": 4,
       "relevance_reasons": [
         "weak:tool",
@@ -280,44 +231,6 @@
         "strong:anthropic",
         "strong:智能体",
         "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "a9c0168bbf7a74b86584bc5c098174c6a67d08b4",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "CMU 推出 Safety Nudges 浏览器扩展，在 ChatGPT 和 Claude 对话中实时提示潜在风险",
-      "url": "https://aihot.news/items/mf66px38din3f2j8w1tv5zjpx",
-      "published_at": "2026-12-10T00:07:59Z",
-      "summary": "CMU 团队发布 Safety Nudges，一款 Chrome 扩展，用另一个提供商的外部 LLM 审查 ChatGPT 和 Claude 的对话，按 14 类风险（含过度自信、潜在幻觉、谄媚、拟人化语言、隐私风险）给出上下文警告、风险等级和证据片段。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mf66px38din3f2j8w1tv5zjpx",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:claude",
-        "strong:chatgpt",
-        "strong:llm",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "b92eb25a71f0ae384825b7417458a68e6561df12",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
-      "url": "https://huggingface.co/blog/evaleval-eu-ai-office",
-      "published_at": "2026-12-10T00:00:00Z",
-      "summary": null,
-      "relevance_score": 2,
-      "relevance_reasons": [
-        "weak:eval",
-        "source_prior:official_ai"
       ],
       "is_ai_related": true
     },
@@ -411,63 +324,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "68c1d5452e77265db7a8ea3f8cbb5f54060abe2f",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 推出 Claude 电子表格编辑 Beta 功能，支持 250+ 函数",
-      "url": "https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
-      "published_at": "2026-12-10T00:41:59Z",
-      "summary": "Anthropic 推出 Claude 电子表格编辑功能的 Beta 版，公式保留在单元格中可核查每个数字的来源，Claude 每次改动会以轮廓高亮并支持单独撤销。右键单元格可查看修改历史，支持 250+ 函数和 Excel、CSV、Google Sheets 导入，不含宏、VBA 或实时连接数据，面向 Pro、Max、Ultra、Team 和 Enterprise 用户开放。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f0cqclcxeaqzrww0s0sucjdc6",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "63dc10e6ca6b73f59e7e1a7178a556113c9f7cb6",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude Duet 结束研究预览，正式向 Pro、Max、Ultra 和 Team 订阅者开放",
-      "url": "https://aihot.news/items/po0uc8rmzyaagf1jaf74y9wgp",
-      "published_at": "2026-12-10T00:00:00Z",
-      "summary": "Anthropic 宣布 Claude Duet 正式结束研究预览，取消等待名单，向 Pro、Max、Ultra 和 Team 订阅者开放，支持 iOS、Android、Mac 和网页，暂不覆盖 EEA、英国和瑞士。相比预览版，正式版完成更多工作、减少打扰、与其他 Claude 产品整合更深、展示更多执行过程；发送邮件或购买等重要操作会先询问用户，但已排定的任务不会每次都问。 🔗 阅读原文 via AIHOT · https://aihot.news/items/po0uc8rmzyaagf1jaf74y9wgp",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "f61ca6bcd3a41f1d3f39c90a676e155b1d1ded1a",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
-      "url": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
-      "published_at": "2026-12-10T00:00:00Z",
-      "summary": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -480,8 +336,8 @@
       "fetched_count": 1457,
       "kept_count": 4,
       "error": null,
-      "latency_ms": 580,
-      "checked_at": "2026-12-10T23:17:49.478263Z"
+      "latency_ms": 597,
+      "checked_at": "2026-12-11T01:46:14.075768Z"
     },
     {
       "source_id": "openai-skills",
@@ -492,8 +348,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 307,
-      "checked_at": "2026-12-10T23:17:49.785966Z"
+      "latency_ms": 206,
+      "checked_at": "2026-12-11T01:46:14.282461Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -501,11 +357,11 @@
       "source_type": "public_feed",
       "enabled": true,
       "ok": true,
-      "fetched_count": 292,
+      "fetched_count": 293,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 119,
-      "checked_at": "2026-12-10T23:17:49.908972Z"
+      "latency_ms": 125,
+      "checked_at": "2026-12-11T01:46:14.412114Z"
     },
     {
       "source_id": "google-deepmind",
@@ -516,8 +372,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 220,
-      "checked_at": "2026-12-10T23:17:50.130796Z"
+      "latency_ms": 334,
+      "checked_at": "2026-12-11T01:46:14.748129Z"
     },
     {
       "source_id": "google-ai",
@@ -528,8 +384,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 145,
-      "checked_at": "2026-12-10T23:17:50.277189Z"
+      "latency_ms": 200,
+      "checked_at": "2026-12-11T01:46:14.948820Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -538,10 +394,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 935,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 323,
-      "checked_at": "2026-12-10T23:17:50.611841Z"
+      "latency_ms": 375,
+      "checked_at": "2026-12-11T01:46:15.337469Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -552,8 +408,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 256,
-      "checked_at": "2026-12-10T23:17:50.868996Z"
+      "latency_ms": 190,
+      "checked_at": "2026-12-11T01:46:15.528276Z"
     },
     {
       "source_id": "github-changelog",
@@ -564,8 +420,8 @@
       "fetched_count": 10,
       "kept_count": 5,
       "error": null,
-      "latency_ms": 48,
-      "checked_at": "2026-12-10T23:17:50.918012Z"
+      "latency_ms": 39,
+      "checked_at": "2026-12-11T01:46:15.568398Z"
     },
     {
       "source_id": "aihot",
@@ -574,10 +430,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 7,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 2083,
-      "checked_at": "2026-12-10T23:17:53.002527Z"
+      "latency_ms": 3309,
+      "checked_at": "2026-12-11T01:46:18.879027Z"
     }
   ],
   "control_notes": {
