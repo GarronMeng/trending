@@ -1,36 +1,60 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-11T23:48:54.683476Z",
+  "generated_at": "2026-12-12T01:44:09.654098Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
   "item_count": 15,
   "groups": {
+    "developer": {
+      "group": "developer",
+      "count": 2,
+      "top_sources": [
+        [
+          "GitHub Changelog",
+          2
+        ]
+      ],
+      "top_keywords": [
+        [
+          "copilot",
+          4
+        ],
+        [
+          "agent",
+          2
+        ],
+        [
+          "openai",
+          1
+        ]
+      ]
+    },
     "aggregate": {
       "group": "aggregate",
-      "count": 14,
+      "count": 13,
       "top_sources": [
         [
           "AI Hot",
-          14
+          13
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          14
+          13
         ],
         [
           "openai",
-          6
+          7
         ],
         [
           "claude",
-          6
+          5
         ],
         [
           "anthropic",
-          6
+          5
         ],
         [
           "codex",
@@ -38,18 +62,18 @@
         ],
         [
           "api",
-          3
+          4
         ],
         [
           "API",
-          3
+          4
+        ],
+        [
+          "chatgpt",
+          2
         ],
         [
           "智能体",
-          3
-        ],
-        [
-          "agent",
           2
         ],
         [
@@ -61,33 +85,55 @@
           2
         ],
         [
-          "chatgpt",
-          1
-        ]
-      ]
-    },
-    "official": {
-      "group": "official",
-      "count": 1,
-      "top_sources": [
-        [
-          "Hugging Face Blog",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "hugging face",
-          1
-        ],
-        [
-          "official_ai",
+          "agent",
           1
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "1ce2be5d9e90f8b671555707bea190af76a0950a",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "GPT-6.3 Astra in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
+      "published_at": "2026-12-12T00:36:06Z",
+      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:agent",
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "836ea0088d057fb32248141527c091b78360f5eb",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 发布 GPT-6.3 Astra，实测原生音视频感知与24小时持续模式",
+      "url": "https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
+      "published_at": "2026-12-12T00:02:00Z",
+      "summary": "OpenAI 发布 GPT-6.3 Astra，已在 ChatGPT、Codex 和 API 全面推送，上下文窗口105万 Token，价格不变，订阅可用量提升至上一代3倍，生成速度提升25%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ta7rvstzvsicvx64u69gu3054",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "strong:codex",
+        "weak:api",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "dbb4a2d356cf3f448f4019498243c46b0759e1f1",
       "source_id": "aihot",
@@ -111,6 +157,25 @@
       "is_ai_related": true
     },
     {
+      "id": "e0dde41660a4b4df2478a4ba6e0cb72a68cddbc2",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Improvements to GitHub Copilot usage reporting",
+      "url": "https://blog.github.com/changelog/2026-12-11-two-fixes-to-copilot-usage-reporting-ga",
+      "published_at": "2026-12-12T00:11:13Z",
+      "summary": "We fixed a bug that counted Copilot code review as Copilot cloud agent activity. We also changed how code review sessions are counted, so each review now counts once. You may see lower cloud agent co… The post Improvements to GitHub Copilot usage reporting appeared first on The GitHub Blog .",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:agent",
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "fe8afa299e36a5eb20d80c54dd2d96d467a0e9db",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -128,24 +193,6 @@
         "strong:智能体",
         "weak:评测",
         "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "8662183075a6c9edf4a28981f24955b00eaf954b",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
-      "url": "https://huggingface.co/blog/hf-s3ream",
-      "published_at": "2026-12-11T00:00:00Z",
-      "summary": null,
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:hugging face",
-        "source_prior:official_ai"
       ],
       "is_ai_related": true
     },
@@ -272,26 +319,6 @@
       "is_ai_related": true
     },
     {
-      "id": "1b6962aacfb189f90fa7d05d4cdf916f0265ea4b",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "AMD MOAT 项目用 AI 智能体完成 127 个 CUDA 项目向 ROCm 的移植",
-      "url": "https://aihot.news/items/iyvpsavu7ei1gk00zwr297h7x",
-      "published_at": "2026-12-11T00:00:00Z",
-      "summary": "AMD 介绍 MOAT（Migration Orchestration via Automated Translation）项目，用 Claude Code 或 Codex 等 AI 编码智能体驱动 CUDA 到 HIP 的移植，截至 2026 年 11 月 30 日已完成 127 个移植，向上游提交 119 个 PR、合并 38 个。 🔗 阅读原文 via AIHOT · https://aihot.news/items/iyvpsavu7ei1gk00zwr297h7x",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:claude",
-        "strong:codex",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "57d671c78a5afc81b1086160d0c322e2dd6ab6ad",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -325,25 +352,6 @@
       "relevance_reasons": [
         "strong:anthropic",
         "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "194b691578b70c9fac74ee109b45d3654c5064e8",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 面向防御者发布 AI 转型安全指南系列首篇",
-      "url": "https://aihot.news/items/til6k9p56ewo9v4qp0bqowk4r",
-      "published_at": "2026-12-11T00:00:00Z",
-      "summary": "Anthropic 发布面向防御者的 AI 安全系列首篇，给出六条当前可执行的防御步骤，包括压缩互联网暴露面、24 小时内修补关键漏洞、启用防钓鱼认证、削减长期权限、部署 EDR 和让 Agent 读日志。 🔗 阅读原文 via AIHOT · https://aihot.news/items/til6k9p56ewo9v4qp0bqowk4r",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:agent",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -397,8 +405,8 @@
       "fetched_count": 1459,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 402,
-      "checked_at": "2026-12-11T23:48:50.954807Z"
+      "latency_ms": 431,
+      "checked_at": "2026-12-12T01:44:06.074603Z"
     },
     {
       "source_id": "openai-skills",
@@ -409,8 +417,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 251,
-      "checked_at": "2026-12-11T23:48:51.205966Z"
+      "latency_ms": 268,
+      "checked_at": "2026-12-12T01:44:06.343754Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -421,8 +429,8 @@
       "fetched_count": 293,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 102,
-      "checked_at": "2026-12-11T23:48:51.311077Z"
+      "latency_ms": 112,
+      "checked_at": "2026-12-12T01:44:06.458978Z"
     },
     {
       "source_id": "google-deepmind",
@@ -433,8 +441,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 186,
-      "checked_at": "2026-12-11T23:48:51.498667Z"
+      "latency_ms": 219,
+      "checked_at": "2026-12-12T01:44:06.679429Z"
     },
     {
       "source_id": "google-ai",
@@ -445,8 +453,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 169,
-      "checked_at": "2026-12-11T23:48:51.668354Z"
+      "latency_ms": 339,
+      "checked_at": "2026-12-12T01:44:07.018968Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -455,10 +463,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 937,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 257,
-      "checked_at": "2026-12-11T23:48:51.933512Z"
+      "latency_ms": 292,
+      "checked_at": "2026-12-12T01:44:07.321109Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -469,8 +477,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 236,
-      "checked_at": "2026-12-11T23:48:52.170461Z"
+      "latency_ms": 214,
+      "checked_at": "2026-12-12T01:44:07.536241Z"
     },
     {
       "source_id": "github-changelog",
@@ -479,10 +487,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 41,
-      "checked_at": "2026-12-11T23:48:52.212557Z"
+      "latency_ms": 39,
+      "checked_at": "2026-12-12T01:44:07.575870Z"
     },
     {
       "source_id": "aihot",
@@ -491,10 +499,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 14,
+      "kept_count": 13,
       "error": null,
-      "latency_ms": 2461,
-      "checked_at": "2026-12-11T23:48:54.675063Z"
+      "latency_ms": 2069,
+      "checked_at": "2026-12-12T01:44:09.646180Z"
     }
   ],
   "control_notes": {
