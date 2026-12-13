@@ -1,35 +1,11 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-13T00:22:33.972883Z",
+  "generated_at": "2026-12-13T05:29:23.088422Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 5,
+  "item_count": 4,
   "groups": {
-    "developer": {
-      "group": "developer",
-      "count": 2,
-      "top_sources": [
-        [
-          "GitHub Changelog",
-          2
-        ]
-      ],
-      "top_keywords": [
-        [
-          "copilot",
-          4
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "agent",
-          1
-        ]
-      ]
-    },
     "aggregate": {
       "group": "aggregate",
       "count": 3,
@@ -71,35 +47,27 @@
         [
           "API",
           1
-        ],
+        ]
+      ]
+    },
+    "developer": {
+      "group": "developer",
+      "count": 1,
+      "top_sources": [
         [
-          "评测",
+          "GitHub Changelog",
           1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "copilot",
+          2
         ]
       ]
     }
   },
   "items": [
-    {
-      "id": "1ce2be5d9e90f8b671555707bea190af76a0950a",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "GPT-6.3 Astra in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-11-gpt-6-3-astra-in-github-copilot",
-      "published_at": "2026-12-12T00:36:06Z",
-      "summary": "GPT-6.3 Astra, OpenAI's latest Astra model, is now generally available in GitHub Copilot. It is designed for agentic coding, long-running tasks, and terminal work. In early testing, GPT-6.3 Astra sol… The post GPT-6.3 Astra in GitHub Copilot appeared first on The GitHub Blog .",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:agent",
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
     {
       "id": "76d2e1d26151f637f07b6984b92e5aba379becff",
       "source_id": "aihot",
@@ -159,22 +127,21 @@
       "is_ai_related": true
     },
     {
-      "id": "e252c281badc43b905622e193d193155d83e8e15",
+      "id": "bdb0d689df1be231fe8a69dddd2e4a94a3ae0e7d",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "OpenAI 发布 GPT-6.3 Astra：单任务成本大幅降低，新增 24 小时持久推理与原生音视频",
-      "url": "https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
-      "published_at": "2026-12-12T04:30:34Z",
-      "summary": "OpenAI 在成立 11 周年当天发布旗舰模型 GPT-6.3 Astra，定位为编码、专业工作和设计模型，面向 Plus、Pro、Business、Enterprise、Edu 及 API 开放。官方称其单任务成本显著低于前代，API 定价与 6.2 持平但速度提升约 25%，并新增最长 24 小时的持久推理模式以及原生音频、视频理解能力。第三方评测显示其在多项基准上接近或领先同期前沿模型，同时在成本效率、3D 渲染与设计任务上获得较多正面反馈。 🔗 阅读原文 via AIHOT · https://aihot.news/items/zvkv52vzc923gbdhfjmmabp83",
-      "relevance_score": 4,
+      "title": "OpenAI 发布 GPT-6.3 Astra：Terminal-Bench 4.1 得 67.3%，价格不变",
+      "url": "https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+      "published_at": "2026-12-13T03:17:46Z",
+      "summary": "OpenAI 发布旗舰模型 GPT-6.3 Astra，接替 GPT-6.2 Astra，API 价格不变（$8/$40 每 1M tokens），上下文窗口 1,050,000 tokens。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qmkkrlr6gnhhqguil1f68dxbd",
+      "relevance_score": 3,
       "relevance_reasons": [
         "strong:openai",
         "weak:api",
         "weak:API",
-        "weak:评测",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -190,8 +157,8 @@
       "fetched_count": 1459,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 431,
-      "checked_at": "2026-12-13T00:22:29.647107Z"
+      "latency_ms": 495,
+      "checked_at": "2026-12-13T05:29:16.060680Z"
     },
     {
       "source_id": "openai-skills",
@@ -202,8 +169,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 273,
-      "checked_at": "2026-12-13T00:22:29.921183Z"
+      "latency_ms": 246,
+      "checked_at": "2026-12-13T05:29:16.307669Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -214,8 +181,8 @@
       "fetched_count": 293,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 104,
-      "checked_at": "2026-12-13T00:22:30.028838Z"
+      "latency_ms": 83,
+      "checked_at": "2026-12-13T05:29:16.392943Z"
     },
     {
       "source_id": "google-deepmind",
@@ -226,8 +193,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 202,
-      "checked_at": "2026-12-13T00:22:30.232502Z"
+      "latency_ms": 193,
+      "checked_at": "2026-12-13T05:29:16.587442Z"
     },
     {
       "source_id": "google-ai",
@@ -238,8 +205,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 187,
-      "checked_at": "2026-12-13T00:22:30.420729Z"
+      "latency_ms": 174,
+      "checked_at": "2026-12-13T05:29:16.762121Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -250,8 +217,8 @@
       "fetched_count": 937,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 285,
-      "checked_at": "2026-12-13T00:22:30.715660Z"
+      "latency_ms": 247,
+      "checked_at": "2026-12-13T05:29:17.015811Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -262,8 +229,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 525,
-      "checked_at": "2026-12-13T00:22:31.241361Z"
+      "latency_ms": 224,
+      "checked_at": "2026-12-13T05:29:17.240356Z"
     },
     {
       "source_id": "github-changelog",
@@ -272,10 +239,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 41,
-      "checked_at": "2026-12-13T00:22:31.282659Z"
+      "latency_ms": 36,
+      "checked_at": "2026-12-13T05:29:17.277321Z"
     },
     {
       "source_id": "aihot",
@@ -286,8 +253,8 @@
       "fetched_count": 50,
       "kept_count": 3,
       "error": null,
-      "latency_ms": 2681,
-      "checked_at": "2026-12-13T00:22:33.964643Z"
+      "latency_ms": 5803,
+      "checked_at": "2026-12-13T05:29:23.081001Z"
     }
   ],
   "control_notes": {
