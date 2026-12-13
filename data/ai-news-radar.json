@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-13T18:30:41.583471Z",
+  "generated_at": "2026-12-13T22:03:18.687187Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 4,
+  "item_count": 3,
   "groups": {
     "aggregate": {
       "group": "aggregate",
@@ -21,53 +21,55 @@
           3
         ],
         [
-          "openai",
-          2
-        ],
-        [
           "anthropic",
           2
         ],
         [
           "agent",
-          1
+          2
+        ],
+        [
+          "api",
+          2
+        ],
+        [
+          "API",
+          2
+        ],
+        [
+          "openai",
+          2
         ],
         [
           "claude",
           1
-        ],
-        [
-          "开发者",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
-          1
-        ]
-      ]
-    },
-    "developer": {
-      "group": "developer",
-      "count": 1,
-      "top_sources": [
-        [
-          "GitHub Changelog",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "copilot",
-          2
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "1d7de8e096fae215109a921418e7a5b0078f4517",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+      "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+      "published_at": "2026-12-13T21:00:00Z",
+      "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "strong:agent",
+        "weak:api",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "76d2e1d26151f637f07b6984b92e5aba379becff",
       "source_id": "aihot",
@@ -84,44 +86,6 @@
         "strong:openai",
         "strong:anthropic",
         "strong:agent",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "c875a2b5ceb1e4cfb3402c343a27169bdb890bde",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Decision models in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-12-decision-models-in-github-copilot-cli-and-sdk",
-      "published_at": "2026-12-12T20:14:56Z",
-      "summary": "You can now programmatically use decision models in public preview across the Copilot SDK and all clients. The post Decision models in GitHub Copilot appeared first on The GitHub Blog .",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "e57be5e1f53024dbb2abf56fc9cf033800a2eea7",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
-      "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
-      "published_at": "2026-12-12T19:00:01Z",
-      "summary": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "weak:开发者",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -157,8 +121,8 @@
       "fetched_count": 1459,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 388,
-      "checked_at": "2026-12-13T18:30:36.432153Z"
+      "latency_ms": 372,
+      "checked_at": "2026-12-13T22:03:16.669538Z"
     },
     {
       "source_id": "openai-skills",
@@ -169,8 +133,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 271,
-      "checked_at": "2026-12-13T18:30:36.704282Z"
+      "latency_ms": 231,
+      "checked_at": "2026-12-13T22:03:16.901685Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -181,8 +145,8 @@
       "fetched_count": 293,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 102,
-      "checked_at": "2026-12-13T18:30:36.809211Z"
+      "latency_ms": 88,
+      "checked_at": "2026-12-13T22:03:16.992730Z"
     },
     {
       "source_id": "google-deepmind",
@@ -193,8 +157,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 685,
-      "checked_at": "2026-12-13T18:30:37.495028Z"
+      "latency_ms": 159,
+      "checked_at": "2026-12-13T22:03:17.153136Z"
     },
     {
       "source_id": "google-ai",
@@ -205,8 +169,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 255,
-      "checked_at": "2026-12-13T18:30:37.750880Z"
+      "latency_ms": 186,
+      "checked_at": "2026-12-13T22:03:17.339862Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -217,8 +181,8 @@
       "fetched_count": 937,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 227,
-      "checked_at": "2026-12-13T18:30:37.984841Z"
+      "latency_ms": 241,
+      "checked_at": "2026-12-13T22:03:17.589901Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -229,8 +193,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 264,
-      "checked_at": "2026-12-13T18:30:38.249050Z"
+      "latency_ms": 133,
+      "checked_at": "2026-12-13T22:03:17.724000Z"
     },
     {
       "source_id": "github-changelog",
@@ -239,10 +203,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 42,
-      "checked_at": "2026-12-13T18:30:38.292082Z"
+      "latency_ms": 34,
+      "checked_at": "2026-12-13T22:03:17.758632Z"
     },
     {
       "source_id": "aihot",
@@ -253,8 +217,8 @@
       "fetched_count": 50,
       "kept_count": 3,
       "error": null,
-      "latency_ms": 3283,
-      "checked_at": "2026-12-13T18:30:41.575920Z"
+      "latency_ms": 921,
+      "checked_at": "2026-12-13T22:03:18.680412Z"
     }
   ],
   "control_notes": {
