@@ -1,43 +1,115 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-14T11:52:25.335465Z",
+  "generated_at": "2026-12-14T20:03:44.864175Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 1,
+  "item_count": 14,
   "groups": {
     "aggregate": {
       "group": "aggregate",
-      "count": 1,
+      "count": 10,
       "top_sources": [
         [
           "AI Hot",
-          1
+          10
         ]
       ],
       "top_keywords": [
         [
-          "anthropic",
-          1
-        ],
-        [
-          "claude",
-          1
+          "aggregate_noise",
+          10
         ],
         [
           "agent",
+          4
+        ],
+        [
+          "gemini",
+          4
+        ],
+        [
+          "智能体",
+          3
+        ],
+        [
+          "mcp",
+          3
+        ],
+        [
+          "anthropic",
+          2
+        ],
+        [
+          "claude",
+          2
+        ],
+        [
+          "api",
+          2
+        ],
+        [
+          "API",
+          2
+        ],
+        [
+          "openai",
+          2
+        ],
+        [
+          "chatgpt",
+          2
+        ],
+        [
+          "codex",
+          1
+        ]
+      ]
+    },
+    "official": {
+      "group": "official",
+      "count": 3,
+      "top_sources": [
+        [
+          "OpenAI News",
+          3
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          3
+        ],
+        [
+          "openai",
           1
         ],
+        [
+          "chatgpt",
+          1
+        ],
+        [
+          "codex",
+          1
+        ]
+      ]
+    },
+    "developer": {
+      "group": "developer",
+      "count": 1,
+      "top_sources": [
+        [
+          "GitHub Changelog",
+          1
+        ]
+      ],
+      "top_keywords": [
         [
           "api",
           1
         ],
         [
           "API",
-          1
-        ],
-        [
-          "aggregate_noise",
           1
         ]
       ]
@@ -65,6 +137,255 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
+    },
+    {
+      "id": "e54c24a482b5aa851f64c93634747e3ed65a6605",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
+      "url": "https://openai.com/index/norad-tracks-santa-2026",
+      "published_at": "2026-12-14T20:00:00Z",
+      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "4f97d86e3a76b5c8c935a25c3b7271d00bb9202c",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Meet Skydive",
+      "url": "https://openai.com/index/meet-skydive",
+      "published_at": "2026-12-14T18:00:00Z",
+      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:chatgpt",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "d1f8e4a58ace1007b4c511236b205b421b57b657",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
+      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
+      "published_at": "2026-12-14T00:00:00Z",
+      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:codex",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "853f0754c25a2cc09b1903f432b9fe3be4531348",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google 在多国推出 Gemini 智能体，Gemini 4 Live 全球上线后台任务",
+      "url": "https://aihot.news/items/zzfov1yql6cbzflmogq3cu1o6",
+      "published_at": "2026-12-14T18:52:49Z",
+      "summary": "Google 开始在美国、加拿大、澳大利亚和韩国的 Android、iOS、macOS、Windows 和网页端推出新的 Gemini agent，明年年初将扩展到更多国家。 🔗 阅读原文 via AIHOT · https://aihot.news/items/zzfov1yql6cbzflmogq3cu1o6",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:agent",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "74140f5c2963d07eb6b8356b1a5b71c391e6f02a",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "ChatGPT 与 Codex 共用额度，官方说明订阅计划几项变化",
+      "url": "https://aihot.news/items/em31sb0pwouj6z09m64go6lzb",
+      "published_at": "2026-12-14T18:03:56Z",
+      "summary": "ChatGPT 官方账号说明订阅计划要点：计划内所有模型仍可使用并可自行选择，ChatGPT 与 Codex 现在共用同一使用额度，即时文字聊天不限量且不计入额度，官方还将通过提升模型效率让额度更耐用。详情见帮助文档 https://help.openai.com/en/articles/20001733。 🔗 阅读原文 via AIHOT · https://aihot.news/items/em31sb0pwouj6z09m64go6lzb",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "strong:codex",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "90dc364e7b9a58c047d2ed772ef806432737beb2",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 前沿部署团队详解企业 Agent 生产级基础设施清单",
+      "url": "https://aihot.news/items/rqo0td8eic709x0h41ab4p7iy",
+      "published_at": "2026-12-14T00:00:00Z",
+      "summary": "Anthropic 前沿部署工程师发布实践文章，指出拖慢 Agent 项目的主要是周边基础设施而非模型本身。调研 15 位 FDE 中 14 位称开工时所需基础设施未就绪，有项目数据接入耗时约五个月、生产 MCP 服务器约两个月。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rqo0td8eic709x0h41ab4p7iy",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:agent",
+        "strong:mcp",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "f87876be9dd2b8afb2b2cef7b4dd4b1c1b5dad86",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Microsoft 研究发现 Claude Opus 5.5 仅改 0.04–0.39% 权重即可移除 Qwen3-14B 与 Qwen3.5-27B 的拒绝行为，但 Fool's Gold 防御仍然有效",
+      "url": "https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l",
+      "published_at": "2026-12-14T17:01:03Z",
+      "summary": "Microsoft Azure 研究人员让 Claude Opus 5.5 通过 MCP 工具直接编辑权重，仅改动 0.04–0.39% 即移除 Qwen3-14B 和 Qwen3.5-27B 的拒绝行为，MMLU 和 IFEval 变化不超过 0.1 点，改动量远小于 Heretic。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hvw8vgsunz0boqvvgue1ujs3l",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:claude",
+        "strong:mcp",
+        "weak:eval",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "58f6d7734341badba556577d3fff72aadbfbdd8e",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "可灵发布 Kling 4.5 Preview：单次生成最长 45 秒视频",
+      "url": "https://aihot.news/items/znqcu4aylkpngn8lw72topfp6",
+      "published_at": "2026-12-14T15:01:14Z",
+      "summary": "可灵（Kling）发布 Kling 4.5 Preview，向订阅者开放，并为部分企业客户和开发者提供 API 访问及 MCP、CLI 支持。模型单次可生成最长 45 秒视频，提示词最多支持 16,000 token，并新增 480p 低成本草稿模式、18 种新语言的对话支持，以及随剧情演进的立体声音乐生成。 🔗 阅读原文 via AIHOT · https://aihot.news/items/znqcu4aylkpngn8lw72topfp6",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:mcp",
+        "weak:api",
+        "weak:开发者",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "b69cfa891cf91374a0edbeec4c2a89d7480953f3",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion",
+      "published_at": "2026-12-14T18:03:52Z",
+      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "weak:api",
+        "weak:API"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "b62cd14bc74dd112221d0cc0e0a2aaae53640314",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 发布 Skydive：macOS 端 ChatGPT 语音操控电脑的新界面",
+      "url": "https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+      "published_at": "2026-12-14T18:00:00Z",
+      "summary": "OpenAI 推出 Skydive，一个内置于 macOS ChatGPT 桌面应用的电脑操作界面，用户通过语音或文字指挥它实时点击、输入和导航，速度比现有 ChatGPT computer use 快 10 倍以上。 🔗 阅读原文 via AIHOT · https://aihot.news/items/bmyeqhrjzv7kug05nh2vpkmmo",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "8de384b1d119a2a5e726323a3a8eca3048a103da",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Gemini 应用上线 Agent 优先的新体验",
+      "url": "https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o",
+      "published_at": "2026-12-14T17:34:58Z",
+      "summary": "Logan Kilpatrick 宣布 Gemini 应用上线全新的 Agent 优先体验。新体验支持在单一连续会话线程中使用 Gemini、通过 iMessage 集成访问，以及基于个人上下文主动推送提醒。作者称已使用数周，感觉像魔法。 🔗 阅读原文 via AIHOT · https://aihot.news/items/l9iqjr2b24van64fqxwfdbu8o",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:agent",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "bc7b38699e267de392733fbea8e1fe55a49ea3de",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google 在 Gemini Live 推出免费智能体能力，覆盖 70+ 语言",
+      "url": "https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h",
+      "published_at": "2026-12-14T17:10:13Z",
+      "summary": "Google 宣布在 Android 和 iOS 的 Gemini Live 中推出新的智能体能力，面向 70+ 语言免费开放。用户可指向摄像头或共享屏幕将所见内容转为 Docs、Sheets 或愿望清单，用自然语音交办多项事务、中途停顿或改变方向，并可在挂断电话后由 Gemini 继续代办。 🔗 阅读原文 via AIHOT · https://aihot.news/items/plh9wc09o6hvzwp09jqr0ga9h",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "a97c04c9dded69c0e17199d4623e9fdb831548fc",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Gemini 智能体功能上线：持续会话、多任务委派与免费 Gemini Live 更新",
+      "url": "https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+      "published_at": "2026-12-14T17:04:10Z",
+      "summary": "Google Gemini 宣布新的智能体功能开始推出：支持单一持续会话、晨间简报与紧急事项提醒，并可同时委派多个任务（如查找优惠、致电本地商家、用 Google Pay 结账），实时查看进度并随时接手。 🔗 阅读原文 via AIHOT · https://aihot.news/items/q9n0abof5x8p52jx77ixuaccb",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -74,11 +395,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1459,
-      "kept_count": 0,
+      "fetched_count": 1462,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 376,
-      "checked_at": "2026-12-14T11:52:21.719093Z"
+      "latency_ms": 507,
+      "checked_at": "2026-12-14T20:03:40.628933Z"
     },
     {
       "source_id": "openai-skills",
@@ -89,8 +410,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 288,
-      "checked_at": "2026-12-14T11:52:22.008049Z"
+      "latency_ms": 187,
+      "checked_at": "2026-12-14T20:03:40.816561Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -101,8 +422,8 @@
       "fetched_count": 293,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 93,
-      "checked_at": "2026-12-14T11:52:22.103911Z"
+      "latency_ms": 101,
+      "checked_at": "2026-12-14T20:03:40.922569Z"
     },
     {
       "source_id": "google-deepmind",
@@ -113,8 +434,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 206,
-      "checked_at": "2026-12-14T11:52:22.311016Z"
+      "latency_ms": 119,
+      "checked_at": "2026-12-14T20:03:41.043908Z"
     },
     {
       "source_id": "google-ai",
@@ -125,8 +446,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 171,
-      "checked_at": "2026-12-14T11:52:22.482316Z"
+      "latency_ms": 182,
+      "checked_at": "2026-12-14T20:03:41.226627Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -137,8 +458,8 @@
       "fetched_count": 937,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 236,
-      "checked_at": "2026-12-14T11:52:22.725738Z"
+      "latency_ms": 330,
+      "checked_at": "2026-12-14T20:03:41.570400Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -149,8 +470,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 298,
-      "checked_at": "2026-12-14T11:52:23.024383Z"
+      "latency_ms": 163,
+      "checked_at": "2026-12-14T20:03:41.734134Z"
     },
     {
       "source_id": "github-changelog",
@@ -159,10 +480,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 33,
-      "checked_at": "2026-12-14T11:52:23.057707Z"
+      "latency_ms": 34,
+      "checked_at": "2026-12-14T20:03:41.768564Z"
     },
     {
       "source_id": "aihot",
@@ -171,10 +492,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 1,
+      "kept_count": 10,
       "error": null,
-      "latency_ms": 2270,
-      "checked_at": "2026-12-14T11:52:25.328139Z"
+      "latency_ms": 3084,
+      "checked_at": "2026-12-14T20:03:44.854298Z"
     }
   ],
   "control_notes": {
