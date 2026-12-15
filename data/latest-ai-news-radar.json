@@ -1,115 +1,107 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-14T20:03:44.864175Z",
+  "generated_at": "2026-12-15T02:25:20.821262Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
   "item_count": 14,
   "groups": {
+    "official": {
+      "group": "official",
+      "count": 5,
+      "top_sources": [
+        [
+          "OpenAI News",
+          4
+        ],
+        [
+          "Hugging Face Blog",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          5
+        ],
+        [
+          "openai",
+          2
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "agents",
+          1
+        ],
+        [
+          "chatgpt",
+          1
+        ],
+        [
+          "inference",
+          1
+        ]
+      ]
+    },
     "aggregate": {
       "group": "aggregate",
-      "count": 10,
+      "count": 9,
       "top_sources": [
         [
           "AI Hot",
-          10
+          9
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          10
-        ],
-        [
-          "agent",
-          4
+          9
         ],
         [
           "gemini",
           4
         ],
         [
+          "agent",
+          3
+        ],
+        [
           "智能体",
           3
         ],
         [
-          "mcp",
-          3
+          "openai",
+          2
         ],
         [
-          "anthropic",
+          "chatgpt",
           2
+        ],
+        [
+          "mcp",
+          2
+        ],
+        [
+          "api",
+          2
+        ],
+        [
+          "API",
+          2
+        ],
+        [
+          "codex",
+          1
         ],
         [
           "claude",
-          2
-        ],
-        [
-          "api",
-          2
-        ],
-        [
-          "API",
-          2
-        ],
-        [
-          "openai",
-          2
-        ],
-        [
-          "chatgpt",
-          2
-        ],
-        [
-          "codex",
-          1
-        ]
-      ]
-    },
-    "official": {
-      "group": "official",
-      "count": 3,
-      "top_sources": [
-        [
-          "OpenAI News",
-          3
-        ]
-      ],
-      "top_keywords": [
-        [
-          "official_ai",
-          3
-        ],
-        [
-          "openai",
           1
         ],
         [
-          "chatgpt",
-          1
-        ],
-        [
-          "codex",
-          1
-        ]
-      ]
-    },
-    "developer": {
-      "group": "developer",
-      "count": 1,
-      "top_sources": [
-        [
-          "GitHub Changelog",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
+          "eval",
           1
         ]
       ]
@@ -117,24 +109,21 @@
   },
   "items": [
     {
-      "id": "1d7de8e096fae215109a921418e7a5b0078f4517",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
-      "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
-      "published_at": "2026-12-13T21:00:00Z",
-      "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
-      "relevance_score": 7,
+      "id": "289d3c560260dc5f050187fec28c9525dc36cb13",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Is insurance the answer?",
+      "url": "https://openai.com/index/is-insurance-the-answer",
+      "published_at": "2026-12-14T18:00:00Z",
+      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
+      "relevance_score": 5,
       "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
         "strong:agent",
-        "weak:api",
-        "weak:API",
-        "source_penalty:aggregate_noise"
+        "strong:agents",
+        "source_prior:official_ai"
       ],
       "is_ai_related": true
     },
@@ -175,19 +164,37 @@
       "is_ai_related": true
     },
     {
-      "id": "d1f8e4a58ace1007b4c511236b205b421b57b657",
+      "id": "3c4fc3fdd70b8006454a3e3ac66806f4460f3dc9",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "source_type": "official_rss",
       "source_group": "official",
       "source_weight": 5,
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "published_at": "2026-12-14T00:00:00Z",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
+      "title": "Preserving human understanding in the age of superintelligence",
+      "url": "https://openai.com/index/preserving-human-understanding",
+      "published_at": "2026-12-14T12:00:00Z",
+      "summary": "OpenAI outlines how it plans to keep AI research under human direction and why it will not pursue full recursive self-improvement.",
       "relevance_score": 3,
       "relevance_reasons": [
-        "strong:codex",
+        "strong:openai",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "5a771eea0dfe6258d362cce8ecdc0742be2215aa",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Programmatic Inference: Compiling Requests into Self-Verifying Programs",
+      "url": "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "published_at": "2026-12-14T21:49:44Z",
+      "summary": null,
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "weak:inference",
         "source_prior:official_ai"
       ],
       "is_ai_related": true
@@ -233,26 +240,6 @@
       "is_ai_related": true
     },
     {
-      "id": "90dc364e7b9a58c047d2ed772ef806432737beb2",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 前沿部署团队详解企业 Agent 生产级基础设施清单",
-      "url": "https://aihot.news/items/rqo0td8eic709x0h41ab4p7iy",
-      "published_at": "2026-12-14T00:00:00Z",
-      "summary": "Anthropic 前沿部署工程师发布实践文章，指出拖慢 Agent 项目的主要是周边基础设施而非模型本身。调研 15 位 FDE 中 14 位称开工时所需基础设施未就绪，有项目数据接入耗时约五个月、生产 MCP 服务器约两个月。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rqo0td8eic709x0h41ab4p7iy",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:agent",
-        "strong:mcp",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "f87876be9dd2b8afb2b2cef7b4dd4b1c1b5dad86",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -290,24 +277,6 @@
         "weak:开发者",
         "weak:API",
         "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "b69cfa891cf91374a0edbeec4c2a89d7480953f3",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Code scanning webhook for completed SARIF uploads",
-      "url": "https://blog.github.com/changelog/2026-12-14-new-webhook-event-for-sarif-processing-completion",
-      "published_at": "2026-12-14T18:03:52Z",
-      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
-      "relevance_score": 2,
-      "relevance_reasons": [
-        "weak:api",
-        "weak:API"
       ],
       "is_ai_related": true
     },
@@ -386,6 +355,26 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
+    },
+    {
+      "id": "db040fa3e14b7b39a006417b88c06773ad83bad0",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Sakana AI 发布 Sakana Code 开源编码 Agent 与 Fugu Max v2 编排模型",
+      "url": "https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
+      "published_at": "2026-12-14T15:00:00Z",
+      "summary": "Sakana AI 发布开源编码 Agent Sakana Code（核心引擎与 CLI 以 Apache 2.0 协议上架 GitHub）和新一代编排模型 Fugu Max v2，默认搭配使用，API 定价为每 1M 输入/输出/缓存 token $1.0/$4.5/$0.1。 🔗 阅读原文 via AIHOT · https://aihot.news/items/i61lr1grz1yxgikhrvdru95ba",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:agent",
+        "weak:api",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -395,11 +384,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1462,
-      "kept_count": 3,
+      "fetched_count": 1466,
+      "kept_count": 4,
       "error": null,
-      "latency_ms": 507,
-      "checked_at": "2026-12-14T20:03:40.628933Z"
+      "latency_ms": 410,
+      "checked_at": "2026-12-15T02:25:08.526614Z"
     },
     {
       "source_id": "openai-skills",
@@ -410,8 +399,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 187,
-      "checked_at": "2026-12-14T20:03:40.816561Z"
+      "latency_ms": 289,
+      "checked_at": "2026-12-15T02:25:08.816262Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -423,7 +412,7 @@
       "kept_count": 0,
       "error": null,
       "latency_ms": 101,
-      "checked_at": "2026-12-14T20:03:40.922569Z"
+      "checked_at": "2026-12-15T02:25:08.919552Z"
     },
     {
       "source_id": "google-deepmind",
@@ -434,8 +423,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 119,
-      "checked_at": "2026-12-14T20:03:41.043908Z"
+      "latency_ms": 188,
+      "checked_at": "2026-12-15T02:25:09.109297Z"
     },
     {
       "source_id": "google-ai",
@@ -446,8 +435,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 182,
-      "checked_at": "2026-12-14T20:03:41.226627Z"
+      "latency_ms": 6725,
+      "checked_at": "2026-12-15T02:25:15.834998Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -456,10 +445,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 937,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 330,
-      "checked_at": "2026-12-14T20:03:41.570400Z"
+      "latency_ms": 225,
+      "checked_at": "2026-12-15T02:25:16.067470Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -470,8 +459,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 163,
-      "checked_at": "2026-12-14T20:03:41.734134Z"
+      "latency_ms": 242,
+      "checked_at": "2026-12-15T02:25:16.309776Z"
     },
     {
       "source_id": "github-changelog",
@@ -480,10 +469,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 34,
-      "checked_at": "2026-12-14T20:03:41.768564Z"
+      "latency_ms": 44,
+      "checked_at": "2026-12-15T02:25:16.354066Z"
     },
     {
       "source_id": "aihot",
@@ -492,10 +481,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 10,
+      "kept_count": 9,
       "error": null,
-      "latency_ms": 3084,
-      "checked_at": "2026-12-14T20:03:44.854298Z"
+      "latency_ms": 4458,
+      "checked_at": "2026-12-15T02:25:20.812904Z"
     }
   ],
   "control_notes": {
