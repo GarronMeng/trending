@@ -1,63 +1,11 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-15T17:52:22.017713Z",
+  "generated_at": "2026-12-15T23:52:55.748575Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 8,
-  "item_count": 15,
+  "item_count": 17,
   "groups": {
-    "official": {
-      "group": "official",
-      "count": 7,
-      "top_sources": [
-        [
-          "OpenAI News",
-          5
-        ],
-        [
-          "Google AI Blog",
-          1
-        ],
-        [
-          "GitHub AI & ML",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "official_ai",
-          7
-        ],
-        [
-          "agent",
-          3
-        ],
-        [
-          "agents",
-          2
-        ],
-        [
-          "gemini",
-          1
-        ],
-        [
-          "copilot",
-          1
-        ],
-        [
-          "codex",
-          1
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "chatgpt",
-          1
-        ]
-      ]
-    },
     "developer": {
       "group": "developer",
       "count": 7,
@@ -70,11 +18,15 @@
       "top_keywords": [
         [
           "copilot",
-          10
+          12
         ],
         [
           "agent",
           3
+        ],
+        [
+          "claude",
+          1
         ],
         [
           "tool",
@@ -91,13 +43,65 @@
         [
           "changelog",
           1
+        ]
+      ]
+    },
+    "official": {
+      "group": "official",
+      "count": 9,
+      "top_sources": [
+        [
+          "OpenAI News",
+          3
         ],
         [
-          "api",
+          "Google AI Blog",
+          2
+        ],
+        [
+          "Google DeepMind",
+          2
+        ],
+        [
+          "Hugging Face Blog",
           1
         ],
         [
-          "API",
+          "GitHub AI & ML",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          9
+        ],
+        [
+          "agent",
+          3
+        ],
+        [
+          "gemini",
+          3
+        ],
+        [
+          "agents",
+          1
+        ],
+        [
+          "llm",
+          1
+        ],
+        [
+          "openai",
+          1
+        ],
+        [
+          "copilot",
+          1
+        ],
+        [
+          "codex",
           1
         ]
       ]
@@ -125,6 +129,26 @@
   },
   "items": [
     {
+      "id": "1450e2a407188871503870cfd39ae7e24953b481",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "GitHub Copilot models deprecated on December 14, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
+      "published_at": "2026-12-15T21:59:30Z",
+      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog .",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:claude",
+        "strong:agent",
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "c20680a893b94f676caa0c834ba508bc345d570e",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
@@ -144,20 +168,73 @@
       "is_ai_related": true
     },
     {
-      "id": "289d3c560260dc5f050187fec28c9525dc36cb13",
+      "id": "4f0c86c92701bda75d536cb0279b003bc2a8a4d1",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+      "published_at": "2026-12-15T18:00:53Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:llm",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "bbfdf04c4521b690aab3fe891b0bfaf26befd89e",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
       "source_type": "official_rss",
       "source_group": "official",
       "source_weight": 5,
-      "title": "Is insurance the answer?",
-      "url": "https://openai.com/index/is-insurance-the-answer",
-      "published_at": "2026-12-14T18:00:00Z",
-      "summary": "Dean Ball explores how insurers could use independent assessments to price the risk of losing control of frontier AI agents inside research labs.",
-      "relevance_score": 5,
+      "title": "Dynamic Weird Machine Programming",
+      "url": "https://openai.com/index/dynamic-weird-machine-programming",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "060c9071351b654dc6d943e4d8dc1a40ccbac092",
+      "source_id": "google-ai",
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "a video showing the flow launch film",
+      "relevance_score": 3,
       "relevance_reasons": [
         "strong:agent",
-        "strong:agents",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "c9cc1c08bcd7a65ae58f940691540f3f5cfb6537",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
+      "published_at": "2026-12-15T17:53:30Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
         "source_prior:official_ai"
       ],
       "is_ai_related": true
@@ -196,25 +273,6 @@
         "strong:agent",
         "weak:copilot",
         "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "764cb8be813c898ec215f8894bc7eb1e614fd6e3",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "New ways to build and test with Copilot in the cloud",
-      "url": "https://blog.github.com/changelog/2026-12-15-new-ways-to-build-and-test-with-copilot-in-the-cloud",
-      "published_at": "2026-12-15T15:42:40Z",
-      "summary": "You can now work more directly with GitHub Copilot agent sessions running in cloud sandboxes. With filesystem access, a terminal, port forwarding, and Tailscale connectivity, you can inspect Copilot'… The post New ways to build and test with Copilot in the cloud appeared first on The GitHub Blog .",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:agent",
-        "weak:copilot",
-        "source:copilot"
       ],
       "is_ai_related": true
     },
@@ -258,6 +316,24 @@
       "is_ai_related": true
     },
     {
+      "id": "46241fa3dd145231aa57a86546df3ec1f3da2593",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Gemini Decision 2: A frontier decision model",
+      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
+      "published_at": "2026-12-15T09:55:26Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "3c0a8b2304a3de0c3a36ae68c4b552827273cba4",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
@@ -271,42 +347,6 @@
       "relevance_score": 3,
       "relevance_reasons": [
         "strong:codex",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "e54c24a482b5aa851f64c93634747e3ed65a6605",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
-      "url": "https://openai.com/index/norad-tracks-santa-2026",
-      "published_at": "2026-12-14T20:00:00Z",
-      "summary": "Explore three holiday activities from OpenAI and NORAD in the Holiday Workshop. Dress up an elf, design your own toy, or put your own spin on a classic holiday story.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "4f97d86e3a76b5c8c935a25c3b7271d00bb9202c",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Meet Skydive",
-      "url": "https://openai.com/index/meet-skydive",
-      "published_at": "2026-12-14T18:00:00Z",
-      "summary": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:chatgpt",
         "source_prior:official_ai"
       ],
       "is_ai_related": true
@@ -349,6 +389,24 @@
       "is_ai_related": true
     },
     {
+      "id": "6456d9b42e70f241314140d4196549f96961c1d4",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
+      "published_at": "2026-12-15T21:31:11Z",
+      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "0183b4bb9d49496f8a519bdb875d1b1e70757ae6",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -376,30 +434,12 @@
       "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
       "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
       "published_at": "2026-12-15T00:00:00Z",
-      "summary": "How a Russia-based operation misused Claude to deceptively recruit foreign nationals for the war in Ukraine, and how we disrupted it.",
+      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
       "relevance_score": 3,
       "relevance_reasons": [
         "strong:claude",
         "source:claude",
         "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "60b91008e84d8f3842449909ab4616ef4b611e53",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Trigger Dependabot version updates with the REST API",
-      "url": "https://blog.github.com/changelog/2026-12-15-trigger-version-updates-from-the-dependabot-api-ga",
-      "published_at": "2026-12-15T14:31:48Z",
-      "summary": "You can now trigger Dependabot version updates using the REST API, including: The post Trigger Dependabot version updates with the REST API appeared first on The GitHub Blog .",
-      "relevance_score": 2,
-      "relevance_reasons": [
-        "weak:api",
-        "weak:API"
       ],
       "is_ai_related": true
     }
@@ -411,11 +451,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1468,
-      "kept_count": 5,
+      "fetched_count": 1470,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 663,
-      "checked_at": "2026-12-15T17:52:06.982616Z"
+      "latency_ms": 426,
+      "checked_at": "2026-12-15T23:52:41.798908Z"
     },
     {
       "source_id": "openai-skills",
@@ -426,8 +466,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 346,
-      "checked_at": "2026-12-15T17:52:07.329447Z"
+      "latency_ms": 249,
+      "checked_at": "2026-12-15T23:52:42.048219Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -435,11 +475,11 @@
       "source_type": "public_feed",
       "enabled": true,
       "ok": true,
-      "fetched_count": 294,
+      "fetched_count": 295,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 151,
-      "checked_at": "2026-12-15T17:52:07.485294Z"
+      "latency_ms": 108,
+      "checked_at": "2026-12-15T23:52:42.160125Z"
     },
     {
       "source_id": "google-deepmind",
@@ -448,10 +488,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 0,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 462,
-      "checked_at": "2026-12-15T17:52:07.949348Z"
+      "latency_ms": 200,
+      "checked_at": "2026-12-15T23:52:42.362050Z"
     },
     {
       "source_id": "google-ai",
@@ -460,10 +500,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 1,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 193,
-      "checked_at": "2026-12-15T17:52:08.143453Z"
+      "latency_ms": 230,
+      "checked_at": "2026-12-15T23:52:42.592629Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -472,10 +512,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 939,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 336,
-      "checked_at": "2026-12-15T17:52:08.493896Z"
+      "latency_ms": 254,
+      "checked_at": "2026-12-15T23:52:42.857287Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -486,8 +526,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 293,
-      "checked_at": "2026-12-15T17:52:08.787457Z"
+      "latency_ms": 363,
+      "checked_at": "2026-12-15T23:52:43.221183Z"
     },
     {
       "source_id": "github-changelog",
@@ -498,8 +538,8 @@
       "fetched_count": 10,
       "kept_count": 7,
       "error": null,
-      "latency_ms": 59,
-      "checked_at": "2026-12-15T17:52:08.847431Z"
+      "latency_ms": 37,
+      "checked_at": "2026-12-15T23:52:43.259408Z"
     },
     {
       "source_id": "aihot",
@@ -510,8 +550,8 @@
       "fetched_count": 0,
       "kept_count": 0,
       "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml",
-      "latency_ms": 13161,
-      "checked_at": "2026-12-15T17:52:22.009153Z"
+      "latency_ms": 12480,
+      "checked_at": "2026-12-15T23:52:55.739970Z"
     }
   ],
   "control_notes": {
