@@ -1,11 +1,67 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-16T06:53:28.301473Z",
+  "generated_at": "2026-12-16T10:44:43.889012Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 22,
+  "item_count": 19,
   "groups": {
+    "official": {
+      "group": "official",
+      "count": 7,
+      "top_sources": [
+        [
+          "OpenAI News",
+          2
+        ],
+        [
+          "Google AI Blog",
+          2
+        ],
+        [
+          "Hugging Face Blog",
+          1
+        ],
+        [
+          "Google DeepMind",
+          1
+        ],
+        [
+          "GitHub AI & ML",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          7
+        ],
+        [
+          "openai",
+          2
+        ],
+        [
+          "agent",
+          2
+        ],
+        [
+          "gemini",
+          2
+        ],
+        [
+          "codex",
+          1
+        ],
+        [
+          "llm",
+          1
+        ],
+        [
+          "copilot",
+          1
+        ]
+      ]
+    },
     "developer": {
       "group": "developer",
       "count": 7,
@@ -42,106 +98,38 @@
         ]
       ]
     },
-    "official": {
-      "group": "official",
-      "count": 8,
-      "top_sources": [
-        [
-          "OpenAI News",
-          2
-        ],
-        [
-          "Google AI Blog",
-          2
-        ],
-        [
-          "Google DeepMind",
-          2
-        ],
-        [
-          "Hugging Face Blog",
-          1
-        ],
-        [
-          "GitHub AI & ML",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "official_ai",
-          8
-        ],
-        [
-          "gemini",
-          3
-        ],
-        [
-          "agent",
-          2
-        ],
-        [
-          "llm",
-          1
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "copilot",
-          1
-        ],
-        [
-          "codex",
-          1
-        ]
-      ]
-    },
     "aggregate": {
       "group": "aggregate",
-      "count": 7,
+      "count": 5,
       "top_sources": [
         [
           "AI Hot",
-          7
+          5
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          7
-        ],
-        [
-          "gemini",
-          3
-        ],
-        [
-          "openai",
-          3
+          5
         ],
         [
           "智能体",
           3
         ],
         [
-          "deepmind",
+          "gemini",
+          2
+        ],
+        [
+          "openai",
           2
         ],
         [
           "codex",
-          2
-        ],
-        [
-          "api",
           1
         ],
         [
-          "API",
-          1
-        ],
-        [
-          "chatgpt",
+          "deepmind",
           1
         ],
         [
@@ -152,6 +140,25 @@
     }
   },
   "items": [
+    {
+      "id": "034515eaeffd5e1c359fe8a3ed5888a64a34f6e6",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "How Deutsche Telekom turns conversation into connection",
+      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:codex",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "1450e2a407188871503870cfd39ae7e24953b481",
       "source_id": "github-changelog",
@@ -321,42 +328,6 @@
       "is_ai_related": true
     },
     {
-      "id": "46241fa3dd145231aa57a86546df3ec1f3da2593",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Gemini Decision 2: A frontier decision model",
-      "url": "https://deepmind.google/blog/gemini-decision-2-a-frontier-decision-model",
-      "published_at": "2026-12-15T09:55:26Z",
-      "summary": null,
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "3c0a8b2304a3de0c3a36ae68c4b552827273cba4",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "How Meesho lets AI clear low-risk pull requests",
-      "url": "https://openai.com/business/customer-stories/meesho-code-review-codex",
-      "published_at": "2026-12-15T08:00:00Z",
-      "summary": "Built with GPT‑6.1 Sol and the Codex SDK, Meesho’s code review system checks for proven bugs and flags higher-risk changes for human review.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:codex",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "06a9fce237ff953095d7264ca3ad7ac0c19bd5df",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -371,47 +342,6 @@
       "relevance_reasons": [
         "strong:agent",
         "strong:agents"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "5ff3d4ee46d1f72a51cd5ce21755c44d095eecb0",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
-      "url": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
-      "published_at": "2026-12-15T09:55:26Z",
-      "summary": "Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:deepmind",
-        "weak:api",
-        "weak:API",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "21cff0e4f2bc3f71560ffea0e0c03ff9869fa2ba",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
-      "url": "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
-      "published_at": "2026-12-15T07:03:53Z",
-      "summary": "OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。 🔗 阅读原文 via AIHOT · https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:chatgpt",
-        "strong:codex",
-        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -572,11 +502,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1470,
+      "fetched_count": 1471,
       "kept_count": 2,
       "error": null,
       "latency_ms": 487,
-      "checked_at": "2026-12-16T06:53:20.086545Z"
+      "checked_at": "2026-12-16T10:44:40.995049Z"
     },
     {
       "source_id": "openai-skills",
@@ -587,8 +517,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 340,
-      "checked_at": "2026-12-16T06:53:20.427086Z"
+      "latency_ms": 306,
+      "checked_at": "2026-12-16T10:44:41.301339Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -599,8 +529,8 @@
       "fetched_count": 295,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 101,
-      "checked_at": "2026-12-16T06:53:20.531492Z"
+      "latency_ms": 91,
+      "checked_at": "2026-12-16T10:44:41.396338Z"
     },
     {
       "source_id": "google-deepmind",
@@ -609,10 +539,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 144,
-      "checked_at": "2026-12-16T06:53:20.676856Z"
+      "latency_ms": 138,
+      "checked_at": "2026-12-16T10:44:41.536343Z"
     },
     {
       "source_id": "google-ai",
@@ -623,8 +553,8 @@
       "fetched_count": 20,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 170,
-      "checked_at": "2026-12-16T06:53:20.847406Z"
+      "latency_ms": 156,
+      "checked_at": "2026-12-16T10:44:41.693119Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -635,8 +565,8 @@
       "fetched_count": 939,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 240,
-      "checked_at": "2026-12-16T06:53:21.096988Z"
+      "latency_ms": 276,
+      "checked_at": "2026-12-16T10:44:41.980395Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -647,8 +577,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 182,
-      "checked_at": "2026-12-16T06:53:21.279543Z"
+      "latency_ms": 151,
+      "checked_at": "2026-12-16T10:44:42.131770Z"
     },
     {
       "source_id": "github-changelog",
@@ -659,8 +589,8 @@
       "fetched_count": 10,
       "kept_count": 7,
       "error": null,
-      "latency_ms": 32,
-      "checked_at": "2026-12-16T06:53:21.312109Z"
+      "latency_ms": 25,
+      "checked_at": "2026-12-16T10:44:42.158030Z"
     },
     {
       "source_id": "aihot",
@@ -669,10 +599,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 7,
+      "kept_count": 5,
       "error": null,
-      "latency_ms": 6981,
-      "checked_at": "2026-12-16T06:53:28.294053Z"
+      "latency_ms": 1722,
+      "checked_at": "2026-12-16T10:44:43.880926Z"
     }
   ],
   "control_notes": {
