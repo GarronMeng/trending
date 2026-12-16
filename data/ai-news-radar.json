@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-16T19:02:54.060847Z",
+  "generated_at": "2026-12-16T22:01:34.482913Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 17,
+  "item_count": 21,
   "groups": {
     "developer": {
       "group": "developer",
@@ -18,7 +18,15 @@
       "top_keywords": [
         [
           "copilot",
-          8
+          6
+        ],
+        [
+          "api",
+          2
+        ],
+        [
+          "API",
+          2
         ],
         [
           "mcp",
@@ -29,37 +37,29 @@
           1
         ],
         [
-          "claude",
-          1
-        ],
-        [
           "agent",
           1
         ],
         [
+          "workflow",
+          1
+        ],
+        [
           "eval",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
           1
         ]
       ]
     },
     "official": {
       "group": "official",
-      "count": 5,
+      "count": 6,
       "top_sources": [
         [
-          "OpenAI News",
-          1
+          "Google DeepMind",
+          2
         ],
         [
-          "Google DeepMind",
+          "OpenAI News",
           1
         ],
         [
@@ -78,11 +78,11 @@
       "top_keywords": [
         [
           "official_ai",
-          5
+          6
         ],
         [
           "gemini",
-          2
+          3
         ],
         [
           "openai",
@@ -108,11 +108,11 @@
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 7,
+      "count": 10,
       "top_sources": [
         [
           "AI Hot",
-          6
+          9
         ],
         [
           "Anthropic News via Olshansk RSS",
@@ -122,22 +122,22 @@
       "top_keywords": [
         [
           "aggregate_noise",
-          7
+          10
         ],
         [
           "anthropic",
-          3
+          4
         ],
         [
           "claude",
-          2
-        ],
-        [
-          "agent",
-          2
+          4
         ],
         [
           "gemini",
+          3
+        ],
+        [
+          "agent",
           2
         ],
         [
@@ -153,11 +153,19 @@
           1
         ],
         [
+          "llm",
+          1
+        ],
+        [
           "deepmind",
           1
         ],
         [
           "智能体",
+          1
+        ],
+        [
+          "api",
           1
         ]
       ]
@@ -204,22 +212,40 @@
       "is_ai_related": true
     },
     {
-      "id": "1450e2a407188871503870cfd39ae7e24953b481",
+      "id": "4513fb9e8b79ce1e1af1d782f3a1605d56263468",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
+      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
+      "published_at": "2026-12-16T20:03:38Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "2ca8ea3b80b0059e63203f1ad064067b9ad7b9c8",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
       "source_type": "official_rss",
       "source_group": "developer",
       "source_weight": 3,
-      "title": "GitHub Copilot models deprecated on December 14, 2026",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
-      "published_at": "2026-12-15T21:59:30Z",
-      "summary": "As of December 14, 2026, we have deprecated the following models across most GitHub Copilot experiences, including Copilot Chat, inline edits, ask and agent modes, and code completions. Claude Haiku… The post GitHub Copilot models deprecated on December 14, 2026 appeared first on The GitHub Blog .",
-      "relevance_score": 7,
+      "title": "Assign code scanning alerts to agentic autofix via REST API",
+      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
+      "published_at": "2026-12-16T19:42:21Z",
+      "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… The post Assign code scanning alerts to agentic autofix via REST API appeared first on The GitHub Blog .",
+      "relevance_score": 5,
       "relevance_reasons": [
-        "strong:claude",
         "strong:agent",
-        "weak:copilot",
-        "source:copilot"
+        "weak:api",
+        "weak:workflow",
+        "weak:API"
       ],
       "is_ai_related": true
     },
@@ -293,6 +319,24 @@
         "weak:eval",
         "weak:copilot",
         "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "552a344cd67ecc77ed8714d09640f25a7826e6c9",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Enterprise teams now support up to 15,000 members",
+      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
+      "published_at": "2026-12-16T21:24:56Z",
+      "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00… The post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog .",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "weak:copilot",
+        "source:copilot"
       ],
       "is_ai_related": true
     },
@@ -373,20 +417,59 @@
       "is_ai_related": true
     },
     {
-      "id": "6456d9b42e70f241314140d4196549f96961c1d4",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Kimi K3.1 Pro is now available in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-15-kimi-k3-1-pro-is-now-available-in-github-copilot",
-      "published_at": "2026-12-15T21:31:11Z",
-      "summary": "Kimi K3.1 Pro, Moonshot AI's open-weight model for multi-step coding tasks, is now generally available in GitHub Copilot. The post Kimi K3.1 Pro is now available in GitHub Copilot appeared first on The GitHub Blog .",
+      "id": "1dc0e863833dea6dcf48cd8823044d866d64176e",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Amazon 用 LLM 在机器码层面形式化验证并优化 ML-KEM 实现",
+      "url": "https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
+      "published_at": "2026-12-16T21:39:50Z",
+      "summary": "Amazon Science 团队扩展了 mlkem-native 与 mldsa-native 的机器码级形式化验证：用 GCC 和 Clang 在多个优化级别编译出 11 个二进制文件，由 Claude Opus 5.5 基于 ML-KEM 形式规格证明其功能正确性，每个二进制的证明最多用时三天。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
       "relevance_score": 3,
       "relevance_reasons": [
-        "weak:copilot",
-        "source:copilot"
+        "strong:claude",
+        "strong:llm",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "e7d9c8657622c894141608c3f028d9d5017aeda9",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "url": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+      "published_at": "2026-12-16T20:48:54Z",
+      "summary": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:anthropic",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "facd99e55d81e0d510357c9de7d5fa7bf463fdf7",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
+      "url": "https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
+      "published_at": "2026-12-16T19:29:31Z",
+      "summary": "Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封。封禁针对账号农场转售访问、大规模知识蒸馏、网络攻击，以及在不支持的国家使用或规避封禁新建账号。被误封用户应登录被封账号通过 http://claude.ai/restricted 申诉，而不是重新注册账号。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -429,25 +512,6 @@
       "is_ai_related": true
     },
     {
-      "id": "1e4d91fe0a42ce18221731a463cfea86a63c5439",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "美国四州起诉 OpenAI、Anthropic 等 AI 公司，要求叫停最危险模型开发",
-      "url": "https://aihot.news/items/ufep4xk94xkqmyomb6kwru8it",
-      "published_at": "2026-12-16T13:13:06Z",
-      "summary": "新墨西哥、罗德岛、肯塔基和新罕布什尔四州总检察长向罗德岛联邦地区法院起诉 OpenAI、Anthropic、Google、Meta、SpaceX 及 DeepSeek、月之暗面、阿里巴巴等公司，指控其明知危险仍开发缺乏足够防护的 AI 产品。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ufep4xk94xkqmyomb6kwru8it",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:anthropic",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "b142aa6c271c65ffd43eb37b03a609f02287dcd4",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -462,6 +526,26 @@
       "relevance_reasons": [
         "strong:gemini",
         "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "ab2e339faeb46918376226f3bc17991dd7b53ca8",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Gemini API 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
+      "url": "https://aihot.news/items/k4vhvqtxn3oeyegfalr808lyr",
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "Gemini API 宣布 Gemini Live 1（gemini-live-1）正式可用，覆盖免费和付费层，支持 Live Interactions API 与 BidiGenerateContent 两种接入，提供 70+ 种语言和 2000+ 预设声音。 🔗 阅读原文 via AIHOT · https://aihot.news/items/k4vhvqtxn3oeyegfalr808lyr",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "weak:api",
+        "weak:API",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -496,8 +580,8 @@
       "fetched_count": 1472,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 645,
-      "checked_at": "2026-12-16T19:02:45.315719Z"
+      "latency_ms": 424,
+      "checked_at": "2026-12-16T22:01:32.641711Z"
     },
     {
       "source_id": "openai-skills",
@@ -508,8 +592,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 308,
-      "checked_at": "2026-12-16T19:02:45.624649Z"
+      "latency_ms": 237,
+      "checked_at": "2026-12-16T22:01:32.878941Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -520,8 +604,8 @@
       "fetched_count": 296,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 110,
-      "checked_at": "2026-12-16T19:02:45.739402Z"
+      "latency_ms": 88,
+      "checked_at": "2026-12-16T22:01:32.970242Z"
     },
     {
       "source_id": "google-deepmind",
@@ -530,10 +614,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 1,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 203,
-      "checked_at": "2026-12-16T19:02:45.944539Z"
+      "latency_ms": 145,
+      "checked_at": "2026-12-16T22:01:33.116463Z"
     },
     {
       "source_id": "google-ai",
@@ -544,8 +628,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 187,
-      "checked_at": "2026-12-16T19:02:46.132209Z"
+      "latency_ms": 136,
+      "checked_at": "2026-12-16T22:01:33.252925Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -556,8 +640,8 @@
       "fetched_count": 941,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 330,
-      "checked_at": "2026-12-16T19:02:46.476203Z"
+      "latency_ms": 240,
+      "checked_at": "2026-12-16T22:01:33.501890Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -568,8 +652,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 129,
-      "checked_at": "2026-12-16T19:02:46.605557Z"
+      "latency_ms": 159,
+      "checked_at": "2026-12-16T22:01:33.661957Z"
     },
     {
       "source_id": "github-changelog",
@@ -580,8 +664,8 @@
       "fetched_count": 10,
       "kept_count": 5,
       "error": null,
-      "latency_ms": 26,
-      "checked_at": "2026-12-16T19:02:46.633156Z"
+      "latency_ms": 32,
+      "checked_at": "2026-12-16T22:01:33.694432Z"
     },
     {
       "source_id": "aihot",
@@ -590,10 +674,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 6,
+      "kept_count": 9,
       "error": null,
-      "latency_ms": 7417,
-      "checked_at": "2026-12-16T19:02:54.051795Z"
+      "latency_ms": 780,
+      "checked_at": "2026-12-16T22:01:34.476079Z"
     }
   ],
   "control_notes": {
