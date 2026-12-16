@@ -1,51 +1,87 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-16T14:55:26.746105Z",
+  "generated_at": "2026-12-16T17:28:10.230542Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 18,
+  "item_count": 22,
   "groups": {
+    "developer": {
+      "group": "developer",
+      "count": 5,
+      "top_sources": [
+        [
+          "GitHub Changelog",
+          5
+        ]
+      ],
+      "top_keywords": [
+        [
+          "copilot",
+          8
+        ],
+        [
+          "mcp",
+          1
+        ],
+        [
+          "model context protocol",
+          1
+        ],
+        [
+          "claude",
+          1
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "eval",
+          1
+        ],
+        [
+          "api",
+          1
+        ],
+        [
+          "API",
+          1
+        ]
+      ]
+    },
     "official": {
       "group": "official",
-      "count": 7,
+      "count": 9,
       "top_sources": [
+        [
+          "Google AI Blog",
+          3
+        ],
         [
           "OpenAI News",
           2
         ],
         [
-          "Google AI Blog",
+          "Google DeepMind",
           2
         ],
         [
           "Hugging Face Blog",
-          1
-        ],
-        [
-          "Google DeepMind",
-          1
-        ],
-        [
-          "GitHub AI & ML",
-          1
+          2
         ]
       ],
       "top_keywords": [
         [
           "official_ai",
-          7
-        ],
-        [
-          "openai",
-          2
-        ],
-        [
-          "agent",
-          2
+          9
         ],
         [
           "gemini",
+          4
+        ],
+        [
+          "openai",
           2
         ],
         [
@@ -53,63 +89,55 @@
           1
         ],
         [
+          "hugging face",
+          1
+        ],
+        [
           "llm",
           1
         ],
         [
-          "copilot",
-          1
-        ]
-      ]
-    },
-    "developer": {
-      "group": "developer",
-      "count": 6,
-      "top_sources": [
-        [
-          "GitHub Changelog",
-          6
-        ]
-      ],
-      "top_keywords": [
-        [
-          "copilot",
-          10
-        ],
-        [
           "agent",
-          3
-        ],
-        [
-          "claude",
-          1
-        ],
-        [
-          "agents",
           1
         ]
       ]
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 5,
+      "count": 8,
       "top_sources": [
         [
           "AI Hot",
-          5
+          7
+        ],
+        [
+          "Anthropic News via Olshansk RSS",
+          1
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          5
+          8
+        ],
+        [
+          "gemini",
+          3
         ],
         [
           "openai",
           3
         ],
         [
-          "gemini",
+          "agent",
+          2
+        ],
+        [
+          "deepmind",
+          2
+        ],
+        [
+          "anthropic",
           2
         ],
         [
@@ -117,21 +145,37 @@
           2
         ],
         [
-          "agent",
+          "agents",
           1
         ],
         [
-          "anthropic",
-          1
-        ],
-        [
-          "deepmind",
+          "claude",
           1
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "2f0642b4d0b62db25af102ab022ed5c9e3ae3b77",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "MCP Apps in the GitHub Copilot app",
+      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
+      "published_at": "2026-12-16T16:50:08Z",
+      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:mcp",
+        "strong:model context protocol",
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "034515eaeffd5e1c359fe8a3ed5888a64a34f6e6",
       "source_id": "openai-news",
@@ -168,6 +212,60 @@
         "strong:agent",
         "weak:copilot",
         "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "5182d6ac21dc7128d6fa572be52d2803a0a262f5",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
+      "published_at": "2026-12-16T16:00:35Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "0283f538dae4ad7c5be2ad3f3eb90754e4076ed2",
+      "source_id": "google-ai",
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Advancing frontier cyber defense with Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
+      "published_at": "2026-12-16T16:00:00Z",
+      "summary": "Gemini Titanium logo on a metallic blue background",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "6fc0c5c7389116601c32bb9fe1f6507a0c239d54",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Hugging Face Memo Series",
+      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
+      "published_at": "2026-12-16T12:20:44Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:hugging face",
+        "source_prior:official_ai"
       ],
       "is_ai_related": true
     },
@@ -262,58 +360,21 @@
       "is_ai_related": true
     },
     {
-      "id": "1e84e903f100e09c1d1aaba0524d3b894af544b1",
-      "source_id": "github-ai-ml",
-      "source_name": "GitHub AI & ML",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 4,
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks",
-      "published_at": "2026-12-15T16:00:00Z",
-      "summary": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "strong:agent",
-        "weak:copilot",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "f6d3c4512dc96d40dc316ccc11b7421fa545efc6",
+      "id": "c2a9bd89e48ae0c8463b183d87f24c8321a5edf9",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
       "source_type": "official_rss",
       "source_group": "developer",
       "source_weight": 3,
-      "title": "Agent Merge in the cloud adds review fixes and easier rollout",
-      "url": "https://blog.github.com/changelog/2026-12-15-agent-merge-in-the-cloud-adds-review-fixes-and-easier-rollout-at-scale",
-      "published_at": "2026-12-15T15:42:40Z",
-      "summary": "With Agent Merge, Copilot watches your pull request and automatically fixes blockers that stand in the way of merging, so pull requests merge more quickly. Agent Merge is available in the cloud, and… The post Agent Merge in the cloud adds review fixes and easier rollout appeared first on The GitHub Blog .",
-      "relevance_score": 5,
+      "title": "Download GitHub Enterprise Server licenses with the REST API",
+      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
+      "published_at": "2026-12-16T14:49:35Z",
+      "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub Blog .",
+      "relevance_score": 3,
       "relevance_reasons": [
-        "strong:agent",
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "06a9fce237ff953095d7264ca3ad7ac0c19bd5df",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Pull request artifacts are now in public preview",
-      "url": "https://blog.github.com/changelog/2026-12-15-pull-request-artifacts-public-preview",
-      "published_at": "2026-12-15T15:42:40Z",
-      "summary": "Pull requests now have an Artifacts tab, a dedicated place for people, apps, and agents to attach analysis, demos, and other kinds of interactive evidence about a change. Pull request artifacts are n… The post Pull request artifacts are now in public preview appeared first on The GitHub Blog .",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "strong:agent",
-        "strong:agents"
+        "weak:eval",
+        "weak:api",
+        "weak:API"
       ],
       "is_ai_related": true
     },
@@ -336,6 +397,25 @@
       "is_ai_related": true
     },
     {
+      "id": "95e59337672474a1983a3b5d6b856777bbbcf103",
+      "source_id": "anthropic-news-unofficial",
+      "source_name": "Anthropic News via Olshansk RSS",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 3,
+      "title": "Advancing the Model Hardware Standard with Arm",
+      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:agent",
+        "strong:agents",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "6456d9b42e70f241314140d4196549f96961c1d4",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -354,20 +434,21 @@
       "is_ai_related": true
     },
     {
-      "id": "0183b4bb9d49496f8a519bdb875d1b1e70757ae6",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "GitHub Copilot now supports computer use in cloud sessions",
-      "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option",
-      "published_at": "2026-12-15T15:42:40Z",
-      "summary": "You can now ask GitHub Copilot to run, test, and debug applications in the cloud without setting them up on your machine. The post GitHub Copilot now supports computer use in cloud sessions appeared first on The GitHub Blog .",
+      "id": "890ff953914c234ec27b1d0bfcbf46dd0bc83f51",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+      "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+      "published_at": "2026-12-16T16:00:35Z",
+      "summary": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
       "relevance_score": 3,
       "relevance_reasons": [
-        "weak:copilot",
-        "source:copilot"
+        "strong:gemini",
+        "strong:deepmind",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -429,6 +510,25 @@
       "is_ai_related": true
     },
     {
+      "id": "3cbcbb6bfcaf11f450fe1d7d845992efbaf06d95",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进",
+      "url": "https://aihot.news/items/rt1ew50f3v53gqbwuuh4rs5t1",
+      "published_at": "2026-12-16T00:00:00Z",
+      "summary": "Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rt1ew50f3v53gqbwuuh4rs5t1",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "a80bcd309d6d8209f86c572034a587cbb9f37477",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -474,11 +574,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1471,
+      "fetched_count": 1472,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 398,
-      "checked_at": "2026-12-16T14:55:17.849429Z"
+      "latency_ms": 403,
+      "checked_at": "2026-12-16T17:28:08.130274Z"
     },
     {
       "source_id": "openai-skills",
@@ -489,8 +589,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 3947,
-      "checked_at": "2026-12-16T14:55:21.797120Z"
+      "latency_ms": 435,
+      "checked_at": "2026-12-16T17:28:08.565877Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -498,11 +598,11 @@
       "source_type": "public_feed",
       "enabled": true,
       "ok": true,
-      "fetched_count": 295,
-      "kept_count": 0,
+      "fetched_count": 296,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 86,
-      "checked_at": "2026-12-16T14:55:21.886350Z"
+      "latency_ms": 90,
+      "checked_at": "2026-12-16T17:28:08.659380Z"
     },
     {
       "source_id": "google-deepmind",
@@ -511,10 +611,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 1,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 162,
-      "checked_at": "2026-12-16T14:55:22.050185Z"
+      "latency_ms": 150,
+      "checked_at": "2026-12-16T17:28:08.810982Z"
     },
     {
       "source_id": "google-ai",
@@ -523,10 +623,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 2,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 142,
-      "checked_at": "2026-12-16T14:55:22.192983Z"
+      "latency_ms": 136,
+      "checked_at": "2026-12-16T17:28:08.948211Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -534,11 +634,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 939,
-      "kept_count": 1,
+      "fetched_count": 941,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 286,
-      "checked_at": "2026-12-16T14:55:22.489722Z"
+      "latency_ms": 260,
+      "checked_at": "2026-12-16T17:28:09.217570Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -547,10 +647,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 144,
-      "checked_at": "2026-12-16T14:55:22.634549Z"
+      "latency_ms": 157,
+      "checked_at": "2026-12-16T17:28:09.375368Z"
     },
     {
       "source_id": "github-changelog",
@@ -559,10 +659,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 6,
+      "kept_count": 5,
       "error": null,
-      "latency_ms": 33,
-      "checked_at": "2026-12-16T14:55:22.668310Z"
+      "latency_ms": 27,
+      "checked_at": "2026-12-16T17:28:09.403492Z"
     },
     {
       "source_id": "aihot",
@@ -571,10 +671,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 5,
+      "kept_count": 7,
       "error": null,
-      "latency_ms": 4069,
-      "checked_at": "2026-12-16T14:55:26.738037Z"
+      "latency_ms": 819,
+      "checked_at": "2026-12-16T17:28:10.224085Z"
     }
   ],
   "control_notes": {
