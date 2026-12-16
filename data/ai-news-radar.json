@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-16T03:50:57.877378Z",
+  "generated_at": "2026-12-16T06:53:28.301473Z",
   "window_hours": 24,
   "source_count": 9,
-  "healthy_source_count": 8,
-  "item_count": 16,
+  "healthy_source_count": 9,
+  "item_count": 22,
   "groups": {
     "developer": {
       "group": "developer",
@@ -44,11 +44,11 @@
     },
     "official": {
       "group": "official",
-      "count": 9,
+      "count": 8,
       "top_sources": [
         [
           "OpenAI News",
-          3
+          2
         ],
         [
           "Google AI Blog",
@@ -70,19 +70,15 @@
       "top_keywords": [
         [
           "official_ai",
-          9
-        ],
-        [
-          "agent",
-          3
+          8
         ],
         [
           "gemini",
           3
         ],
         [
-          "agents",
-          1
+          "agent",
+          2
         ],
         [
           "llm",
@@ -98,6 +94,58 @@
         ],
         [
           "codex",
+          1
+        ]
+      ]
+    },
+    "aggregate": {
+      "group": "aggregate",
+      "count": 7,
+      "top_sources": [
+        [
+          "AI Hot",
+          7
+        ]
+      ],
+      "top_keywords": [
+        [
+          "aggregate_noise",
+          7
+        ],
+        [
+          "gemini",
+          3
+        ],
+        [
+          "openai",
+          3
+        ],
+        [
+          "智能体",
+          3
+        ],
+        [
+          "deepmind",
+          2
+        ],
+        [
+          "codex",
+          2
+        ],
+        [
+          "api",
+          1
+        ],
+        [
+          "API",
+          1
+        ],
+        [
+          "chatgpt",
+          1
+        ],
+        [
+          "开发者",
           1
         ]
       ]
@@ -121,25 +169,6 @@
         "strong:agent",
         "weak:copilot",
         "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "c20680a893b94f676caa0c834ba508bc345d570e",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "AI use is accelerating. So is the gap between companies.",
-      "url": "https://openai.com/index/enterprise-ai-in-2027",
-      "published_at": "2026-12-15T06:00:00Z",
-      "summary": "Enterprise AI use more than doubled in 2026, and agents spread across industries. See how frontier firms work with AI and how to prepare for agentic enterprises in 2027.",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:agent",
-        "strong:agents",
-        "source_prior:official_ai"
       ],
       "is_ai_related": true
     },
@@ -346,6 +375,47 @@
       "is_ai_related": true
     },
     {
+      "id": "5ff3d4ee46d1f72a51cd5ce21755c44d095eecb0",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google DeepMind 发布 Gemini Decision 2 决策模型",
+      "url": "https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
+      "published_at": "2026-12-15T09:55:26Z",
+      "summary": "Google DeepMind 发布决策模型 Gemini Decision 2，在 Artificial Analysis Decision Index 以 79 分并列第一，较上代提升 13 分，端到端 API 延迟降至 120-170 ms。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vbj99a725hztidz61bhr44jg9",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:deepmind",
+        "weak:api",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "21cff0e4f2bc3f71560ffea0e0c03ff9869fa2ba",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 发布 Skydive 实时语音电脑操作模式，响应比旧方案快 17-26 倍",
+      "url": "https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
+      "published_at": "2026-12-15T07:03:53Z",
+      "summary": "OpenAI 于 12 月 14 日发布 Skydive，一种可在用户说话或打字时实时操作 Mac 的 ChatGPT/Codex 模式，定位为新输入范式。 🔗 阅读原文 via AIHOT · https://aihot.news/items/eh0iexf5y3vo9ix7gvnu7ulle",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "strong:codex",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "eea5a810901055bc72f56fbb57b570a1fdf95c7b",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -398,6 +468,101 @@
         "source:copilot"
       ],
       "is_ai_related": true
+    },
+    {
+      "id": "b142aa6c271c65ffd43eb37b03a609f02287dcd4",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
+      "url": "https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv",
+      "published_at": "2026-12-16T03:04:55Z",
+      "summary": "Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "7c89f182be75e9fda1f35f4be07c7321f6f351cc",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "实测OpenAI Skydive：语音操控Mac桌面剪辑改PPT，附额度账与省积分用法",
+      "url": "https://aihot.news/items/p5pt633ifle576smo30507j8c",
+      "published_at": "2026-12-16T01:30:00Z",
+      "summary": "作者实测OpenAI新上线的Skydive，仅靠语音就完成了刷X记选题、剪映粗剪导出两分钟视频和反复改PPT等桌面操作，全程未碰键鼠。Skydive底层为GPT-6.1 Terra，默认速度比旧版快17倍，500美元档最快模式快26倍；它按秒扣额度并与Codex共享每周总额度，100美元一周约够用5小时。 🔗 阅读原文 via AIHOT · https://aihot.news/items/p5pt633ifle576smo30507j8c",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:codex",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "a80bcd309d6d8209f86c572034a587cbb9f37477",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行",
+      "url": "https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319",
+      "published_at": "2026-12-15T18:00:00Z",
+      "summary": "OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 payload 与利用路径。在针对 NGINX HTTP/2 漏洞的高负载测试中，硬编码利用脚本每次都停止，而使用 GPT‑6 Cyber 的智能体利用在同样条件下每次都实现代码执行，还能在运行时判断 AVX-512 支持。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "4e5460744fef7b373256f5323ec561ff14656ca5",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例",
+      "url": "https://aihot.news/items/xevabqh4io2zi61cs88bk24tr",
+      "published_at": "2026-12-15T17:30:00Z",
+      "summary": "Google DeepMind 介绍了科学家如何用 Antigravity 中的 Gemini 4 加速科研，涵盖量子计算、蛋白质设计和开源模拟等案例。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xevabqh4io2zi61cs88bk24tr",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:deepmind",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "c6e3c60746fe9f8d5d968f8df87077b4e299ec97",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "开发者 Riley Walz 让 AI 智能体替他完成 22 门课和视频口试并拿到大学文凭",
+      "url": "https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz",
+      "published_at": "2026-12-15T11:37:14Z",
+      "summary": "软件开发者 Riley Walz 于 2025 年 5 月替自己在美国犹他州认证在线大学 Newlane University 注册，让 AI 智能体完成 22 门课程和 22 次视频口试，2026 年 9 月拿到副学士学位，无人察觉作弊。 🔗 阅读原文 via AIHOT · https://aihot.news/items/j8m8lgrm1pi0vwiutogf072bz",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "strong:智能体",
+        "weak:开发者",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -408,10 +573,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1470,
-      "kept_count": 3,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 605,
-      "checked_at": "2026-12-16T03:50:42.118345Z"
+      "latency_ms": 487,
+      "checked_at": "2026-12-16T06:53:20.086545Z"
     },
     {
       "source_id": "openai-skills",
@@ -422,8 +587,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 2717,
-      "checked_at": "2026-12-16T03:50:44.836283Z"
+      "latency_ms": 340,
+      "checked_at": "2026-12-16T06:53:20.427086Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -434,8 +599,8 @@
       "fetched_count": 295,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 131,
-      "checked_at": "2026-12-16T03:50:44.972608Z"
+      "latency_ms": 101,
+      "checked_at": "2026-12-16T06:53:20.531492Z"
     },
     {
       "source_id": "google-deepmind",
@@ -446,8 +611,8 @@
       "fetched_count": 100,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 317,
-      "checked_at": "2026-12-16T03:50:45.291698Z"
+      "latency_ms": 144,
+      "checked_at": "2026-12-16T06:53:20.676856Z"
     },
     {
       "source_id": "google-ai",
@@ -458,8 +623,8 @@
       "fetched_count": 20,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 159,
-      "checked_at": "2026-12-16T03:50:45.451424Z"
+      "latency_ms": 170,
+      "checked_at": "2026-12-16T06:53:20.847406Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -470,8 +635,8 @@
       "fetched_count": 939,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 359,
-      "checked_at": "2026-12-16T03:50:45.824573Z"
+      "latency_ms": 240,
+      "checked_at": "2026-12-16T06:53:21.096988Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -482,8 +647,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 195,
-      "checked_at": "2026-12-16T03:50:46.020112Z"
+      "latency_ms": 182,
+      "checked_at": "2026-12-16T06:53:21.279543Z"
     },
     {
       "source_id": "github-changelog",
@@ -494,20 +659,20 @@
       "fetched_count": 10,
       "kept_count": 7,
       "error": null,
-      "latency_ms": 44,
-      "checked_at": "2026-12-16T03:50:46.065398Z"
+      "latency_ms": 32,
+      "checked_at": "2026-12-16T06:53:21.312109Z"
     },
     {
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "enabled": true,
-      "ok": false,
-      "fetched_count": 0,
-      "kept_count": 0,
-      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml",
-      "latency_ms": 11803,
-      "checked_at": "2026-12-16T03:50:57.868530Z"
+      "ok": true,
+      "fetched_count": 50,
+      "kept_count": 7,
+      "error": null,
+      "latency_ms": 6981,
+      "checked_at": "2026-12-16T06:53:28.294053Z"
     }
   ],
   "control_notes": {
