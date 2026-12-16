@@ -1,6 +1,6 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-15T23:52:55.748575Z",
+  "generated_at": "2026-12-16T02:31:03.309604Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 8,
@@ -8,17 +8,17 @@
   "groups": {
     "developer": {
       "group": "developer",
-      "count": 7,
+      "count": 8,
       "top_sources": [
         [
           "GitHub Changelog",
-          7
+          8
         ]
       ],
       "top_keywords": [
         [
           "copilot",
-          12
+          14
         ],
         [
           "agent",
@@ -102,26 +102,6 @@
         ],
         [
           "codex",
-          1
-        ]
-      ]
-    },
-    "aggregate": {
-      "group": "aggregate",
-      "count": 1,
-      "top_sources": [
-        [
-          "Anthropic News via Olshansk RSS",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "claude",
-          2
-        ],
-        [
-          "aggregate_noise",
           1
         ]
       ]
@@ -389,6 +369,24 @@
       "is_ai_related": true
     },
     {
+      "id": "eea5a810901055bc72f56fbb57b570a1fdf95c7b",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "On-demand secret scanning expands to VS Code Chat",
+      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
+      "published_at": "2026-12-16T02:12:13Z",
+      "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog .",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "6456d9b42e70f241314140d4196549f96961c1d4",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -423,25 +421,6 @@
         "source:copilot"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "0a1c2f90397f340ebb12168299964aef61780434",
-      "source_id": "anthropic-news-unofficial",
-      "source_name": "Anthropic News via Olshansk RSS",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 3,
-      "title": "Disrupting the use of Claude in a deceptive recruitment operation for Russia’s war in Ukraine",
-      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
-      "published_at": "2026-12-15T00:00:00Z",
-      "summary": "Our report details how Claude was used in an operation to deceptively recruit foreign nationals for Russia’s war against Ukraine, and how we responded.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:claude",
-        "source:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -454,8 +433,8 @@
       "fetched_count": 1470,
       "kept_count": 3,
       "error": null,
-      "latency_ms": 426,
-      "checked_at": "2026-12-15T23:52:41.798908Z"
+      "latency_ms": 359,
+      "checked_at": "2026-12-16T02:30:49.326240Z"
     },
     {
       "source_id": "openai-skills",
@@ -466,8 +445,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 249,
-      "checked_at": "2026-12-15T23:52:42.048219Z"
+      "latency_ms": 311,
+      "checked_at": "2026-12-16T02:30:49.637757Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -476,10 +455,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 295,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 108,
-      "checked_at": "2026-12-15T23:52:42.160125Z"
+      "latency_ms": 91,
+      "checked_at": "2026-12-16T02:30:49.731118Z"
     },
     {
       "source_id": "google-deepmind",
@@ -490,8 +469,8 @@
       "fetched_count": 100,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 200,
-      "checked_at": "2026-12-15T23:52:42.362050Z"
+      "latency_ms": 192,
+      "checked_at": "2026-12-16T02:30:49.924329Z"
     },
     {
       "source_id": "google-ai",
@@ -502,8 +481,8 @@
       "fetched_count": 20,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 230,
-      "checked_at": "2026-12-15T23:52:42.592629Z"
+      "latency_ms": 228,
+      "checked_at": "2026-12-16T02:30:50.153146Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -514,8 +493,8 @@
       "fetched_count": 939,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 254,
-      "checked_at": "2026-12-15T23:52:42.857287Z"
+      "latency_ms": 237,
+      "checked_at": "2026-12-16T02:30:50.397717Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -526,8 +505,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 363,
-      "checked_at": "2026-12-15T23:52:43.221183Z"
+      "latency_ms": 269,
+      "checked_at": "2026-12-16T02:30:50.667727Z"
     },
     {
       "source_id": "github-changelog",
@@ -536,10 +515,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 7,
+      "kept_count": 8,
       "error": null,
-      "latency_ms": 37,
-      "checked_at": "2026-12-15T23:52:43.259408Z"
+      "latency_ms": 51,
+      "checked_at": "2026-12-16T02:30:50.719842Z"
     },
     {
       "source_id": "aihot",
@@ -550,8 +529,8 @@
       "fetched_count": 0,
       "kept_count": 0,
       "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml",
-      "latency_ms": 12480,
-      "checked_at": "2026-12-15T23:52:55.739970Z"
+      "latency_ms": 12581,
+      "checked_at": "2026-12-16T02:31:03.301571Z"
     }
   ],
   "control_notes": {
