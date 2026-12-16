@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-16T17:28:10.230542Z",
+  "generated_at": "2026-12-16T19:02:54.060847Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 22,
+  "item_count": 17,
   "groups": {
     "developer": {
       "group": "developer",
@@ -52,37 +52,41 @@
     },
     "official": {
       "group": "official",
-      "count": 9,
+      "count": 5,
       "top_sources": [
         [
-          "Google AI Blog",
-          3
-        ],
-        [
           "OpenAI News",
-          2
+          1
         ],
         [
           "Google DeepMind",
-          2
+          1
+        ],
+        [
+          "Google AI Blog",
+          1
         ],
         [
           "Hugging Face Blog",
-          2
+          1
+        ],
+        [
+          "GitHub AI & ML",
+          1
         ]
       ],
       "top_keywords": [
         [
           "official_ai",
-          9
+          5
         ],
         [
           "gemini",
-          4
+          2
         ],
         [
           "openai",
-          2
+          1
         ],
         [
           "codex",
@@ -93,22 +97,22 @@
           1
         ],
         [
-          "llm",
+          "eval",
           1
         ],
         [
-          "agent",
+          "copilot",
           1
         ]
       ]
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 8,
+      "count": 7,
       "top_sources": [
         [
           "AI Hot",
-          7
+          6
         ],
         [
           "Anthropic News via Olshansk RSS",
@@ -118,38 +122,42 @@
       "top_keywords": [
         [
           "aggregate_noise",
-          8
+          7
         ],
         [
-          "gemini",
+          "anthropic",
           3
         ],
         [
-          "openai",
-          3
+          "claude",
+          2
         ],
         [
           "agent",
           2
         ],
         [
-          "deepmind",
+          "gemini",
           2
         ],
         [
-          "anthropic",
+          "openai",
           2
         ],
         [
-          "智能体",
-          2
+          "开发者",
+          1
         ],
         [
           "agents",
           1
         ],
         [
-          "claude",
+          "deepmind",
+          1
+        ],
+        [
+          "智能体",
           1
         ]
       ]
@@ -270,92 +278,41 @@
       "is_ai_related": true
     },
     {
-      "id": "4f0c86c92701bda75d536cb0279b003bc2a8a4d1",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
+      "id": "70ebb76245f1c6dbfaaa8a105a3460c592654f62",
+      "source_id": "github-ai-ml",
+      "source_name": "GitHub AI & ML",
       "source_type": "official_rss",
       "source_group": "official",
-      "source_weight": 5,
-      "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
-      "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
-      "published_at": "2026-12-15T18:00:53Z",
-      "summary": null,
+      "source_weight": 4,
+      "title": "How to use evals to make GitHub Copilot more effective",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
+      "published_at": "2026-12-16T17:31:44Z",
+      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
       "relevance_score": 3,
       "relevance_reasons": [
-        "strong:llm",
+        "weak:eval",
+        "weak:copilot",
         "source_prior:official_ai"
       ],
       "is_ai_related": true
     },
     {
-      "id": "bbfdf04c4521b690aab3fe891b0bfaf26befd89e",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Dynamic Weird Machine Programming",
-      "url": "https://openai.com/index/dynamic-weird-machine-programming",
-      "published_at": "2026-12-15T18:00:00Z",
-      "summary": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "relevance_score": 3,
+      "id": "d4339287b2df375d22e1ea3c17285c95192adeb1",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
+      "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
+      "published_at": "2026-12-16T19:00:02Z",
+      "summary": "Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
+      "relevance_score": 4,
       "relevance_reasons": [
-        "strong:openai",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "060c9071351b654dc6d943e4d8dc1a40ccbac092",
-      "source_id": "google-ai",
-      "source_name": "Google AI Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "A more helpful creative agent in Google Flow",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview",
-      "published_at": "2026-12-15T18:00:00Z",
-      "summary": "a video showing the flow launch film",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:agent",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "c9cc1c08bcd7a65ae58f940691540f3f5cfb6537",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research",
-      "published_at": "2026-12-15T17:53:30Z",
-      "summary": null,
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "5f4ff708f68b4e6e2ce506253e589b7fb2f19477",
-      "source_id": "google-ai",
-      "source_name": "Google AI Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science",
-      "published_at": "2026-12-15T17:30:00Z",
-      "summary": "Abstract 3D digital art featuring a complex composition of translucent frosted glass ribbons, blue molecular geometric lattice structures, thin gold rods, and smooth spheres arranged on a stone pedestal against a gradient blue background.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "source_prior:official_ai"
+        "strong:anthropic",
+        "strong:claude",
+        "weak:开发者",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -527,44 +484,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "a80bcd309d6d8209f86c572034a587cbb9f37477",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenAI 提出动态怪机编程技术，GPT‑6 Cyber 在 NGINX 漏洞测试中每次都实现代码执行",
-      "url": "https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319",
-      "published_at": "2026-12-15T18:00:00Z",
-      "summary": "OpenAI 描述了一种新的利用技术“动态怪机编程”：让模型在漏洞利用运行期间读取目标的实时堆内存状态并动态定制 payload 与利用路径。在针对 NGINX HTTP/2 漏洞的高负载测试中，硬编码利用脚本每次都停止，而使用 GPT‑6 Cyber 的智能体利用在同样条件下每次都实现代码执行，还能在运行时判断 AVX-512 支持。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e0loonoj1hlq2nooy5e5v9319",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "4e5460744fef7b373256f5323ec561ff14656ca5",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Google 展示 Gemini 4 在 Antigravity 中加速科学研究的用法与案例",
-      "url": "https://aihot.news/items/xevabqh4io2zi61cs88bk24tr",
-      "published_at": "2026-12-15T17:30:00Z",
-      "summary": "Google DeepMind 介绍了科学家如何用 Antigravity 中的 Gemini 4 加速科研，涵盖量子计算、蛋白质设计和开源模拟等案例。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xevabqh4io2zi61cs88bk24tr",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:deepmind",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -575,10 +494,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1472,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 403,
-      "checked_at": "2026-12-16T17:28:08.130274Z"
+      "latency_ms": 645,
+      "checked_at": "2026-12-16T19:02:45.315719Z"
     },
     {
       "source_id": "openai-skills",
@@ -589,8 +508,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 435,
-      "checked_at": "2026-12-16T17:28:08.565877Z"
+      "latency_ms": 308,
+      "checked_at": "2026-12-16T19:02:45.624649Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -601,8 +520,8 @@
       "fetched_count": 296,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 90,
-      "checked_at": "2026-12-16T17:28:08.659380Z"
+      "latency_ms": 110,
+      "checked_at": "2026-12-16T19:02:45.739402Z"
     },
     {
       "source_id": "google-deepmind",
@@ -611,10 +530,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 150,
-      "checked_at": "2026-12-16T17:28:08.810982Z"
+      "latency_ms": 203,
+      "checked_at": "2026-12-16T19:02:45.944539Z"
     },
     {
       "source_id": "google-ai",
@@ -623,10 +542,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 3,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 136,
-      "checked_at": "2026-12-16T17:28:08.948211Z"
+      "latency_ms": 187,
+      "checked_at": "2026-12-16T19:02:46.132209Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -635,10 +554,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 941,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 260,
-      "checked_at": "2026-12-16T17:28:09.217570Z"
+      "latency_ms": 330,
+      "checked_at": "2026-12-16T19:02:46.476203Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -647,10 +566,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 157,
-      "checked_at": "2026-12-16T17:28:09.375368Z"
+      "latency_ms": 129,
+      "checked_at": "2026-12-16T19:02:46.605557Z"
     },
     {
       "source_id": "github-changelog",
@@ -661,8 +580,8 @@
       "fetched_count": 10,
       "kept_count": 5,
       "error": null,
-      "latency_ms": 27,
-      "checked_at": "2026-12-16T17:28:09.403492Z"
+      "latency_ms": 26,
+      "checked_at": "2026-12-16T19:02:46.633156Z"
     },
     {
       "source_id": "aihot",
@@ -671,10 +590,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 7,
+      "kept_count": 6,
       "error": null,
-      "latency_ms": 819,
-      "checked_at": "2026-12-16T17:28:10.224085Z"
+      "latency_ms": 7417,
+      "checked_at": "2026-12-16T19:02:54.051795Z"
     }
   ],
   "control_notes": {
