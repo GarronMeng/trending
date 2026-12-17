@@ -1,11 +1,83 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-17T04:09:26.549956Z",
+  "generated_at": "2026-12-17T10:36:53.487556Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 8,
-  "item_count": 10,
+  "item_count": 11,
   "groups": {
+    "official": {
+      "group": "official",
+      "count": 6,
+      "top_sources": [
+        [
+          "Google DeepMind",
+          2
+        ],
+        [
+          "OpenAI News",
+          1
+        ],
+        [
+          "Google AI Blog",
+          1
+        ],
+        [
+          "Hugging Face Blog",
+          1
+        ],
+        [
+          "GitHub AI & ML",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          6
+        ],
+        [
+          "gemini",
+          3
+        ],
+        [
+          "openai",
+          1
+        ],
+        [
+          "chatgpt",
+          1
+        ],
+        [
+          "codex",
+          1
+        ],
+        [
+          "api",
+          1
+        ],
+        [
+          "workflow",
+          1
+        ],
+        [
+          "API",
+          1
+        ],
+        [
+          "hugging face",
+          1
+        ],
+        [
+          "eval",
+          1
+        ],
+        [
+          "copilot",
+          1
+        ]
+      ]
+    },
     "developer": {
       "group": "developer",
       "count": 5,
@@ -49,53 +121,32 @@
           1
         ]
       ]
-    },
-    "official": {
-      "group": "official",
-      "count": 5,
-      "top_sources": [
-        [
-          "Google DeepMind",
-          2
-        ],
-        [
-          "Google AI Blog",
-          1
-        ],
-        [
-          "Hugging Face Blog",
-          1
-        ],
-        [
-          "GitHub AI & ML",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "official_ai",
-          5
-        ],
-        [
-          "gemini",
-          3
-        ],
-        [
-          "hugging face",
-          1
-        ],
-        [
-          "eval",
-          1
-        ],
-        [
-          "copilot",
-          1
-        ]
-      ]
     }
   },
   "items": [
+    {
+      "id": "0ec29d4cb10952900d692b544168b2a4c6130d82",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "PerfectTed is making AI everyone’s advantage",
+      "url": "https://openai.com/business/customer-stories/perfectted",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
+      "relevance_score": 10,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "strong:codex",
+        "weak:api",
+        "weak:workflow",
+        "weak:API",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "2f0642b4d0b62db25af102ab022ed5c9e3ae3b77",
       "source_id": "github-changelog",
@@ -291,11 +342,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1472,
-      "kept_count": 0,
+      "fetched_count": 1473,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 446,
-      "checked_at": "2026-12-17T04:09:12.413727Z"
+      "latency_ms": 384,
+      "checked_at": "2026-12-17T10:36:39.642063Z"
     },
     {
       "source_id": "openai-skills",
@@ -306,8 +357,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 255,
-      "checked_at": "2026-12-17T04:09:12.669442Z"
+      "latency_ms": 428,
+      "checked_at": "2026-12-17T10:36:40.070681Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -318,8 +369,8 @@
       "fetched_count": 296,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 111,
-      "checked_at": "2026-12-17T04:09:12.784275Z"
+      "latency_ms": 142,
+      "checked_at": "2026-12-17T10:36:40.215749Z"
     },
     {
       "source_id": "google-deepmind",
@@ -330,8 +381,8 @@
       "fetched_count": 100,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 622,
-      "checked_at": "2026-12-17T04:09:13.408309Z"
+      "latency_ms": 102,
+      "checked_at": "2026-12-17T10:36:40.318948Z"
     },
     {
       "source_id": "google-ai",
@@ -342,8 +393,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 165,
-      "checked_at": "2026-12-17T04:09:13.573965Z"
+      "latency_ms": 155,
+      "checked_at": "2026-12-17T10:36:40.474295Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -354,8 +405,8 @@
       "fetched_count": 941,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 257,
-      "checked_at": "2026-12-17T04:09:13.841188Z"
+      "latency_ms": 199,
+      "checked_at": "2026-12-17T10:36:40.681026Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -366,8 +417,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 441,
-      "checked_at": "2026-12-17T04:09:14.282981Z"
+      "latency_ms": 429,
+      "checked_at": "2026-12-17T10:36:41.110957Z"
     },
     {
       "source_id": "github-changelog",
@@ -378,8 +429,8 @@
       "fetched_count": 10,
       "kept_count": 5,
       "error": null,
-      "latency_ms": 37,
-      "checked_at": "2026-12-17T04:09:14.321244Z"
+      "latency_ms": 25,
+      "checked_at": "2026-12-17T10:36:41.136498Z"
     },
     {
       "source_id": "aihot",
@@ -390,8 +441,8 @@
       "fetched_count": 0,
       "kept_count": 0,
       "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml",
-      "latency_ms": 12220,
-      "checked_at": "2026-12-17T04:09:26.541883Z"
+      "latency_ms": 12343,
+      "checked_at": "2026-12-17T10:36:53.480319Z"
     }
   ],
   "control_notes": {
