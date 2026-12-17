@@ -1,25 +1,25 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-17T13:37:31.784352Z",
+  "generated_at": "2026-12-17T15:15:59.590773Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 19,
+  "item_count": 18,
   "groups": {
     "official": {
       "group": "official",
-      "count": 5,
+      "count": 6,
       "top_sources": [
         [
           "Google DeepMind",
           2
         ],
         [
-          "OpenAI News",
-          1
+          "Google AI Blog",
+          2
         ],
         [
-          "Google AI Blog",
+          "OpenAI News",
           1
         ],
         [
@@ -30,7 +30,7 @@
       "top_keywords": [
         [
           "official_ai",
-          5
+          6
         ],
         [
           "gemini",
@@ -61,6 +61,10 @@
           1
         ],
         [
+          "tool",
+          1
+        ],
+        [
           "eval",
           1
         ],
@@ -72,11 +76,11 @@
     },
     "developer": {
       "group": "developer",
-      "count": 5,
+      "count": 4,
       "top_sources": [
         [
           "GitHub Changelog",
-          5
+          4
         ]
       ],
       "top_keywords": [
@@ -89,14 +93,6 @@
           2
         ],
         [
-          "api",
-          2
-        ],
-        [
-          "API",
-          2
-        ],
-        [
           "mcp",
           1
         ],
@@ -105,28 +101,32 @@
           1
         ],
         [
+          "api",
+          1
+        ],
+        [
           "workflow",
           1
         ],
         [
-          "eval",
+          "API",
           1
         ]
       ]
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 9,
+      "count": 8,
       "top_sources": [
         [
           "AI Hot",
-          9
+          8
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          9
+          8
         ],
         [
           "anthropic",
@@ -138,14 +138,14 @@
         ],
         [
           "openai",
-          4
-        ],
-        [
-          "agent",
-          2
+          3
         ],
         [
           "开发者",
+          1
+        ],
+        [
+          "agent",
           1
         ],
         [
@@ -301,6 +301,24 @@
       "is_ai_related": true
     },
     {
+      "id": "670f1a6b7949d50ecf8133d8f6814d24c3b7983d",
+      "source_id": "google-ai",
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
+      "published_at": "2026-12-17T14:00:00Z",
+      "summary": "Scrolling collage of various artistic works",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "weak:tool",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "eb6515ada13b5222ff6c6b9e3c5259dd1a49ec6b",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -374,25 +392,6 @@
         "strong:claude",
         "weak:开发者",
         "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "c2a9bd89e48ae0c8463b183d87f24c8321a5edf9",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Download GitHub Enterprise Server licenses with the REST API",
-      "url": "https://blog.github.com/changelog/2026-12-16-ghes-metered-license-apis-ga",
-      "published_at": "2026-12-16T14:49:35Z",
-      "summary": "GitHub Enterprise owners can now download the latest metered GitHub Enterprise Server license through the REST API. This lets you automate license retrieval without visiting the website or supplying… The post Download GitHub Enterprise Server licenses with the REST API appeared first on The GitHub Blog .",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "weak:eval",
-        "weak:api",
-        "weak:API"
       ],
       "is_ai_related": true
     },
@@ -509,25 +508,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "6e337c29b49345e322a119ab8e3804ae166c5b3f",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
-      "url": "https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
-      "published_at": "2026-12-16T14:21:39Z",
-      "summary": "作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:agent",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -540,8 +520,8 @@
       "fetched_count": 1473,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 525,
-      "checked_at": "2026-12-17T13:37:21.537505Z"
+      "latency_ms": 430,
+      "checked_at": "2026-12-17T15:15:57.711289Z"
     },
     {
       "source_id": "openai-skills",
@@ -552,8 +532,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 176,
-      "checked_at": "2026-12-17T13:37:21.714301Z"
+      "latency_ms": 265,
+      "checked_at": "2026-12-17T15:15:57.977423Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -564,8 +544,8 @@
       "fetched_count": 296,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 87,
-      "checked_at": "2026-12-17T13:37:21.805037Z"
+      "latency_ms": 90,
+      "checked_at": "2026-12-17T15:15:58.070849Z"
     },
     {
       "source_id": "google-deepmind",
@@ -576,8 +556,8 @@
       "fetched_count": 100,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 174,
-      "checked_at": "2026-12-17T13:37:21.980787Z"
+      "latency_ms": 159,
+      "checked_at": "2026-12-17T15:15:58.231092Z"
     },
     {
       "source_id": "google-ai",
@@ -586,10 +566,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 1,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 184,
-      "checked_at": "2026-12-17T13:37:22.165813Z"
+      "latency_ms": 145,
+      "checked_at": "2026-12-17T15:15:58.376864Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -600,8 +580,8 @@
       "fetched_count": 941,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 300,
-      "checked_at": "2026-12-17T13:37:22.476649Z"
+      "latency_ms": 252,
+      "checked_at": "2026-12-17T15:15:58.637658Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -612,8 +592,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 160,
-      "checked_at": "2026-12-17T13:37:22.637722Z"
+      "latency_ms": 153,
+      "checked_at": "2026-12-17T15:15:58.790964Z"
     },
     {
       "source_id": "github-changelog",
@@ -622,10 +602,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 5,
+      "kept_count": 4,
       "error": null,
-      "latency_ms": 27,
-      "checked_at": "2026-12-17T13:37:22.666072Z"
+      "latency_ms": 30,
+      "checked_at": "2026-12-17T15:15:58.822117Z"
     },
     {
       "source_id": "aihot",
@@ -634,10 +614,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 9,
+      "kept_count": 8,
       "error": null,
-      "latency_ms": 9109,
-      "checked_at": "2026-12-17T13:37:31.775963Z"
+      "latency_ms": 761,
+      "checked_at": "2026-12-17T15:15:59.584141Z"
     }
   ],
   "control_notes": {
