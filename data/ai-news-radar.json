@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-16T22:01:34.482913Z",
+  "generated_at": "2026-12-17T04:09:26.549956Z",
   "window_hours": 24,
   "source_count": 9,
-  "healthy_source_count": 9,
-  "item_count": 21,
+  "healthy_source_count": 8,
+  "item_count": 10,
   "groups": {
     "developer": {
       "group": "developer",
@@ -19,6 +19,10 @@
         [
           "copilot",
           6
+        ],
+        [
+          "agent",
+          2
         ],
         [
           "api",
@@ -37,10 +41,6 @@
           1
         ],
         [
-          "agent",
-          1
-        ],
-        [
           "workflow",
           1
         ],
@@ -52,15 +52,11 @@
     },
     "official": {
       "group": "official",
-      "count": 6,
+      "count": 5,
       "top_sources": [
         [
           "Google DeepMind",
           2
-        ],
-        [
-          "OpenAI News",
-          1
         ],
         [
           "Google AI Blog",
@@ -78,19 +74,11 @@
       "top_keywords": [
         [
           "official_ai",
-          6
+          5
         ],
         [
           "gemini",
           3
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "codex",
-          1
         ],
         [
           "hugging face",
@@ -102,70 +90,6 @@
         ],
         [
           "copilot",
-          1
-        ]
-      ]
-    },
-    "aggregate": {
-      "group": "aggregate",
-      "count": 10,
-      "top_sources": [
-        [
-          "AI Hot",
-          9
-        ],
-        [
-          "Anthropic News via Olshansk RSS",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "aggregate_noise",
-          10
-        ],
-        [
-          "anthropic",
-          4
-        ],
-        [
-          "claude",
-          4
-        ],
-        [
-          "gemini",
-          3
-        ],
-        [
-          "agent",
-          2
-        ],
-        [
-          "openai",
-          2
-        ],
-        [
-          "开发者",
-          1
-        ],
-        [
-          "agents",
-          1
-        ],
-        [
-          "llm",
-          1
-        ],
-        [
-          "deepmind",
-          1
-        ],
-        [
-          "智能体",
-          1
-        ],
-        [
-          "api",
           1
         ]
       ]
@@ -193,21 +117,21 @@
       "is_ai_related": true
     },
     {
-      "id": "034515eaeffd5e1c359fe8a3ed5888a64a34f6e6",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
+      "id": "98c09fe5aec609f58b6c2e5bf8357d9ef6cb1118",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
       "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "How Deutsche Telekom turns conversation into connection",
-      "url": "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
-      "published_at": "2026-12-16T00:00:00Z",
-      "summary": "Discover how Deutsche Telekom uses OpenAI models and Codex to build real-time AI translation into phone calls, breaking language barriers and accelerating innovation.",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "GitHub Copilot is now generally available in Xcode",
+      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
+      "published_at": "2026-12-17T01:09:56Z",
+      "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog .",
       "relevance_score": 5,
       "relevance_reasons": [
-        "strong:openai",
-        "strong:codex",
-        "source_prior:official_ai"
+        "strong:agent",
+        "weak:copilot",
+        "source:copilot"
       ],
       "is_ai_related": true
     },
@@ -341,26 +265,6 @@
       "is_ai_related": true
     },
     {
-      "id": "d4339287b2df375d22e1ea3c17285c95192adeb1",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
-      "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
-      "published_at": "2026-12-16T19:00:02Z",
-      "summary": "Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "weak:开发者",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "c2a9bd89e48ae0c8463b183d87f24c8321a5edf9",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -378,196 +282,6 @@
         "weak:API"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "eea5a810901055bc72f56fbb57b570a1fdf95c7b",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "On-demand secret scanning expands to VS Code Chat",
-      "url": "https://blog.github.com/changelog/2026-12-15-on-demand-secret-scanning-expands-to-vs-code-chat",
-      "published_at": "2026-12-16T02:12:13Z",
-      "summary": "On-demand secret scanning now extends to VS Code Chat’s Copilot harness sessions, alongside existing support in Copilot CLI, the Copilot app, and supported Copilot SDK integrations. It remains opt-in… The post On-demand secret scanning expands to VS Code Chat appeared first on The GitHub Blog .",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "95e59337672474a1983a3b5d6b856777bbbcf103",
-      "source_id": "anthropic-news-unofficial",
-      "source_name": "Anthropic News via Olshansk RSS",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 3,
-      "title": "Advancing the Model Hardware Standard with Arm",
-      "url": "https://www.anthropic.com/news/model-hardware-standard-arm",
-      "published_at": "2026-12-16T00:00:00Z",
-      "summary": "We’re working with Arm and HHMI Janelia to expand the range of physical devices AI agents can operate through the Model Hardware Standard.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:agent",
-        "strong:agents",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "1dc0e863833dea6dcf48cd8823044d866d64176e",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Amazon 用 LLM 在机器码层面形式化验证并优化 ML-KEM 实现",
-      "url": "https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
-      "published_at": "2026-12-16T21:39:50Z",
-      "summary": "Amazon Science 团队扩展了 mlkem-native 与 mldsa-native 的机器码级形式化验证：用 GCC 和 Clang 在多个优化级别编译出 11 个二进制文件，由 Claude Opus 5.5 基于 ML-KEM 形式规格证明其功能正确性，每个二进制的证明最多用时三天。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:claude",
-        "strong:llm",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "e7d9c8657622c894141608c3f028d9d5017aeda9",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
-      "url": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
-      "published_at": "2026-12-16T20:48:54Z",
-      "summary": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:anthropic",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "facd99e55d81e0d510357c9de7d5fa7bf463fdf7",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
-      "url": "https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
-      "published_at": "2026-12-16T19:29:31Z",
-      "summary": "Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封。封禁针对账号农场转售访问、大规模知识蒸馏、网络攻击，以及在不支持的国家使用或规避封禁新建账号。被误封用户应登录被封账号通过 http://claude.ai/restricted 申诉，而不是重新注册账号。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "890ff953914c234ec27b1d0bfcbf46dd0bc83f51",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
-      "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
-      "published_at": "2026-12-16T16:00:35Z",
-      "summary": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:deepmind",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "6e337c29b49345e322a119ab8e3804ae166c5b3f",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
-      "url": "https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
-      "published_at": "2026-12-16T14:21:39Z",
-      "summary": "作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:agent",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "b142aa6c271c65ffd43eb37b03a609f02287dcd4",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Google Labs 的 Josh Woodward：新 Gemini 智能体修复两个 bug 后开始全速放量",
-      "url": "https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv",
-      "published_at": "2026-12-16T03:04:55Z",
-      "summary": "Josh Woodward 表示连夜修复两个 bug，新 Gemini 智能体此前控制在不到 50% 的灰度发布，现已开始全速放量，并感谢用户耐心等待。其引用的发布说明称该智能体免费、正陆续在美国、加拿大、澳大利亚和韩国推出，定位为连续的助手式线程，原有聊天仍适合写作、编码和深度工作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/e05s6quu3bbp42v0fvosnflpv",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "ab2e339faeb46918376226f3bc17991dd7b53ca8",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Gemini API 发布 Gemini Live 1 与全双工模型 Gemini Live Duplex 1",
-      "url": "https://aihot.news/items/k4vhvqtxn3oeyegfalr808lyr",
-      "published_at": "2026-12-16T00:00:00Z",
-      "summary": "Gemini API 宣布 Gemini Live 1（gemini-live-1）正式可用，覆盖免费和付费层，支持 Live Interactions API 与 BidiGenerateContent 两种接入，提供 70+ 种语言和 2000+ 预设声音。 🔗 阅读原文 via AIHOT · https://aihot.news/items/k4vhvqtxn3oeyegfalr808lyr",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "weak:api",
-        "weak:API",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "3cbcbb6bfcaf11f450fe1d7d845992efbaf06d95",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude for Microsoft 365 更新：Outlook 全面开放，Word 和 PowerPoint 功能改进",
-      "url": "https://aihot.news/items/rt1ew50f3v53gqbwuuh4rs5t1",
-      "published_at": "2026-12-16T00:00:00Z",
-      "summary": "Anthropic 宣布 Claude for Outlook 在所有付费套餐全面开放，加入 Claude for Excel、PowerPoint 和 Word。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rt1ew50f3v53gqbwuuh4rs5t1",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -578,10 +292,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1472,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 424,
-      "checked_at": "2026-12-16T22:01:32.641711Z"
+      "latency_ms": 446,
+      "checked_at": "2026-12-17T04:09:12.413727Z"
     },
     {
       "source_id": "openai-skills",
@@ -592,8 +306,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 237,
-      "checked_at": "2026-12-16T22:01:32.878941Z"
+      "latency_ms": 255,
+      "checked_at": "2026-12-17T04:09:12.669442Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -602,10 +316,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 296,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 88,
-      "checked_at": "2026-12-16T22:01:32.970242Z"
+      "latency_ms": 111,
+      "checked_at": "2026-12-17T04:09:12.784275Z"
     },
     {
       "source_id": "google-deepmind",
@@ -616,8 +330,8 @@
       "fetched_count": 100,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 145,
-      "checked_at": "2026-12-16T22:01:33.116463Z"
+      "latency_ms": 622,
+      "checked_at": "2026-12-17T04:09:13.408309Z"
     },
     {
       "source_id": "google-ai",
@@ -628,8 +342,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 136,
-      "checked_at": "2026-12-16T22:01:33.252925Z"
+      "latency_ms": 165,
+      "checked_at": "2026-12-17T04:09:13.573965Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -640,8 +354,8 @@
       "fetched_count": 941,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 240,
-      "checked_at": "2026-12-16T22:01:33.501890Z"
+      "latency_ms": 257,
+      "checked_at": "2026-12-17T04:09:13.841188Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -652,8 +366,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 159,
-      "checked_at": "2026-12-16T22:01:33.661957Z"
+      "latency_ms": 441,
+      "checked_at": "2026-12-17T04:09:14.282981Z"
     },
     {
       "source_id": "github-changelog",
@@ -664,20 +378,20 @@
       "fetched_count": 10,
       "kept_count": 5,
       "error": null,
-      "latency_ms": 32,
-      "checked_at": "2026-12-16T22:01:33.694432Z"
+      "latency_ms": 37,
+      "checked_at": "2026-12-17T04:09:14.321244Z"
     },
     {
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "enabled": true,
-      "ok": true,
-      "fetched_count": 50,
-      "kept_count": 9,
-      "error": null,
-      "latency_ms": 780,
-      "checked_at": "2026-12-16T22:01:34.476079Z"
+      "ok": false,
+      "fetched_count": 0,
+      "kept_count": 0,
+      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml",
+      "latency_ms": 12220,
+      "checked_at": "2026-12-17T04:09:26.541883Z"
     }
   ],
   "control_notes": {
