@@ -1,48 +1,44 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-17T15:15:59.590773Z",
+  "generated_at": "2026-12-17T18:49:40.173581Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 18,
+  "item_count": 19,
   "groups": {
     "official": {
       "group": "official",
-      "count": 6,
+      "count": 5,
       "top_sources": [
         [
-          "Google DeepMind",
-          2
-        ],
-        [
-          "Google AI Blog",
-          2
-        ],
-        [
           "OpenAI News",
+          2
+        ],
+        [
+          "Google DeepMind",
           1
         ],
         [
-          "GitHub AI & ML",
+          "Google AI Blog",
+          1
+        ],
+        [
+          "Hugging Face Blog",
           1
         ]
       ],
       "top_keywords": [
         [
           "official_ai",
-          6
-        ],
-        [
-          "gemini",
-          3
+          5
         ],
         [
           "openai",
-          1
+          2
         ],
         [
           "chatgpt",
-          1
+          2
         ],
         [
           "codex",
@@ -61,15 +57,15 @@
           1
         ],
         [
+          "gemini",
+          1
+        ],
+        [
           "tool",
           1
         ],
         [
           "eval",
-          1
-        ],
-        [
-          "copilot",
           1
         ]
       ]
@@ -90,14 +86,10 @@
         ],
         [
           "agent",
-          2
+          3
         ],
         [
-          "mcp",
-          1
-        ],
-        [
-          "model context protocol",
+          "agents",
           1
         ],
         [
@@ -116,25 +108,29 @@
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 8,
+      "count": 10,
       "top_sources": [
         [
           "AI Hot",
-          8
+          9
+        ],
+        [
+          "Anthropic News via Olshansk RSS",
+          1
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
+          10
+        ],
+        [
+          "claude",
           8
         ],
         [
           "anthropic",
-          5
-        ],
-        [
-          "claude",
-          5
+          6
         ],
         [
           "openai",
@@ -142,6 +138,18 @@
         ],
         [
           "开发者",
+          2
+        ],
+        [
+          "智能体",
+          1
+        ],
+        [
+          "api",
+          1
+        ],
+        [
+          "API",
           1
         ],
         [
@@ -150,14 +158,6 @@
         ],
         [
           "llm",
-          1
-        ],
-        [
-          "gemini",
-          1
-        ],
-        [
-          "deepmind",
           1
         ]
       ]
@@ -188,22 +188,41 @@
       "is_ai_related": true
     },
     {
-      "id": "2f0642b4d0b62db25af102ab022ed5c9e3ae3b77",
+      "id": "99104bc9c6bad7d569104b9f992c5aee9e8c96d3",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
       "source_type": "official_rss",
       "source_group": "developer",
       "source_weight": 3,
-      "title": "MCP Apps in the GitHub Copilot app",
-      "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview",
-      "published_at": "2026-12-16T16:50:08Z",
-      "summary": "You can now use interactive Model Context Protocol (MCP) Apps in the GitHub Copilot app in public preview. The post MCP Apps in the GitHub Copilot app appeared first on The GitHub Blog .",
+      "title": "Customize GitHub Copilot in the cloud with dotfiles",
+      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
+      "published_at": "2026-12-17T17:45:23Z",
+      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .",
       "relevance_score": 7,
       "relevance_reasons": [
-        "strong:mcp",
-        "strong:model context protocol",
+        "strong:agent",
+        "strong:agents",
         "weak:copilot",
         "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "71d2df69de4fa3e32d660592ac8966b4ceb79f08",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "published_at": "2026-12-17T17:00:00Z",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "source_prior:official_ai"
       ],
       "is_ai_related": true
     },
@@ -265,42 +284,6 @@
       "is_ai_related": true
     },
     {
-      "id": "5182d6ac21dc7128d6fa572be52d2803a0a262f5",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium",
-      "published_at": "2026-12-16T16:00:35Z",
-      "summary": null,
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "0283f538dae4ad7c5be2ad3f3eb90754e4076ed2",
-      "source_id": "google-ai",
-      "source_name": "Google AI Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Advancing frontier cyber defense with Gemini Titanium",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense",
-      "published_at": "2026-12-16T16:00:00Z",
-      "summary": "Gemini Titanium logo on a metallic blue background",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "670f1a6b7949d50ecf8133d8f6814d24c3b7983d",
       "source_id": "google-ai",
       "source_name": "Google AI Blog",
@@ -339,21 +322,60 @@
       "is_ai_related": true
     },
     {
-      "id": "70ebb76245f1c6dbfaaa8a105a3460c592654f62",
-      "source_id": "github-ai-ml",
-      "source_name": "GitHub AI & ML",
+      "id": "fb0065ff65086f803450b7c1758275d77d00371f",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
       "source_type": "official_rss",
       "source_group": "official",
-      "source_weight": 4,
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective",
-      "published_at": "2026-12-16T17:31:44Z",
-      "summary": "This step-by-step guide will help you make and improve the skills you use every day. The post How to use evals to make GitHub Copilot more effective appeared first on The GitHub Blog .",
-      "relevance_score": 3,
+      "source_weight": 5,
+      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
+      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": null,
+      "relevance_score": 2,
       "relevance_reasons": [
         "weak:eval",
-        "weak:copilot",
         "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "4e0b8c828acb70020a4a6a50213e85c0855be388",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
+      "url": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
+      "published_at": "2026-12-17T07:00:00Z",
+      "summary": "Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:智能体",
+        "weak:api",
+        "weak:开发者",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "9a87168eca0f477d7d3b14c072ae0b0340ac2d70",
+      "source_id": "anthropic-news-unofficial",
+      "source_name": "Anthropic News via Olshansk RSS",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 3,
+      "title": "Introducing Claude Conjectures",
+      "url": "https://www.anthropic.com/conjectures",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:claude",
+        "source:claude",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -434,6 +456,25 @@
       "is_ai_related": true
     },
     {
+      "id": "449d0369a6f6806e7ed9c74613198848be65282d",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude 桌面端推出 quick write 语音输入 beta，并新增实时翻译和更多语音语言",
+      "url": "https://aihot.news/items/buzblxh3jw3608st729ylly7u",
+      "published_at": "2026-12-17T00:00:00Z",
+      "summary": "Anthropic 在 Claude 桌面应用推出 beta 版 quick write，用户按住快捷键即可在电脑上几乎所有应用或网站中说话代替打字，由 Claude 生成或编辑文字，支持 Free、Pro、Max 和 Ultra 套餐，暂不覆盖 Team 和 Enterprise。 🔗 阅读原文 via AIHOT · https://aihot.news/items/buzblxh3jw3608st729ylly7u",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "1dc0e863833dea6dcf48cd8823044d866d64176e",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -489,25 +530,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "890ff953914c234ec27b1d0bfcbf46dd0bc83f51",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
-      "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
-      "published_at": "2026-12-16T16:00:35Z",
-      "summary": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:deepmind",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -517,11 +539,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1473,
-      "kept_count": 1,
+      "fetched_count": 1474,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 430,
-      "checked_at": "2026-12-17T15:15:57.711289Z"
+      "latency_ms": 496,
+      "checked_at": "2026-12-17T18:49:37.039201Z"
     },
     {
       "source_id": "openai-skills",
@@ -532,8 +554,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 265,
-      "checked_at": "2026-12-17T15:15:57.977423Z"
+      "latency_ms": 283,
+      "checked_at": "2026-12-17T18:49:37.322663Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -541,11 +563,11 @@
       "source_type": "public_feed",
       "enabled": true,
       "ok": true,
-      "fetched_count": 296,
-      "kept_count": 0,
+      "fetched_count": 297,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 90,
-      "checked_at": "2026-12-17T15:15:58.070849Z"
+      "latency_ms": 104,
+      "checked_at": "2026-12-17T18:49:37.430640Z"
     },
     {
       "source_id": "google-deepmind",
@@ -554,10 +576,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 159,
-      "checked_at": "2026-12-17T15:15:58.231092Z"
+      "latency_ms": 231,
+      "checked_at": "2026-12-17T18:49:37.663272Z"
     },
     {
       "source_id": "google-ai",
@@ -566,10 +588,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 145,
-      "checked_at": "2026-12-17T15:15:58.376864Z"
+      "latency_ms": 199,
+      "checked_at": "2026-12-17T18:49:37.863506Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -577,11 +599,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 941,
-      "kept_count": 0,
+      "fetched_count": 944,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 252,
-      "checked_at": "2026-12-17T15:15:58.637658Z"
+      "latency_ms": 264,
+      "checked_at": "2026-12-17T18:49:38.138545Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -590,10 +612,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 153,
-      "checked_at": "2026-12-17T15:15:58.790964Z"
+      "latency_ms": 325,
+      "checked_at": "2026-12-17T18:49:38.464010Z"
     },
     {
       "source_id": "github-changelog",
@@ -604,8 +626,8 @@
       "fetched_count": 10,
       "kept_count": 4,
       "error": null,
-      "latency_ms": 30,
-      "checked_at": "2026-12-17T15:15:58.822117Z"
+      "latency_ms": 35,
+      "checked_at": "2026-12-17T18:49:38.499707Z"
     },
     {
       "source_id": "aihot",
@@ -614,10 +636,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 8,
+      "kept_count": 9,
       "error": null,
-      "latency_ms": 761,
-      "checked_at": "2026-12-17T15:15:59.584141Z"
+      "latency_ms": 1664,
+      "checked_at": "2026-12-17T18:49:40.165551Z"
     }
   ],
   "control_notes": {
