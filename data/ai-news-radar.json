@@ -1,14 +1,14 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-17T10:36:53.487556Z",
+  "generated_at": "2026-12-17T13:37:31.784352Z",
   "window_hours": 24,
   "source_count": 9,
-  "healthy_source_count": 8,
-  "item_count": 11,
+  "healthy_source_count": 9,
+  "item_count": 19,
   "groups": {
     "official": {
       "group": "official",
-      "count": 6,
+      "count": 5,
       "top_sources": [
         [
           "Google DeepMind",
@@ -23,10 +23,6 @@
           1
         ],
         [
-          "Hugging Face Blog",
-          1
-        ],
-        [
           "GitHub AI & ML",
           1
         ]
@@ -34,7 +30,7 @@
       "top_keywords": [
         [
           "official_ai",
-          6
+          5
         ],
         [
           "gemini",
@@ -62,10 +58,6 @@
         ],
         [
           "API",
-          1
-        ],
-        [
-          "hugging face",
           1
         ],
         [
@@ -118,6 +110,54 @@
         ],
         [
           "eval",
+          1
+        ]
+      ]
+    },
+    "aggregate": {
+      "group": "aggregate",
+      "count": 9,
+      "top_sources": [
+        [
+          "AI Hot",
+          9
+        ]
+      ],
+      "top_keywords": [
+        [
+          "aggregate_noise",
+          9
+        ],
+        [
+          "anthropic",
+          5
+        ],
+        [
+          "claude",
+          5
+        ],
+        [
+          "openai",
+          4
+        ],
+        [
+          "agent",
+          2
+        ],
+        [
+          "开发者",
+          1
+        ],
+        [
+          "llm",
+          1
+        ],
+        [
+          "gemini",
+          1
+        ],
+        [
+          "deepmind",
           1
         ]
       ]
@@ -261,20 +301,22 @@
       "is_ai_related": true
     },
     {
-      "id": "6fc0c5c7389116601c32bb9fe1f6507a0c239d54",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Hugging Face Memo Series",
-      "url": "https://huggingface.co/blog/huggingface/hugging-face-memo-series-security",
-      "published_at": "2026-12-16T12:20:44Z",
-      "summary": null,
-      "relevance_score": 3,
+      "id": "eb6515ada13b5222ff6c6b9e3c5259dd1a49ec6b",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
+      "url": "https://aihot.news/items/q6iqw9d95sqj5aocvmzip0qcp",
+      "published_at": "2026-12-17T00:21:58Z",
+      "summary": "四位州总检察长诉讼新公开的前研究员宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，把国家级攻击者移出模型权重防护威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员为 GPT-5.6 Sol 的失准证据和 GPT-6 Astra 的低链式推理可监控性作正面表述。 🔗 阅读原文 via AIHOT · https://aihot.news/items/q6iqw9d95sqj5aocvmzip0qcp",
+      "relevance_score": 5,
       "relevance_reasons": [
-        "strong:hugging face",
-        "source_prior:official_ai"
+        "strong:openai",
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -316,6 +358,26 @@
       "is_ai_related": true
     },
     {
+      "id": "d4339287b2df375d22e1ea3c17285c95192adeb1",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
+      "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
+      "published_at": "2026-12-16T19:00:02Z",
+      "summary": "Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "weak:开发者",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "c2a9bd89e48ae0c8463b183d87f24c8321a5edf9",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -333,6 +395,139 @@
         "weak:API"
       ],
       "is_ai_related": true
+    },
+    {
+      "id": "4b39fde97251b2cdbbcb0072d91b45a7c3f511f8",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
+      "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
+      "published_at": "2026-12-17T09:29:15Z",
+      "summary": "MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "a62da4610723ab119aebef8603aab4af181b9eb2",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
+      "url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
+      "published_at": "2026-12-17T01:28:39Z",
+      "summary": "OpenAI 发布电脑操作 Agent Skydive（30 FPS 推流桌面、最快档比旧版快 26 倍、100 美元/月订阅）后不到 24 小时，社区用 Skydive 本身配合抓包工具 REA 逆向。 🔗 阅读原文 via AIHOT · https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:agent",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "1dc0e863833dea6dcf48cd8823044d866d64176e",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Amazon 用 LLM 在机器码层面形式化验证并优化 ML-KEM 实现",
+      "url": "https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
+      "published_at": "2026-12-16T21:39:50Z",
+      "summary": "Amazon Science 团队扩展了 mlkem-native 与 mldsa-native 的机器码级形式化验证：用 GCC 和 Clang 在多个优化级别编译出 11 个二进制文件，由 Claude Opus 5.5 基于 ML-KEM 形式规格证明其功能正确性，每个二进制的证明最多用时三天。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:claude",
+        "strong:llm",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "e7d9c8657622c894141608c3f028d9d5017aeda9",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
+      "url": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+      "published_at": "2026-12-16T20:48:54Z",
+      "summary": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:anthropic",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "facd99e55d81e0d510357c9de7d5fa7bf463fdf7",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
+      "url": "https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
+      "published_at": "2026-12-16T19:29:31Z",
+      "summary": "Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封。封禁针对账号农场转售访问、大规模知识蒸馏、网络攻击，以及在不支持的国家使用或规避封禁新建账号。被误封用户应登录被封账号通过 http://claude.ai/restricted 申诉，而不是重新注册账号。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "890ff953914c234ec27b1d0bfcbf46dd0bc83f51",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google DeepMind 发布前沿网络安全模型 Gemini Titanium",
+      "url": "https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+      "published_at": "2026-12-16T16:00:35Z",
+      "summary": "Google DeepMind 发布面向网络防御的前沿安全模型 Gemini Titanium，通过新的 Fairwind Beacon 层级向审核通过的合作伙伴提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/trj8ox7yjzicdd9l368tzy30n",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:deepmind",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "6e337c29b49345e322a119ab8e3804ae166c5b3f",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "实测 OpenAI Skydive：语音操控桌面、额度成本与省额度用法",
+      "url": "https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
+      "published_at": "2026-12-16T14:21:39Z",
+      "summary": "作者实测 OpenAI 新推出的桌面操作功能 Skydive，全程不碰键鼠完成改错字、刷 X 记选题、剪映剪视频、改 PPT 和多 Agent 协同等任务。 🔗 阅读原文 via AIHOT · https://aihot.news/items/h3jv5wnsib4aqtf3ulkft0cjr",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:agent",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -345,8 +540,8 @@
       "fetched_count": 1473,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 384,
-      "checked_at": "2026-12-17T10:36:39.642063Z"
+      "latency_ms": 525,
+      "checked_at": "2026-12-17T13:37:21.537505Z"
     },
     {
       "source_id": "openai-skills",
@@ -357,8 +552,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 428,
-      "checked_at": "2026-12-17T10:36:40.070681Z"
+      "latency_ms": 176,
+      "checked_at": "2026-12-17T13:37:21.714301Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -369,8 +564,8 @@
       "fetched_count": 296,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 142,
-      "checked_at": "2026-12-17T10:36:40.215749Z"
+      "latency_ms": 87,
+      "checked_at": "2026-12-17T13:37:21.805037Z"
     },
     {
       "source_id": "google-deepmind",
@@ -381,8 +576,8 @@
       "fetched_count": 100,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 102,
-      "checked_at": "2026-12-17T10:36:40.318948Z"
+      "latency_ms": 174,
+      "checked_at": "2026-12-17T13:37:21.980787Z"
     },
     {
       "source_id": "google-ai",
@@ -393,8 +588,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 155,
-      "checked_at": "2026-12-17T10:36:40.474295Z"
+      "latency_ms": 184,
+      "checked_at": "2026-12-17T13:37:22.165813Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -403,10 +598,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 941,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 199,
-      "checked_at": "2026-12-17T10:36:40.681026Z"
+      "latency_ms": 300,
+      "checked_at": "2026-12-17T13:37:22.476649Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -417,8 +612,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 429,
-      "checked_at": "2026-12-17T10:36:41.110957Z"
+      "latency_ms": 160,
+      "checked_at": "2026-12-17T13:37:22.637722Z"
     },
     {
       "source_id": "github-changelog",
@@ -429,20 +624,20 @@
       "fetched_count": 10,
       "kept_count": 5,
       "error": null,
-      "latency_ms": 25,
-      "checked_at": "2026-12-17T10:36:41.136498Z"
+      "latency_ms": 27,
+      "checked_at": "2026-12-17T13:37:22.666072Z"
     },
     {
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "enabled": true,
-      "ok": false,
-      "fetched_count": 0,
-      "kept_count": 0,
-      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml",
-      "latency_ms": 12343,
-      "checked_at": "2026-12-17T10:36:53.480319Z"
+      "ok": true,
+      "fetched_count": 50,
+      "kept_count": 9,
+      "error": null,
+      "latency_ms": 9109,
+      "checked_at": "2026-12-17T13:37:31.775963Z"
     }
   ],
   "control_notes": {
