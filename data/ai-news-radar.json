@@ -1,29 +1,29 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-17T18:49:40.173581Z",
+  "generated_at": "2026-12-18T03:30:40.305195Z",
   "window_hours": 24,
   "source_count": 9,
-  "healthy_source_count": 9,
-  "item_count": 19,
+  "healthy_source_count": 8,
+  "item_count": 9,
   "groups": {
     "official": {
       "group": "official",
       "count": 5,
       "top_sources": [
         [
-          "OpenAI News",
+          "Hugging Face Blog",
           2
         ],
         [
-          "Google DeepMind",
+          "OpenAI News",
+          1
+        ],
+        [
+          "GitHub AI & ML",
           1
         ],
         [
           "Google AI Blog",
-          1
-        ],
-        [
-          "Hugging Face Blog",
           1
         ]
       ],
@@ -33,39 +33,35 @@
           5
         ],
         [
+          "agent",
+          1
+        ],
+        [
+          "agents",
+          1
+        ],
+        [
           "openai",
-          2
+          1
         ],
         [
           "chatgpt",
-          2
-        ],
-        [
-          "codex",
           1
         ],
         [
-          "api",
+          "llm",
           1
         ],
         [
-          "workflow",
+          "automation",
           1
         ],
         [
-          "API",
-          1
-        ],
-        [
-          "gemini",
+          "copilot",
           1
         ],
         [
           "tool",
-          1
-        ],
-        [
-          "eval",
           1
         ]
       ]
@@ -90,58 +86,18 @@
         ],
         [
           "agents",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "workflow",
-          1
-        ],
-        [
-          "API",
-          1
-        ]
-      ]
-    },
-    "aggregate": {
-      "group": "aggregate",
-      "count": 10,
-      "top_sources": [
-        [
-          "AI Hot",
-          9
-        ],
-        [
-          "Anthropic News via Olshansk RSS",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "aggregate_noise",
-          10
-        ],
-        [
-          "claude",
-          8
-        ],
-        [
-          "anthropic",
-          6
-        ],
-        [
-          "openai",
-          3
-        ],
-        [
-          "开发者",
           2
         ],
         [
-          "智能体",
+          "mcp",
+          1
+        ],
+        [
+          "tool",
+          1
+        ],
+        [
+          "developer",
           1
         ],
         [
@@ -150,14 +106,6 @@
         ],
         [
           "API",
-          1
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "llm",
           1
         ]
       ]
@@ -165,25 +113,41 @@
   },
   "items": [
     {
-      "id": "0ec29d4cb10952900d692b544168b2a4c6130d82",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
+      "id": "9f5c17fd4338e1b87bd352c2e86ded4be017bf60",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
       "source_type": "official_rss",
       "source_group": "official",
       "source_weight": 5,
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "url": "https://openai.com/business/customer-stories/perfectted",
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "relevance_score": 10,
+      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
+      "published_at": "2026-12-17T22:51:03Z",
+      "summary": null,
+      "relevance_score": 5,
       "relevance_reasons": [
-        "strong:openai",
-        "strong:chatgpt",
-        "strong:codex",
-        "weak:api",
-        "weak:workflow",
-        "weak:API",
+        "strong:agent",
+        "strong:agents",
         "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "039d703793d6cd5849cce3e160a50de82343bdf1",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "List GitHub Code Quality findings with the GitHub MCP server",
+      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
+      "published_at": "2026-12-17T21:38:38Z",
+      "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog .",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:agent",
+        "strong:agents",
+        "strong:mcp",
+        "weak:tool"
       ],
       "is_ai_related": true
     },
@@ -227,59 +191,79 @@
       "is_ai_related": true
     },
     {
-      "id": "98c09fe5aec609f58b6c2e5bf8357d9ef6cb1118",
+      "id": "50fc432248898f805c0bbf4223294ad9231d2fe2",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
       "source_type": "official_rss",
       "source_group": "developer",
       "source_weight": 3,
-      "title": "GitHub Copilot is now generally available in Xcode",
-      "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga",
-      "published_at": "2026-12-17T01:09:56Z",
-      "summary": "With Xcode 27.3, you can use GitHub Copilot directly in Xcode's built-in coding assistant without installing a beta version of Xcode. This integration brings Copilot's agentic coding capabilities int… The post GitHub Copilot is now generally available in Xcode appeared first on The GitHub Blog .",
-      "relevance_score": 5,
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
+      "published_at": "2026-12-18T00:58:37Z",
+      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .",
+      "relevance_score": 6,
       "relevance_reasons": [
         "strong:agent",
+        "weak:developer",
         "weak:copilot",
         "source:copilot"
       ],
       "is_ai_related": true
     },
     {
-      "id": "4513fb9e8b79ce1e1af1d782f3a1605d56263468",
-      "source_id": "google-deepmind",
-      "source_name": "Google DeepMind",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Pushing the frontier of natural conversations with Gemini Live 1 and Gemini Live Duplex 1",
-      "url": "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1",
-      "published_at": "2026-12-16T20:03:38Z",
-      "summary": null,
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:gemini",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "2ca8ea3b80b0059e63203f1ad064067b9ad7b9c8",
+      "id": "d7444996656eac2109eaa42397f5f4d34e5b5e21",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
       "source_type": "official_rss",
       "source_group": "developer",
       "source_weight": 3,
-      "title": "Assign code scanning alerts to agentic autofix via REST API",
-      "url": "https://blog.github.com/changelog/2026-12-16-assign-code-scanning-alerts-to-agentic-autofix-with-github-rest-api",
-      "published_at": "2026-12-16T19:42:21Z",
-      "summary": "You can now use the GitHub REST API to assign up to 25 GitHub code scanning alerts from the same repository to a single agentic autofix session. This lets you automate the same workflow as selecting… The post Assign code scanning alerts to agentic autofix via REST API appeared first on The GitHub Blog .",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
+      "published_at": "2026-12-18T00:46:43Z",
+      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .",
       "relevance_score": 5,
       "relevance_reasons": [
-        "strong:agent",
         "weak:api",
-        "weak:workflow",
-        "weak:API"
+        "weak:copilot",
+        "weak:API",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "6fb7051e097d7a78571a7209f76f60d04cccee8f",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
+      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
+      "published_at": "2026-12-17T19:24:18Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:llm",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "680d20eb4cac0828b280f28377e1cb6b8b59296a",
+      "source_id": "github-ai-ml",
+      "source_name": "GitHub AI & ML",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 4,
+      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
+      "published_at": "2026-12-17T23:34:10Z",
+      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "weak:automation",
+        "weak:copilot",
+        "source_prior:official_ai"
       ],
       "is_ai_related": true
     },
@@ -300,236 +284,6 @@
         "source_prior:official_ai"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "eb6515ada13b5222ff6c6b9e3c5259dd1a49ec6b",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "前 OpenAI 与 Anthropic 研究员宣誓指称两家公司为竞争放宽安全标准",
-      "url": "https://aihot.news/items/q6iqw9d95sqj5aocvmzip0qcp",
-      "published_at": "2026-12-17T00:21:58Z",
-      "summary": "四位州总检察长诉讼新公开的前研究员宣誓证词称，Anthropic 在 Claude Opus 4 发布前八天放宽安全要求，把国家级攻击者移出模型权重防护威胁清单；OpenAI 则由发布团队自批安全案例，并要求安全研究员为 GPT-5.6 Sol 的失准证据和 GPT-6 Astra 的低链式推理可监控性作正面表述。 🔗 阅读原文 via AIHOT · https://aihot.news/items/q6iqw9d95sqj5aocvmzip0qcp",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "fb0065ff65086f803450b7c1758275d77d00371f",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "url": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": null,
-      "relevance_score": 2,
-      "relevance_reasons": [
-        "weak:eval",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "4e0b8c828acb70020a4a6a50213e85c0855be388",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Meta 发布语音到语音模型 Muse Realtime Voice 并开放开发者使用",
-      "url": "https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
-      "published_at": "2026-12-17T07:00:00Z",
-      "summary": "Meta 发布语音到语音模型 Muse Realtime Voice，用于驱动 AI 智能体的流畅对话，已接入 Muse 并通过 Meta Model API、LiveKit 和 Pipecat 开放给开发者。 🔗 阅读原文 via AIHOT · https://aihot.news/items/kx01o941ddigcat4ktxoam38c",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "strong:智能体",
-        "weak:api",
-        "weak:开发者",
-        "weak:API",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "9a87168eca0f477d7d3b14c072ae0b0340ac2d70",
-      "source_id": "anthropic-news-unofficial",
-      "source_name": "Anthropic News via Olshansk RSS",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 3,
-      "title": "Introducing Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "Our scientists have been working with Claude to search public scientific data for noteworthy patterns. This has produced tens of thousands of candidate discoveries in biology. Today, we’re sharing the most promising ideas in an open catalog and providing up to $100 million in grants so that scientists can pursue them.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:claude",
-        "source:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "552a344cd67ecc77ed8714d09640f25a7826e6c9",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Enterprise teams now support up to 15,000 members",
-      "url": "https://blog.github.com/changelog/2026-12-16-enterprise-teams-now-support-up-to-15000-members",
-      "published_at": "2026-12-16T21:24:56Z",
-      "summary": "You can now manage access and assign GitHub Copilot seats to larger groups without splitting them across multiple enterprise teams. On GitHub Enterprise Cloud, the default limit has tripled from 5,00… The post Enterprise teams now support up to 15,000 members appeared first on The GitHub Blog .",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "d4339287b2df375d22e1ea3c17285c95192adeb1",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude Code 推出 /ship 命令，自动提交、开 PR 并跟进最长七天",
-      "url": "https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
-      "published_at": "2026-12-16T19:00:02Z",
-      "summary": "Anthropic 开发者关系团队 Ado Kukic 演示 Claude Code 的新命令 /ship：改动完成后输入 /ship，Claude 会自动提交、创建 PR 并进行审查。之后最长七天内持续跟进，修复红掉的检查、解决冲突并回复审阅者，用户只需按下合并。 🔗 阅读原文 via AIHOT · https://aihot.news/items/tepa6oak2kf41it4hgeo3zr4y",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "weak:开发者",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "4b39fde97251b2cdbbcb0072d91b45a7c3f511f8",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 数学家 Alpöge 借助 Claude 完成的 41 项猜想证明通过 Lean 独立验证，但因代码混淆遭数学界谴责",
-      "url": "https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
-      "published_at": "2026-12-17T09:29:15Z",
-      "summary": "MIT 数学家 Andrew Sutherland 独立验证了 Anthropic 数学家 Levent Alpöge 及匿名同事借助 Claude 完成的 41 项数学命题证明，涉及 abc 猜想、扩展黎曼猜想、Vojta 猜想等，15 个 Lean 工程共 14577554 行代码，全部通过 Lean 内核及多个独立检查器验证。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xqoqgfsws929v0tsa08ptujm6",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "a62da4610723ab119aebef8603aab4af181b9eb2",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenAI Skydive 发布不到 24 小时被逆向，开源平替 Freefall 与 Opensky 涌现",
-      "url": "https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
-      "published_at": "2026-12-17T01:28:39Z",
-      "summary": "OpenAI 发布电脑操作 Agent Skydive（30 FPS 推流桌面、最快档比旧版快 26 倍、100 美元/月订阅）后不到 24 小时，社区用 Skydive 本身配合抓包工具 REA 逆向。 🔗 阅读原文 via AIHOT · https://aihot.news/items/npy88u7u4bjnve9mkw5jipox6",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:agent",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "449d0369a6f6806e7ed9c74613198848be65282d",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude 桌面端推出 quick write 语音输入 beta，并新增实时翻译和更多语音语言",
-      "url": "https://aihot.news/items/buzblxh3jw3608st729ylly7u",
-      "published_at": "2026-12-17T00:00:00Z",
-      "summary": "Anthropic 在 Claude 桌面应用推出 beta 版 quick write，用户按住快捷键即可在电脑上几乎所有应用或网站中说话代替打字，由 Claude 生成或编辑文字，支持 Free、Pro、Max 和 Ultra 套餐，暂不覆盖 Team 和 Enterprise。 🔗 阅读原文 via AIHOT · https://aihot.news/items/buzblxh3jw3608st729ylly7u",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "1dc0e863833dea6dcf48cd8823044d866d64176e",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Amazon 用 LLM 在机器码层面形式化验证并优化 ML-KEM 实现",
-      "url": "https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
-      "published_at": "2026-12-16T21:39:50Z",
-      "summary": "Amazon Science 团队扩展了 mlkem-native 与 mldsa-native 的机器码级形式化验证：用 GCC 和 Clang 在多个优化级别编译出 11 个二进制文件，由 Claude Opus 5.5 基于 ML-KEM 形式规格证明其功能正确性，每个二进制的证明最多用时三天。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xbcved4qrb5g4g4bs9hmu2mf5",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:claude",
-        "strong:llm",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "e7d9c8657622c894141608c3f028d9d5017aeda9",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "四州总检察长起诉 OpenAI、Anthropic、Meta 等公司，要求冻结高风险 AI 训练与发布",
-      "url": "https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
-      "published_at": "2026-12-16T20:48:54Z",
-      "summary": "四州总检察长（罗德岛、肯塔基、新墨西哥、新罕布什尔）起诉 Alphabet、Anthropic、Google、OpenAI、Meta、SpaceX 及阿里、DeepSeek、Moonshot AI、Z.ai，主张现有法律已足以约束前沿 AI，请求联邦法官在安全可独立验证前叫停高风险 AI 系统的开发与发布。 🔗 阅读原文 via AIHOT · https://aihot.news/items/hmhbcquxkzehr7jvcn4lrdihh",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:anthropic",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "facd99e55d81e0d510357c9de7d5fa7bf463fdf7",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 员工解释近期 Claude 账号封禁增多原因并给出申诉入口",
-      "url": "https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
-      "published_at": "2026-12-16T19:29:31Z",
-      "summary": "Anthropic 的 Lydia Hallie 说明近期 Claude 账号封禁增多的背景，部分正常账号被误封。封禁针对账号农场转售访问、大规模知识蒸馏、网络攻击，以及在不支持的国家使用或规避封禁新建账号。被误封用户应登录被封账号通过 http://claude.ai/restricted 申诉，而不是重新注册账号。 🔗 阅读原文 via AIHOT · https://aihot.news/items/a6yxabw7qzafz3niqyd9a9irk",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -540,10 +294,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1474,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 496,
-      "checked_at": "2026-12-17T18:49:37.039201Z"
+      "latency_ms": 672,
+      "checked_at": "2026-12-18T03:30:26.722582Z"
     },
     {
       "source_id": "openai-skills",
@@ -554,8 +308,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 283,
-      "checked_at": "2026-12-17T18:49:37.322663Z"
+      "latency_ms": 257,
+      "checked_at": "2026-12-18T03:30:26.980681Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -564,10 +318,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 297,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 104,
-      "checked_at": "2026-12-17T18:49:37.430640Z"
+      "latency_ms": 113,
+      "checked_at": "2026-12-18T03:30:27.098193Z"
     },
     {
       "source_id": "google-deepmind",
@@ -576,10 +330,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 231,
-      "checked_at": "2026-12-17T18:49:37.663272Z"
+      "latency_ms": 258,
+      "checked_at": "2026-12-18T03:30:27.358583Z"
     },
     {
       "source_id": "google-ai",
@@ -590,8 +344,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 199,
-      "checked_at": "2026-12-17T18:49:37.863506Z"
+      "latency_ms": 202,
+      "checked_at": "2026-12-18T03:30:27.561599Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -600,10 +354,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 944,
-      "kept_count": 1,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 264,
-      "checked_at": "2026-12-17T18:49:38.138545Z"
+      "latency_ms": 290,
+      "checked_at": "2026-12-18T03:30:27.865469Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -612,10 +366,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 325,
-      "checked_at": "2026-12-17T18:49:38.464010Z"
+      "latency_ms": 196,
+      "checked_at": "2026-12-18T03:30:28.062319Z"
     },
     {
       "source_id": "github-changelog",
@@ -626,20 +380,20 @@
       "fetched_count": 10,
       "kept_count": 4,
       "error": null,
-      "latency_ms": 35,
-      "checked_at": "2026-12-17T18:49:38.499707Z"
+      "latency_ms": 30,
+      "checked_at": "2026-12-18T03:30:28.092862Z"
     },
     {
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "enabled": true,
-      "ok": true,
-      "fetched_count": 50,
-      "kept_count": 9,
-      "error": null,
-      "latency_ms": 1664,
-      "checked_at": "2026-12-17T18:49:40.165551Z"
+      "ok": false,
+      "fetched_count": 0,
+      "kept_count": 0,
+      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml",
+      "latency_ms": 12204,
+      "checked_at": "2026-12-18T03:30:40.296886Z"
     }
   ],
   "control_notes": {
