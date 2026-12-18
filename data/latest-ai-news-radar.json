@@ -1,32 +1,88 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-18T15:10:55.348829Z",
+  "generated_at": "2026-12-18T18:38:21.399153Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 10,
+  "item_count": 18,
   "groups": {
+    "official": {
+      "group": "official",
+      "count": 6,
+      "top_sources": [
+        [
+          "OpenAI News",
+          3
+        ],
+        [
+          "Hugging Face Blog",
+          2
+        ],
+        [
+          "GitHub AI & ML",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          6
+        ],
+        [
+          "chatgpt",
+          3
+        ],
+        [
+          "openai",
+          2
+        ],
+        [
+          "api",
+          1
+        ],
+        [
+          "API",
+          1
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "llm",
+          1
+        ],
+        [
+          "automation",
+          1
+        ],
+        [
+          "copilot",
+          1
+        ]
+      ]
+    },
     "developer": {
       "group": "developer",
-      "count": 5,
+      "count": 4,
       "top_sources": [
         [
           "GitHub Changelog",
-          5
+          4
         ]
       ],
       "top_keywords": [
         [
           "copilot",
-          8
+          6
         ],
         [
           "agent",
-          3
+          2
         ],
         [
           "agents",
-          2
+          1
         ],
         [
           "mcp",
@@ -50,64 +106,52 @@
         ]
       ]
     },
-    "official": {
-      "group": "official",
-      "count": 4,
+    "aggregate": {
+      "group": "aggregate",
+      "count": 8,
       "top_sources": [
         [
-          "Hugging Face Blog",
-          2
-        ],
-        [
-          "OpenAI News",
-          1
-        ],
-        [
-          "GitHub AI & ML",
-          1
+          "AI Hot",
+          8
         ]
       ],
       "top_keywords": [
         [
-          "official_ai",
-          4
+          "aggregate_noise",
+          8
         ],
         [
           "openai",
-          1
+          4
         ],
         [
           "chatgpt",
+          4
+        ],
+        [
+          "gemini",
+          3
+        ],
+        [
+          "api",
+          2
+        ],
+        [
+          "API",
+          2
+        ],
+        [
+          "智能体",
+          2
+        ],
+        [
+          "deepmind",
           1
         ],
         [
           "agent",
           1
         ],
-        [
-          "llm",
-          1
-        ],
-        [
-          "automation",
-          1
-        ],
-        [
-          "copilot",
-          1
-        ]
-      ]
-    },
-    "aggregate": {
-      "group": "aggregate",
-      "count": 1,
-      "top_sources": [
-        [
-          "AI Hot",
-          1
-        ]
-      ],
-      "top_keywords": [
         [
           "anthropic",
           1
@@ -117,17 +161,53 @@
           1
         ],
         [
-          "智能体",
-          1
-        ],
-        [
-          "aggregate_noise",
+          "开发者",
           1
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "b2a565c2851f3d55174fbd69165864707f63b5ed",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "weak:api",
+        "weak:API",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "f2cf27af4ac5075af239dcac6ff2eafa9c54abb3",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "How we built Intelligent UI in ChatGPT",
+      "url": "https://openai.com/index/how-we-built-intelligent-ui",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "039d703793d6cd5849cce3e160a50de82343bdf1",
       "source_id": "github-changelog",
@@ -149,41 +229,24 @@
       "is_ai_related": true
     },
     {
-      "id": "99104bc9c6bad7d569104b9f992c5aee9e8c96d3",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Customize GitHub Copilot in the cloud with dotfiles",
-      "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles",
-      "published_at": "2026-12-17T17:45:23Z",
-      "summary": "You can now bring your personal skills, custom agents, and custom instructions into Copilot in the cloud by pushing them to your dotfiles repository. Your customizations follow you across cloud sessi… The post Customize GitHub Copilot in the cloud with dotfiles appeared first on The GitHub Blog .",
+      "id": "6dae63087ffab6f88ff56da91b3c3df25122b728",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+      "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+      "published_at": "2026-12-18T16:33:50Z",
+      "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z 🔗 阅读原文 via AIHOT · https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
       "relevance_score": 7,
       "relevance_reasons": [
+        "strong:gemini",
+        "strong:deepmind",
         "strong:agent",
-        "strong:agents",
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "71d2df69de4fa3e32d660592ac8966b4ceb79f08",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Global post-election report",
-      "url": "https://openai.com/index/global-post-election-report",
-      "published_at": "2026-12-17T17:00:00Z",
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:chatgpt",
-        "source_prior:official_ai"
+        "weak:api",
+        "weak:API",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -246,6 +309,24 @@
       "is_ai_related": true
     },
     {
+      "id": "bd68befa00ece3523e6b02d1ee0752b586cda9a6",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Market beyond your means",
+      "url": "https://openai.com/index/market-beyond-your-means",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:chatgpt",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "6fb7051e097d7a78571a7209f76f60d04cccee8f",
       "source_id": "huggingface-blog",
       "source_name": "Hugging Face Blog",
@@ -303,6 +384,47 @@
       "is_ai_related": true
     },
     {
+      "id": "a55e14c039adc1274843ae0d0c9ca659b8829116",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+      "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
+      "published_at": "2026-12-18T16:36:39Z",
+      "summary": "Google AI 宣布 Gemini Helium 当日起向全球推送。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:gemini",
+        "weak:api",
+        "weak:开发者",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "0c7f56e3b7ca6073c9101de9dfda8bc641a1730a",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+      "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+      "published_at": "2026-12-18T16:00:00Z",
+      "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。 🔗 阅读原文 via AIHOT · https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:智能体",
+        "weak:工作流",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "90add1f166162eea831dd75b74b04795ceb98345",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -319,6 +441,82 @@
         "source:copilot"
       ],
       "is_ai_related": true
+    },
+    {
+      "id": "a365841cf2882a7170f2dc585c063b64e19b9351",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
+      "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
+      "published_at": "2026-12-18T16:22:00Z",
+      "summary": "OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "5971997b17b09740df2286c17cefa9f9d2be2bad",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程",
+      "url": "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "60b8dd120c8476e0dec942579793b1cef187615e",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+      "url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+      "published_at": "2026-12-18T08:00:00Z",
+      "summary": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "dff027f3d6c2220c2e32e70f2c20a6ea8eb85ddc",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具",
+      "url": "https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": "OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:chatgpt",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -328,11 +526,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1474,
-      "kept_count": 1,
+      "fetched_count": 1477,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 636,
-      "checked_at": "2026-12-18T15:10:49.551193Z"
+      "latency_ms": 436,
+      "checked_at": "2026-12-18T18:38:13.679033Z"
     },
     {
       "source_id": "openai-skills",
@@ -343,8 +541,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 282,
-      "checked_at": "2026-12-18T15:10:49.833928Z"
+      "latency_ms": 204,
+      "checked_at": "2026-12-18T18:38:13.883997Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -355,8 +553,8 @@
       "fetched_count": 297,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 137,
-      "checked_at": "2026-12-18T15:10:49.975061Z"
+      "latency_ms": 85,
+      "checked_at": "2026-12-18T18:38:13.972543Z"
     },
     {
       "source_id": "google-deepmind",
@@ -367,8 +565,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 203,
-      "checked_at": "2026-12-18T15:10:50.180013Z"
+      "latency_ms": 131,
+      "checked_at": "2026-12-18T18:38:14.105498Z"
     },
     {
       "source_id": "google-ai",
@@ -379,8 +577,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 215,
-      "checked_at": "2026-12-18T15:10:50.396233Z"
+      "latency_ms": 146,
+      "checked_at": "2026-12-18T18:38:14.252146Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -391,8 +589,8 @@
       "fetched_count": 100,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 111,
-      "checked_at": "2026-12-18T15:10:50.508878Z"
+      "latency_ms": 74,
+      "checked_at": "2026-12-18T18:38:14.327279Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -403,8 +601,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 384,
-      "checked_at": "2026-12-18T15:10:50.893672Z"
+      "latency_ms": 154,
+      "checked_at": "2026-12-18T18:38:14.482070Z"
     },
     {
       "source_id": "github-changelog",
@@ -413,10 +611,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 5,
+      "kept_count": 4,
       "error": null,
-      "latency_ms": 42,
-      "checked_at": "2026-12-18T15:10:50.936404Z"
+      "latency_ms": 26,
+      "checked_at": "2026-12-18T18:38:14.508435Z"
     },
     {
       "source_id": "aihot",
@@ -425,10 +623,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 1,
+      "kept_count": 8,
       "error": null,
-      "latency_ms": 4404,
-      "checked_at": "2026-12-18T15:10:55.341528Z"
+      "latency_ms": 6881,
+      "checked_at": "2026-12-18T18:38:21.391124Z"
     }
   ],
   "control_notes": {
