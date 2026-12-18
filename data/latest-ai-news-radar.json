@@ -1,71 +1,11 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-18T03:30:40.305195Z",
+  "generated_at": "2026-12-18T10:05:10.215877Z",
   "window_hours": 24,
   "source_count": 9,
-  "healthy_source_count": 8,
+  "healthy_source_count": 9,
   "item_count": 9,
   "groups": {
-    "official": {
-      "group": "official",
-      "count": 5,
-      "top_sources": [
-        [
-          "Hugging Face Blog",
-          2
-        ],
-        [
-          "OpenAI News",
-          1
-        ],
-        [
-          "GitHub AI & ML",
-          1
-        ],
-        [
-          "Google AI Blog",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "official_ai",
-          5
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "agents",
-          1
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "chatgpt",
-          1
-        ],
-        [
-          "llm",
-          1
-        ],
-        [
-          "automation",
-          1
-        ],
-        [
-          "copilot",
-          1
-        ],
-        [
-          "tool",
-          1
-        ]
-      ]
-    },
     "developer": {
       "group": "developer",
       "count": 4,
@@ -109,28 +49,89 @@
           1
         ]
       ]
+    },
+    "official": {
+      "group": "official",
+      "count": 4,
+      "top_sources": [
+        [
+          "OpenAI News",
+          1
+        ],
+        [
+          "Hugging Face Blog",
+          1
+        ],
+        [
+          "GitHub AI & ML",
+          1
+        ],
+        [
+          "Google AI Blog",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          4
+        ],
+        [
+          "openai",
+          1
+        ],
+        [
+          "chatgpt",
+          1
+        ],
+        [
+          "llm",
+          1
+        ],
+        [
+          "automation",
+          1
+        ],
+        [
+          "copilot",
+          1
+        ],
+        [
+          "tool",
+          1
+        ]
+      ]
+    },
+    "aggregate": {
+      "group": "aggregate",
+      "count": 1,
+      "top_sources": [
+        [
+          "AI Hot",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "anthropic",
+          1
+        ],
+        [
+          "claude",
+          1
+        ],
+        [
+          "智能体",
+          1
+        ],
+        [
+          "aggregate_noise",
+          1
+        ]
+      ]
     }
   },
   "items": [
-    {
-      "id": "9f5c17fd4338e1b87bd352c2e86ded4be017bf60",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Fine-Tuning NVIDIA Nemotron 3.5 Decision for Model Handoff in Agents",
-      "url": "https://huggingface.co/blog/nvidia/nemotron-decide-handoff",
-      "published_at": "2026-12-17T22:51:03Z",
-      "summary": null,
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:agent",
-        "strong:agents",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
     {
       "id": "039d703793d6cd5849cce3e160a50de82343bdf1",
       "source_id": "github-changelog",
@@ -268,6 +269,26 @@
       "is_ai_related": true
     },
     {
+      "id": "a0499a3b8ffa98fd787823dfe1b7e1dca3258b17",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
+      "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+      "published_at": "2026-12-17T20:13:29Z",
+      "summary": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "670f1a6b7949d50ecf8133d8f6814d24c3b7983d",
       "source_id": "google-ai",
       "source_name": "Google AI Blog",
@@ -296,8 +317,8 @@
       "fetched_count": 1474,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 672,
-      "checked_at": "2026-12-18T03:30:26.722582Z"
+      "latency_ms": 447,
+      "checked_at": "2026-12-18T10:05:08.401168Z"
     },
     {
       "source_id": "openai-skills",
@@ -308,8 +329,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 257,
-      "checked_at": "2026-12-18T03:30:26.980681Z"
+      "latency_ms": 254,
+      "checked_at": "2026-12-18T10:05:08.656137Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -320,8 +341,8 @@
       "fetched_count": 297,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 113,
-      "checked_at": "2026-12-18T03:30:27.098193Z"
+      "latency_ms": 91,
+      "checked_at": "2026-12-18T10:05:08.750184Z"
     },
     {
       "source_id": "google-deepmind",
@@ -332,8 +353,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 258,
-      "checked_at": "2026-12-18T03:30:27.358583Z"
+      "latency_ms": 170,
+      "checked_at": "2026-12-18T10:05:08.921974Z"
     },
     {
       "source_id": "google-ai",
@@ -344,8 +365,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 202,
-      "checked_at": "2026-12-18T03:30:27.561599Z"
+      "latency_ms": 115,
+      "checked_at": "2026-12-18T10:05:09.038057Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -354,10 +375,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 944,
-      "kept_count": 2,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 290,
-      "checked_at": "2026-12-18T03:30:27.865469Z"
+      "latency_ms": 260,
+      "checked_at": "2026-12-18T10:05:09.306756Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -368,8 +389,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 196,
-      "checked_at": "2026-12-18T03:30:28.062319Z"
+      "latency_ms": 172,
+      "checked_at": "2026-12-18T10:05:09.479475Z"
     },
     {
       "source_id": "github-changelog",
@@ -380,20 +401,20 @@
       "fetched_count": 10,
       "kept_count": 4,
       "error": null,
-      "latency_ms": 30,
-      "checked_at": "2026-12-18T03:30:28.092862Z"
+      "latency_ms": 32,
+      "checked_at": "2026-12-18T10:05:09.512306Z"
     },
     {
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "enabled": true,
-      "ok": false,
-      "fetched_count": 0,
-      "kept_count": 0,
-      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml",
-      "latency_ms": 12204,
-      "checked_at": "2026-12-18T03:30:40.296886Z"
+      "ok": true,
+      "fetched_count": 50,
+      "kept_count": 1,
+      "error": null,
+      "latency_ms": 696,
+      "checked_at": "2026-12-18T10:05:10.209197Z"
     }
   ],
   "control_notes": {
