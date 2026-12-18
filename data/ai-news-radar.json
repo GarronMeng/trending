@@ -1,24 +1,24 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-18T13:10:27.616859Z",
+  "generated_at": "2026-12-18T15:10:55.348829Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 9,
+  "item_count": 10,
   "groups": {
     "developer": {
       "group": "developer",
-      "count": 4,
+      "count": 5,
       "top_sources": [
         [
           "GitHub Changelog",
-          4
+          5
         ]
       ],
       "top_keywords": [
         [
           "copilot",
-          6
+          8
         ],
         [
           "agent",
@@ -55,19 +55,15 @@
       "count": 4,
       "top_sources": [
         [
+          "Hugging Face Blog",
+          2
+        ],
+        [
           "OpenAI News",
           1
         ],
         [
-          "Hugging Face Blog",
-          1
-        ],
-        [
           "GitHub AI & ML",
-          1
-        ],
-        [
-          "Google AI Blog",
           1
         ]
       ],
@@ -85,6 +81,10 @@
           1
         ],
         [
+          "agent",
+          1
+        ],
+        [
           "llm",
           1
         ],
@@ -94,10 +94,6 @@
         ],
         [
           "copilot",
-          1
-        ],
-        [
-          "tool",
           1
         ]
       ]
@@ -232,6 +228,24 @@
       "is_ai_related": true
     },
     {
+      "id": "02a8429f6361ddf8647968af17c174432f8e724c",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "published_at": "2026-12-18T00:00:00Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:agent",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "6fb7051e097d7a78571a7209f76f60d04cccee8f",
       "source_id": "huggingface-blog",
       "source_name": "Hugging Face Blog",
@@ -289,20 +303,20 @@
       "is_ai_related": true
     },
     {
-      "id": "670f1a6b7949d50ecf8133d8f6814d24c3b7983d",
-      "source_id": "google-ai",
-      "source_name": "Google AI Blog",
+      "id": "90add1f166162eea831dd75b74b04795ceb98345",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
       "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026",
-      "published_at": "2026-12-17T14:00:00Z",
-      "summary": "Scrolling collage of various artistic works",
-      "relevance_score": 2,
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga",
+      "published_at": "2026-12-18T13:32:36Z",
+      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog .",
+      "relevance_score": 3,
       "relevance_reasons": [
-        "weak:tool",
-        "source_prior:official_ai"
+        "weak:copilot",
+        "source:copilot"
       ],
       "is_ai_related": true
     }
@@ -317,8 +331,8 @@
       "fetched_count": 1474,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 443,
-      "checked_at": "2026-12-18T13:10:25.743383Z"
+      "latency_ms": 636,
+      "checked_at": "2026-12-18T15:10:49.551193Z"
     },
     {
       "source_id": "openai-skills",
@@ -329,8 +343,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 221,
-      "checked_at": "2026-12-18T13:10:25.965497Z"
+      "latency_ms": 282,
+      "checked_at": "2026-12-18T15:10:49.833928Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -341,8 +355,8 @@
       "fetched_count": 297,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 92,
-      "checked_at": "2026-12-18T13:10:26.060927Z"
+      "latency_ms": 137,
+      "checked_at": "2026-12-18T15:10:49.975061Z"
     },
     {
       "source_id": "google-deepmind",
@@ -353,8 +367,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 237,
-      "checked_at": "2026-12-18T13:10:26.299695Z"
+      "latency_ms": 203,
+      "checked_at": "2026-12-18T15:10:50.180013Z"
     },
     {
       "source_id": "google-ai",
@@ -363,10 +377,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 114,
-      "checked_at": "2026-12-18T13:10:26.415004Z"
+      "latency_ms": 215,
+      "checked_at": "2026-12-18T15:10:50.396233Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -374,11 +388,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 944,
-      "kept_count": 1,
+      "fetched_count": 100,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 320,
-      "checked_at": "2026-12-18T13:10:26.743358Z"
+      "latency_ms": 111,
+      "checked_at": "2026-12-18T15:10:50.508878Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -389,8 +403,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 137,
-      "checked_at": "2026-12-18T13:10:26.881479Z"
+      "latency_ms": 384,
+      "checked_at": "2026-12-18T15:10:50.893672Z"
     },
     {
       "source_id": "github-changelog",
@@ -399,10 +413,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 4,
+      "kept_count": 5,
       "error": null,
-      "latency_ms": 29,
-      "checked_at": "2026-12-18T13:10:26.911670Z"
+      "latency_ms": 42,
+      "checked_at": "2026-12-18T15:10:50.936404Z"
     },
     {
       "source_id": "aihot",
@@ -413,8 +427,8 @@
       "fetched_count": 50,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 697,
-      "checked_at": "2026-12-18T13:10:27.609945Z"
+      "latency_ms": 4404,
+      "checked_at": "2026-12-18T15:10:55.341528Z"
     }
   ],
   "control_notes": {
