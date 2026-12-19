@@ -1,6 +1,6 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-18T18:38:21.399153Z",
+  "generated_at": "2026-12-19T03:25:58.692828Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
@@ -8,33 +8,37 @@
   "groups": {
     "official": {
       "group": "official",
-      "count": 6,
+      "count": 4,
       "top_sources": [
         [
           "OpenAI News",
           3
         ],
         [
-          "Hugging Face Blog",
-          2
-        ],
-        [
-          "GitHub AI & ML",
+          "Google AI Blog",
           1
         ]
       ],
       "top_keywords": [
         [
           "official_ai",
-          6
-        ],
-        [
-          "chatgpt",
-          3
+          4
         ],
         [
           "openai",
+          3
+        ],
+        [
+          "agent",
           2
+        ],
+        [
+          "chatgpt",
+          2
+        ],
+        [
+          "codex",
+          1
         ],
         [
           "api",
@@ -45,19 +49,7 @@
           1
         ],
         [
-          "agent",
-          1
-        ],
-        [
-          "llm",
-          1
-        ],
-        [
-          "automation",
-          1
-        ],
-        [
-          "copilot",
+          "gemini",
           1
         ]
       ]
@@ -81,11 +73,7 @@
           2
         ],
         [
-          "agents",
-          1
-        ],
-        [
-          "mcp",
+          "gemini",
           1
         ],
         [
@@ -93,43 +81,43 @@
           1
         ],
         [
-          "developer",
+          "workflow",
           1
         ],
         [
-          "api",
-          1
-        ],
-        [
-          "API",
+          "actions",
           1
         ]
       ]
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 8,
+      "count": 10,
       "top_sources": [
         [
           "AI Hot",
-          8
+          10
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          8
+          10
         ],
         [
           "openai",
-          4
-        ],
-        [
-          "chatgpt",
-          4
+          5
         ],
         [
           "gemini",
+          3
+        ],
+        [
+          "agent",
+          3
+        ],
+        [
+          "chatgpt",
           3
         ],
         [
@@ -145,29 +133,45 @@
           2
         ],
         [
+          "工作流",
+          2
+        ],
+        [
           "deepmind",
           1
         ],
         [
-          "agent",
+          "codex",
           1
         ],
         [
           "anthropic",
-          1
-        ],
-        [
-          "claude",
-          1
-        ],
-        [
-          "开发者",
           1
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "427929688cae06c1830000386eddb98719b65961",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "url": "https://openai.com/index/human-oversight-of-ai-research",
+      "published_at": "2026-12-18T11:30:00Z",
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:codex",
+        "strong:agent",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "b2a565c2851f3d55174fbd69165864707f63b5ed",
       "source_id": "openai-news",
@@ -190,6 +194,46 @@
       "is_ai_related": true
     },
     {
+      "id": "ca26d2e1d0a57a43eec5b6ae5a659c238f9ed89a",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Gemini Helium in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot",
+      "published_at": "2026-12-18T18:58:43Z",
+      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .",
+      "relevance_score": 8,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:agent",
+        "weak:tool",
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "320feace1a8bec80cec1d7f59b289c458a9eb456",
+      "source_id": "google-ai",
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
+      "published_at": "2026-12-18T16:00:00Z",
+      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:agent",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "f2cf27af4ac5075af239dcac6ff2eafa9c54abb3",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
@@ -205,26 +249,6 @@
         "strong:openai",
         "strong:chatgpt",
         "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "039d703793d6cd5849cce3e160a50de82343bdf1",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "List GitHub Code Quality findings with the GitHub MCP server",
-      "url": "https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server",
-      "published_at": "2026-12-17T21:38:38Z",
-      "summary": "The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog .",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:agent",
-        "strong:agents",
-        "strong:mcp",
-        "weak:tool"
       ],
       "is_ai_related": true
     },
@@ -251,134 +275,78 @@
       "is_ai_related": true
     },
     {
-      "id": "50fc432248898f805c0bbf4223294ad9231d2fe2",
+      "id": "d7d31f7b87fa848307bb0b7c4f93cb72b1e01b2f",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
       "source_type": "official_rss",
       "source_group": "developer",
       "source_weight": 3,
-      "title": "Corrected VS Code agent counts in Copilot usage metrics",
-      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics",
-      "published_at": "2026-12-18T00:58:37Z",
-      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .",
-      "relevance_score": 6,
-      "relevance_reasons": [
-        "strong:agent",
-        "weak:developer",
-        "weak:copilot",
-        "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "d7444996656eac2109eaa42397f5f4d34e5b5e21",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "GitHub Copilot app versions now available in the usage metrics API",
-      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga",
-      "published_at": "2026-12-18T00:46:43Z",
-      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026",
+      "published_at": "2026-12-18T19:18:01Z",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .",
       "relevance_score": 5,
       "relevance_reasons": [
-        "weak:api",
+        "strong:agent",
         "weak:copilot",
-        "weak:API",
         "source:copilot"
       ],
       "is_ai_related": true
     },
     {
-      "id": "02a8429f6361ddf8647968af17c174432f8e724c",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
-      "url": "https://huggingface.co/blog/qwen4-harness-adapters",
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": null,
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:agent",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "bd68befa00ece3523e6b02d1ee0752b586cda9a6",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Market beyond your means",
-      "url": "https://openai.com/index/market-beyond-your-means",
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:chatgpt",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "6fb7051e097d7a78571a7209f76f60d04cccee8f",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Adding segmentation and text-free pointing to vLLM for Molmo 3",
-      "url": "https://huggingface.co/blog/allenai/molmo3-vllm",
-      "published_at": "2026-12-17T19:24:18Z",
-      "summary": null,
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:llm",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "680d20eb4cac0828b280f28377e1cb6b8b59296a",
-      "source_id": "github-ai-ml",
-      "source_name": "GitHub AI & ML",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 4,
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day",
-      "published_at": "2026-12-17T23:34:10Z",
-      "summary": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "weak:automation",
-        "weak:copilot",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "a0499a3b8ffa98fd787823dfe1b7e1dca3258b17",
+      "id": "fc28b6e53fe99d99dbcf92c1c818434b020f67ee",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想",
-      "url": "https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
-      "published_at": "2026-12-17T20:13:29Z",
-      "summary": "Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn",
+      "title": "OpenAI 发布研究：测量人类对智能体主导 AI 研究的监督能力",
+      "url": "https://aihot.news/items/u8268mrf29jh7zn490oofcc0l",
+      "published_at": "2026-12-18T11:30:00Z",
+      "summary": "OpenAI 发布内部调查报告，测量研究者对其 AI 智能体研究决策的监督和理解程度。基于对 4 月 1 日至 11 月 30 日的 150,000 个内部上下文窗口分析，Codex 做出的研究设计决策数量增长 16 倍，同期流量增长为 8 倍；20% 的研究对话包含至少一个智能体驱动的设计决策。 🔗 阅读原文 via AIHOT · https://aihot.news/items/u8268mrf29jh7zn490oofcc0l",
       "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:codex",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "73875bcee57bb590dd357ff6f625d9a129db5f9e",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials",
+      "published_at": "2026-12-18T19:13:01Z",
+      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog .",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "weak:workflow",
+        "source:actions"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "12c084393abab5a2f7cf5667c8d36a687bce1d03",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流",
+      "url": "https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
+      "published_at": "2026-12-18T19:00:02Z",
+      "summary": "作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。 🔗 阅读原文 via AIHOT · https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4",
+      "relevance_score": 4,
       "relevance_reasons": [
         "strong:anthropic",
         "strong:claude",
-        "strong:智能体",
+        "weak:工作流",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -443,6 +411,25 @@
       "is_ai_related": true
     },
     {
+      "id": "0e4d3367cce319507c7cd59364f0fed975605be1",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试",
+      "url": "https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
+      "published_at": "2026-12-18T19:21:02Z",
+      "summary": "Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:agent",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "a365841cf2882a7170f2dc585c063b64e19b9351",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -500,20 +487,20 @@
       "is_ai_related": true
     },
     {
-      "id": "dff027f3d6c2220c2e32e70f2c20a6ea8eb85ddc",
+      "id": "e6af7bcd5ef464368aec9b8563cb60462d65146a",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具",
-      "url": "https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6",
-      "published_at": "2026-12-18T00:00:00Z",
-      "summary": "OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6",
+      "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+      "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+      "published_at": "2026-12-18T07:00:00Z",
+      "summary": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。 🔗 阅读原文 via AIHOT · https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
       "relevance_score": 3,
       "relevance_reasons": [
-        "strong:openai",
-        "strong:chatgpt",
+        "strong:agent",
+        "strong:多模态",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -526,11 +513,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1477,
+      "fetched_count": 1481,
       "kept_count": 3,
       "error": null,
-      "latency_ms": 436,
-      "checked_at": "2026-12-18T18:38:13.679033Z"
+      "latency_ms": 625,
+      "checked_at": "2026-12-19T03:25:55.416311Z"
     },
     {
       "source_id": "openai-skills",
@@ -541,8 +528,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 204,
-      "checked_at": "2026-12-18T18:38:13.883997Z"
+      "latency_ms": 295,
+      "checked_at": "2026-12-19T03:25:55.712109Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -550,11 +537,11 @@
       "source_type": "public_feed",
       "enabled": true,
       "ok": true,
-      "fetched_count": 297,
+      "fetched_count": 298,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 85,
-      "checked_at": "2026-12-18T18:38:13.972543Z"
+      "latency_ms": 125,
+      "checked_at": "2026-12-19T03:25:55.840916Z"
     },
     {
       "source_id": "google-deepmind",
@@ -565,8 +552,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 131,
-      "checked_at": "2026-12-18T18:38:14.105498Z"
+      "latency_ms": 161,
+      "checked_at": "2026-12-19T03:25:56.003538Z"
     },
     {
       "source_id": "google-ai",
@@ -575,10 +562,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 146,
-      "checked_at": "2026-12-18T18:38:14.252146Z"
+      "latency_ms": 176,
+      "checked_at": "2026-12-19T03:25:56.180225Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -587,10 +574,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 2,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 74,
-      "checked_at": "2026-12-18T18:38:14.327279Z"
+      "latency_ms": 148,
+      "checked_at": "2026-12-19T03:25:56.329703Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -599,10 +586,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 154,
-      "checked_at": "2026-12-18T18:38:14.482070Z"
+      "latency_ms": 376,
+      "checked_at": "2026-12-19T03:25:56.706705Z"
     },
     {
       "source_id": "github-changelog",
@@ -613,8 +600,8 @@
       "fetched_count": 10,
       "kept_count": 4,
       "error": null,
-      "latency_ms": 26,
-      "checked_at": "2026-12-18T18:38:14.508435Z"
+      "latency_ms": 52,
+      "checked_at": "2026-12-19T03:25:56.759754Z"
     },
     {
       "source_id": "aihot",
@@ -623,10 +610,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 8,
+      "kept_count": 10,
       "error": null,
-      "latency_ms": 6881,
-      "checked_at": "2026-12-18T18:38:21.391124Z"
+      "latency_ms": 1924,
+      "checked_at": "2026-12-19T03:25:58.685316Z"
     }
   ],
   "control_notes": {

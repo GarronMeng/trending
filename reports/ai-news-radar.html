@@ -44,16 +44,29 @@
       <p class="subtitle">基于 AI News Radar 逻辑重构：先判断信源，再抓取、归一化、去重、AI 强相关过滤、健康监测，最后输出静态 JSON 和 HTML。当前页面不依赖任何 LLM API Key。</p>
       <div class="stats">
         <div class="stat"><b>18</b><span>24h 高信号条目</span></div>
-        <div class="stat"><b>6</b><span>官方源条目</span></div>
-        <div class="stat"><b>8</b><span>聚合源条目</span></div>
+        <div class="stat"><b>4</b><span>官方源条目</span></div>
+        <div class="stat"><b>10</b><span>聚合源条目</span></div>
         <div class="stat"><b>9/9</b><span>健康信源</span></div>
       </div>
     </div>
   </header>
   <main class="wrap">
     <section>
-      <div class="section-title"><h2>AI 强相关</h2><p>窗口：最近 24 小时；生成：2026-12-18T18:38:21.400484Z</p></div>
+      <div class="section-title"><h2>AI 强相关</h2><p>窗口：最近 24 小时；生成：2026-12-19T03:25:58.694581Z</p></div>
       <div class="grid">
+    <article class="card">
+      <div class="meta">
+        <span>OpenAI News</span>
+        <span>official_rss</span>
+        <span>2026-12-18T11:30:00Z</span>
+        <strong>Score 7</strong>
+      </div>
+      <h3><a href="https://openai.com/index/human-oversight-of-ai-research" target="_blank" rel="noreferrer">Staying in the loop: Measuring human oversight of agent-mediated AI research</a></h3>
+      <p class='summary'>OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.</p>
+      <div class="tags"><span>strong:openai</span><span>strong:codex</span><span>strong:agent</span><span>source_prior:official_ai</span></div>
+    </article>
+    
+
     <article class="card">
       <div class="meta">
         <span>OpenAI News</span>
@@ -69,6 +82,32 @@
 
     <article class="card">
       <div class="meta">
+        <span>GitHub Changelog</span>
+        <span>official_rss</span>
+        <span>2026-12-18T18:58:43Z</span>
+        <strong>Score 8</strong>
+      </div>
+      <h3><a href="https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot" target="_blank" rel="noreferrer">Gemini Helium in GitHub Copilot</a></h3>
+      <p class='summary'>Google&#x27;s Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copilot appeared first on The GitHub Blog .</p>
+      <div class="tags"><span>strong:gemini</span><span>strong:agent</span><span>weak:tool</span><span>weak:copilot</span><span>source:copilot</span></div>
+    </article>
+    
+
+    <article class="card">
+      <div class="meta">
+        <span>Google AI Blog</span>
+        <span>official_rss</span>
+        <span>2026-12-18T16:00:00Z</span>
+        <strong>Score 5</strong>
+      </div>
+      <h3><a href="https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review" target="_blank" rel="noreferrer">Google’s 2026 year in review: Research breakthroughs for the agentic era</a></h3>
+      <p class='summary'>Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.</p>
+      <div class="tags"><span>strong:gemini</span><span>strong:agent</span><span>source_prior:official_ai</span></div>
+    </article>
+    
+
+    <article class="card">
+      <div class="meta">
         <span>OpenAI News</span>
         <span>official_rss</span>
         <span>2026-12-18T08:00:00Z</span>
@@ -77,19 +116,6 @@
       <h3><a href="https://openai.com/index/how-we-built-intelligent-ui" target="_blank" rel="noreferrer">How we built Intelligent UI in ChatGPT</a></h3>
       <p class='summary'>Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.</p>
       <div class="tags"><span>strong:openai</span><span>strong:chatgpt</span><span>source_prior:official_ai</span></div>
-    </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>GitHub Changelog</span>
-        <span>official_rss</span>
-        <span>2026-12-17T21:38:38Z</span>
-        <strong>Score 7</strong>
-      </div>
-      <h3><a href="https://blog.github.com/changelog/2026-12-17-list-github-code-quality-findings-with-the-github-mcp-server" target="_blank" rel="noreferrer">List GitHub Code Quality findings with the GitHub MCP server</a></h3>
-      <p class='summary'>The GitHub MCP server now includes a list_code_quality_findings tool, so your AI agents can find and triage GitHub Code Quality findings in a repository without you looking up finding numbers first. The post List GitHub Code Quality findings with the GitHub MCP server appeared first on The GitHub Blog .</p>
-      <div class="tags"><span>strong:agent</span><span>strong:agents</span><span>strong:mcp</span><span>weak:tool</span></div>
     </article>
     
 
@@ -110,77 +136,12 @@
       <div class="meta">
         <span>GitHub Changelog</span>
         <span>official_rss</span>
-        <span>2026-12-18T00:58:37Z</span>
-        <strong>Score 6</strong>
-      </div>
-      <h3><a href="https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics" target="_blank" rel="noreferrer">Corrected VS Code agent counts in Copilot usage metrics</a></h3>
-      <p class='summary'>We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers&#x27; actual Copilot usage hasn&#x27;t changed. Only how it&#x27;s counted has. The post Corrected VS Code agent counts in Copilot usage metrics appeared first on The GitHub Blog .</p>
-      <div class="tags"><span>strong:agent</span><span>weak:developer</span><span>weak:copilot</span><span>source:copilot</span></div>
-    </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>GitHub Changelog</span>
-        <span>official_rss</span>
-        <span>2026-12-18T00:46:43Z</span>
+        <span>2026-12-18T19:18:01Z</span>
         <strong>Score 5</strong>
       </div>
-      <h3><a href="https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga" target="_blank" rel="noreferrer">GitHub Copilot app versions now available in the usage metrics API</a></h3>
-      <p class='summary'>You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .</p>
-      <div class="tags"><span>weak:api</span><span>weak:copilot</span><span>weak:API</span><span>source:copilot</span></div>
-    </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>Hugging Face Blog</span>
-        <span>official_rss</span>
-        <span>2026-12-18T00:00:00Z</span>
-        <strong>Score 3</strong>
-      </div>
-      <h3><a href="https://huggingface.co/blog/qwen4-harness-adapters" target="_blank" rel="noreferrer">The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level</a></h3>
-      
-      <div class="tags"><span>strong:agent</span><span>source_prior:official_ai</span></div>
-    </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>OpenAI News</span>
-        <span>official_rss</span>
-        <span>2026-12-18T00:00:00Z</span>
-        <strong>Score 3</strong>
-      </div>
-      <h3><a href="https://openai.com/index/market-beyond-your-means" target="_blank" rel="noreferrer">Market beyond your means</a></h3>
-      <p class='summary'>Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.</p>
-      <div class="tags"><span>strong:chatgpt</span><span>source_prior:official_ai</span></div>
-    </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>Hugging Face Blog</span>
-        <span>official_rss</span>
-        <span>2026-12-17T19:24:18Z</span>
-        <strong>Score 3</strong>
-      </div>
-      <h3><a href="https://huggingface.co/blog/allenai/molmo3-vllm" target="_blank" rel="noreferrer">Adding segmentation and text-free pointing to vLLM for Molmo 3</a></h3>
-      
-      <div class="tags"><span>strong:llm</span><span>source_prior:official_ai</span></div>
-    </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>GitHub AI &amp; ML</span>
-        <span>official_rss</span>
-        <span>2026-12-17T23:34:10Z</span>
-        <strong>Score 3</strong>
-      </div>
-      <h3><a href="https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day" target="_blank" rel="noreferrer">How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day</a></h3>
-      <p class='summary'>Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .</p>
-      <div class="tags"><span>weak:automation</span><span>weak:copilot</span><span>source_prior:official_ai</span></div>
+      <h3><a href="https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026" target="_blank" rel="noreferrer">GitHub Copilot models deprecated on December 18, 2026</a></h3>
+      <p class='summary'>As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on December 18, 2026 appeared first on The GitHub Blog .</p>
+      <div class="tags"><span>strong:agent</span><span>weak:copilot</span><span>source:copilot</span></div>
     </article>
     
 
@@ -188,12 +149,38 @@
       <div class="meta">
         <span>AI Hot</span>
         <span>public_feed</span>
-        <span>2026-12-17T20:13:29Z</span>
+        <span>2026-12-18T11:30:00Z</span>
         <strong>Score 5</strong>
       </div>
-      <h3><a href="https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn" target="_blank" rel="noreferrer">Anthropic 发布 Claude Conjectures 并提供 1 亿美元资助科学家验证 AI 生成的生物学猜想</a></h3>
-      <p class='summary'>Anthropic 发布 Claude Conjectures 项目，其生命科学团队用 Claude 智能体从 DNA 等数据中挖出数万个候选发现，首批公开数百条猜想，并提供最高 1 亿美元资助和 Claude credits 供科学家独立验证。其中 RNA 引导的 DNA 切割酶家族 FRIDGE 在智能体提出后仅两周即获团队实验验证，所有猜想仍需实验确认。 🔗 阅读原文 via AIHOT · https://aihot.news/items/cuyobrnr0tj0xwvixkqnaupvn</p>
-      <div class="tags"><span>strong:anthropic</span><span>strong:claude</span><span>strong:智能体</span><span>source_penalty:aggregate_noise</span></div>
+      <h3><a href="https://aihot.news/items/u8268mrf29jh7zn490oofcc0l" target="_blank" rel="noreferrer">OpenAI 发布研究：测量人类对智能体主导 AI 研究的监督能力</a></h3>
+      <p class='summary'>OpenAI 发布内部调查报告，测量研究者对其 AI 智能体研究决策的监督和理解程度。基于对 4 月 1 日至 11 月 30 日的 150,000 个内部上下文窗口分析，Codex 做出的研究设计决策数量增长 16 倍，同期流量增长为 8 倍；20% 的研究对话包含至少一个智能体驱动的设计决策。 🔗 阅读原文 via AIHOT · https://aihot.news/items/u8268mrf29jh7zn490oofcc0l</p>
+      <div class="tags"><span>strong:openai</span><span>strong:codex</span><span>strong:智能体</span><span>source_penalty:aggregate_noise</span></div>
+    </article>
+    
+
+    <article class="card">
+      <div class="meta">
+        <span>GitHub Changelog</span>
+        <span>official_rss</span>
+        <span>2026-12-18T19:13:01Z</span>
+        <strong>Score 3</strong>
+      </div>
+      <h3><a href="https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials" target="_blank" rel="noreferrer">GitHub Apps now trust Actions workflows as credentials</a></h3>
+      <p class='summary'>As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions workflows as credentials appeared first on The GitHub Blog .</p>
+      <div class="tags"><span>weak:workflow</span><span>source:actions</span></div>
+    </article>
+    
+
+    <article class="card">
+      <div class="meta">
+        <span>AI Hot</span>
+        <span>public_feed</span>
+        <span>2026-12-18T19:00:02Z</span>
+        <strong>Score 4</strong>
+      </div>
+      <h3><a href="https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4" target="_blank" rel="noreferrer">Anthropic 员工分享 Claude Code 本地规划加云端执行的混合工作流</a></h3>
+      <p class='summary'>作者分享自己的 Claude Code 使用循环：本地做规划，提交并推送计划，用 --cloud 发送到云端执行，再用 claude --teleport 拉回本地手动收尾。他说明云端会话可以拉下来，但正在运行的本地会话不能推上去；该能力面向 Pro、Max、Ultra、Team 和 Enterprise 席位。 🔗 阅读原文 via AIHOT · https://aihot.news/items/fxululp3x8nbo6qnboxm6ycn4</p>
+      <div class="tags"><span>strong:anthropic</span><span>strong:claude</span><span>weak:工作流</span><span>source_penalty:aggregate_noise</span></div>
     </article>
     
 
@@ -240,6 +227,19 @@
       <div class="meta">
         <span>AI Hot</span>
         <span>public_feed</span>
+        <span>2026-12-18T19:21:02Z</span>
+        <strong>Score 3</strong>
+      </div>
+      <h3><a href="https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok" target="_blank" rel="noreferrer">GPT-6.3 Astra (Medium) 上架 Arena，限时开放 Direct Mode 测试</a></h3>
+      <p class='summary'>Arena 宣布用户现可在 Direct Mode 中限时测试 OpenAI 的 GPT-6.3 Astra (Medium)，开放至 12 月 21 日上午 10 点（PT）。此后该模型仍将继续在 Battle 和 Agent Mode 中提供。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sczgjsm7gr7ggxp92lh1r0sok</p>
+      <div class="tags"><span>strong:openai</span><span>strong:agent</span><span>source_penalty:aggregate_noise</span></div>
+    </article>
+    
+
+    <article class="card">
+      <div class="meta">
+        <span>AI Hot</span>
+        <span>public_feed</span>
         <span>2026-12-18T16:22:00Z</span>
         <strong>Score 3</strong>
       </div>
@@ -279,12 +279,12 @@
       <div class="meta">
         <span>AI Hot</span>
         <span>public_feed</span>
-        <span>2026-12-18T00:00:00Z</span>
+        <span>2026-12-18T07:00:00Z</span>
         <strong>Score 3</strong>
       </div>
-      <h3><a href="https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6" target="_blank" rel="noreferrer">OpenAI 发布 ChatGPT for Marketing 插件，连接营销团队现有工具</a></h3>
-      <p class='summary'>OpenAI 推出 ChatGPT for Marketing 插件，连接营销团队已用的工具，并利用客户研究、品牌规范和历史campaign来帮助规划、制作和衡量营销活动。 🔗 阅读原文 via AIHOT · https://aihot.news/items/rmmhar68zgedzdqb9b75ymjj6</p>
-      <div class="tags"><span>strong:openai</span><span>strong:chatgpt</span><span>source_penalty:aggregate_noise</span></div>
+      <h3><a href="https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r" target="_blank" rel="noreferrer">Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行</a></h3>
+      <p class='summary'>Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。 🔗 阅读原文 via AIHOT · https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r</p>
+      <div class="tags"><span>strong:agent</span><span>strong:多模态</span><span>source_penalty:aggregate_noise</span></div>
     </article>
     </div>
     </section>
@@ -292,15 +292,15 @@
       <div class="section-title"><h2>信源健康状态</h2><p>用来决定下一轮要增删哪些源。</p></div>
       <table>
         <thead><tr><th>Source</th><th>Type</th><th>Status</th><th>Fetched</th><th>Kept</th><th>Latency</th><th>Error</th></tr></thead>
-        <tbody><tr><td>OpenAI News</td><td>official_rss</td><td class='ok'>OK</td><td>1477</td><td>3</td><td>436ms</td><td></td></tr>
-<tr><td>OpenAI Skills Commits</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>204ms</td><td></td></tr>
-<tr><td>Anthropic News via Olshansk RSS</td><td>public_feed</td><td class='ok'>OK</td><td>297</td><td>0</td><td>85ms</td><td></td></tr>
-<tr><td>Google DeepMind</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>131ms</td><td></td></tr>
-<tr><td>Google AI Blog</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>146ms</td><td></td></tr>
-<tr><td>Hugging Face Blog</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>2</td><td>74ms</td><td></td></tr>
-<tr><td>GitHub AI &amp; ML</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>1</td><td>154ms</td><td></td></tr>
-<tr><td>GitHub Changelog</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>4</td><td>26ms</td><td></td></tr>
-<tr><td>AI Hot</td><td>public_feed</td><td class='ok'>OK</td><td>50</td><td>8</td><td>6881ms</td><td></td></tr></tbody>
+        <tbody><tr><td>OpenAI News</td><td>official_rss</td><td class='ok'>OK</td><td>1481</td><td>3</td><td>625ms</td><td></td></tr>
+<tr><td>OpenAI Skills Commits</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>295ms</td><td></td></tr>
+<tr><td>Anthropic News via Olshansk RSS</td><td>public_feed</td><td class='ok'>OK</td><td>298</td><td>0</td><td>125ms</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>161ms</td><td></td></tr>
+<tr><td>Google AI Blog</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>1</td><td>176ms</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>148ms</td><td></td></tr>
+<tr><td>GitHub AI &amp; ML</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>0</td><td>376ms</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>4</td><td>52ms</td><td></td></tr>
+<tr><td>AI Hot</td><td>public_feed</td><td class='ok'>OK</td><td>50</td><td>10</td><td>1924ms</td><td></td></tr></tbody>
       </table>
     </section>
   </main>
