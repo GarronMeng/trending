@@ -1,47 +1,11 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-19T09:40:10.778133Z",
+  "generated_at": "2026-12-19T12:38:17.961949Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 13,
+  "item_count": 11,
   "groups": {
-    "official": {
-      "group": "official",
-      "count": 2,
-      "top_sources": [
-        [
-          "OpenAI News",
-          1
-        ],
-        [
-          "Google AI Blog",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "agent",
-          2
-        ],
-        [
-          "official_ai",
-          2
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "codex",
-          1
-        ],
-        [
-          "gemini",
-          1
-        ]
-      ]
-    },
     "developer": {
       "group": "developer",
       "count": 4,
@@ -78,26 +42,46 @@
         ]
       ]
     },
+    "official": {
+      "group": "official",
+      "count": 1,
+      "top_sources": [
+        [
+          "Google AI Blog",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "gemini",
+          1
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "official_ai",
+          1
+        ]
+      ]
+    },
     "aggregate": {
       "group": "aggregate",
-      "count": 7,
+      "count": 6,
       "top_sources": [
         [
           "AI Hot",
-          7
+          6
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          7
+          6
         ],
         [
           "gemini",
-          3
-        ],
-        [
-          "openai",
           3
         ],
         [
@@ -113,19 +97,15 @@
           2
         ],
         [
-          "智能体",
-          2
-        ],
-        [
           "工作流",
           2
         ],
         [
-          "deepmind",
-          1
+          "openai",
+          2
         ],
         [
-          "codex",
+          "deepmind",
           1
         ],
         [
@@ -135,31 +115,19 @@
         [
           "claude",
           1
+        ],
+        [
+          "开发者",
+          1
+        ],
+        [
+          "智能体",
+          1
         ]
       ]
     }
   },
   "items": [
-    {
-      "id": "427929688cae06c1830000386eddb98719b65961",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
-      "url": "https://openai.com/index/human-oversight-of-ai-research",
-      "published_at": "2026-12-18T11:30:00Z",
-      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:codex",
-        "strong:agent",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
     {
       "id": "ca26d2e1d0a57a43eec5b6ae5a659c238f9ed89a",
       "source_id": "github-changelog",
@@ -238,26 +206,6 @@
         "strong:agent",
         "weak:copilot",
         "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "fc28b6e53fe99d99dbcf92c1c818434b020f67ee",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenAI 发布研究：测量人类对智能体主导 AI 研究的监督能力",
-      "url": "https://aihot.news/items/u8268mrf29jh7zn490oofcc0l",
-      "published_at": "2026-12-18T11:30:00Z",
-      "summary": "OpenAI 发布内部调查报告，测量研究者对其 AI 智能体研究决策的监督和理解程度。基于对 4 月 1 日至 11 月 30 日的 150,000 个内部上下文窗口分析，Codex 做出的研究设计决策数量增长 16 倍，同期流量增长为 8 倍；20% 的研究对话包含至少一个智能体驱动的设计决策。 🔗 阅读原文 via AIHOT · https://aihot.news/items/u8268mrf29jh7zn490oofcc0l",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:codex",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -405,10 +353,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1481,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 531,
-      "checked_at": "2026-12-19T09:40:05.097145Z"
+      "latency_ms": 564,
+      "checked_at": "2026-12-19T12:38:13.074024Z"
     },
     {
       "source_id": "openai-skills",
@@ -419,8 +367,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 252,
-      "checked_at": "2026-12-19T09:40:05.349804Z"
+      "latency_ms": 195,
+      "checked_at": "2026-12-19T12:38:13.269717Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -431,8 +379,8 @@
       "fetched_count": 298,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 91,
-      "checked_at": "2026-12-19T09:40:05.445030Z"
+      "latency_ms": 107,
+      "checked_at": "2026-12-19T12:38:13.380713Z"
     },
     {
       "source_id": "google-deepmind",
@@ -443,8 +391,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 219,
-      "checked_at": "2026-12-19T09:40:05.665818Z"
+      "latency_ms": 208,
+      "checked_at": "2026-12-19T12:38:13.590534Z"
     },
     {
       "source_id": "google-ai",
@@ -455,8 +403,8 @@
       "fetched_count": 20,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 140,
-      "checked_at": "2026-12-19T09:40:05.806796Z"
+      "latency_ms": 164,
+      "checked_at": "2026-12-19T12:38:13.755356Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -467,8 +415,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 73,
-      "checked_at": "2026-12-19T09:40:05.881585Z"
+      "latency_ms": 96,
+      "checked_at": "2026-12-19T12:38:13.853140Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -479,8 +427,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 323,
-      "checked_at": "2026-12-19T09:40:06.204820Z"
+      "latency_ms": 198,
+      "checked_at": "2026-12-19T12:38:14.052002Z"
     },
     {
       "source_id": "github-changelog",
@@ -491,8 +439,8 @@
       "fetched_count": 10,
       "kept_count": 4,
       "error": null,
-      "latency_ms": 24,
-      "checked_at": "2026-12-19T09:40:06.229586Z"
+      "latency_ms": 33,
+      "checked_at": "2026-12-19T12:38:14.086327Z"
     },
     {
       "source_id": "aihot",
@@ -501,10 +449,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 7,
+      "kept_count": 6,
       "error": null,
-      "latency_ms": 4538,
-      "checked_at": "2026-12-19T09:40:10.768802Z"
+      "latency_ms": 3867,
+      "checked_at": "2026-12-19T12:38:17.954247Z"
     }
   ],
   "control_notes": {
