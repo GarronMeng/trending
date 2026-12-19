@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-19T14:26:37.556635Z",
+  "generated_at": "2026-12-19T18:05:56.628100Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 10,
+  "item_count": 5,
   "groups": {
     "developer": {
       "group": "developer",
@@ -42,71 +42,19 @@
         ]
       ]
     },
-    "official": {
-      "group": "official",
-      "count": 1,
-      "top_sources": [
-        [
-          "Google AI Blog",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "gemini",
-          1
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "official_ai",
-          1
-        ]
-      ]
-    },
     "aggregate": {
       "group": "aggregate",
-      "count": 6,
+      "count": 2,
       "top_sources": [
         [
           "AI Hot",
-          6
+          2
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          6
-        ],
-        [
-          "gemini",
-          3
-        ],
-        [
-          "agent",
           2
-        ],
-        [
-          "api",
-          2
-        ],
-        [
-          "API",
-          2
-        ],
-        [
-          "工作流",
-          2
-        ],
-        [
-          "openai",
-          2
-        ],
-        [
-          "deepmind",
-          1
         ],
         [
           "anthropic",
@@ -117,11 +65,15 @@
           1
         ],
         [
-          "开发者",
+          "工作流",
           1
         ],
         [
-          "智能体",
+          "openai",
+          1
+        ],
+        [
+          "agent",
           1
         ]
       ]
@@ -146,47 +98,6 @@
         "weak:tool",
         "weak:copilot",
         "source:copilot"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "320feace1a8bec80cec1d7f59b289c458a9eb456",
-      "source_id": "google-ai",
-      "source_name": "Google AI Blog",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review",
-      "published_at": "2026-12-18T16:00:00Z",
-      "summary": "Collage of 2026 research visuals, including a robot in a kitchen, a hummingbird, and tiles for Gemini Neon and Gemma 4.",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:agent",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "6dae63087ffab6f88ff56da91b3c3df25122b728",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
-      "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
-      "published_at": "2026-12-18T16:33:50Z",
-      "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z 🔗 阅读原文 via AIHOT · https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:deepmind",
-        "strong:agent",
-        "weak:api",
-        "weak:API",
-        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -248,47 +159,6 @@
       "is_ai_related": true
     },
     {
-      "id": "a55e14c039adc1274843ae0d0c9ca659b8829116",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
-      "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
-      "published_at": "2026-12-18T16:36:39Z",
-      "summary": "Google AI 宣布 Gemini Helium 当日起向全球推送。 🔗 阅读原文 via AIHOT · https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "strong:gemini",
-        "weak:api",
-        "weak:开发者",
-        "weak:API",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "0c7f56e3b7ca6073c9101de9dfda8bc641a1730a",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
-      "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
-      "published_at": "2026-12-18T16:00:00Z",
-      "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。 🔗 阅读原文 via AIHOT · https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
-      "relevance_score": 4,
-      "relevance_reasons": [
-        "strong:gemini",
-        "strong:智能体",
-        "weak:工作流",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "0e4d3367cce319507c7cd59364f0fed975605be1",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -306,25 +176,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "a365841cf2882a7170f2dc585c063b64e19b9351",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
-      "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
-      "published_at": "2026-12-18T16:22:00Z",
-      "summary": "OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。 🔗 阅读原文 via AIHOT · https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "strong:chatgpt",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -337,8 +188,8 @@
       "fetched_count": 1481,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 576,
-      "checked_at": "2026-12-19T14:26:32.417878Z"
+      "latency_ms": 488,
+      "checked_at": "2026-12-19T18:05:45.272941Z"
     },
     {
       "source_id": "openai-skills",
@@ -349,8 +200,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 384,
-      "checked_at": "2026-12-19T14:26:32.802374Z"
+      "latency_ms": 252,
+      "checked_at": "2026-12-19T18:05:45.525281Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -361,8 +212,8 @@
       "fetched_count": 298,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 159,
-      "checked_at": "2026-12-19T14:26:32.965937Z"
+      "latency_ms": 101,
+      "checked_at": "2026-12-19T18:05:45.629518Z"
     },
     {
       "source_id": "google-deepmind",
@@ -373,8 +224,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 181,
-      "checked_at": "2026-12-19T14:26:33.148763Z"
+      "latency_ms": 323,
+      "checked_at": "2026-12-19T18:05:45.954446Z"
     },
     {
       "source_id": "google-ai",
@@ -383,10 +234,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 162,
-      "checked_at": "2026-12-19T14:26:33.311983Z"
+      "latency_ms": 277,
+      "checked_at": "2026-12-19T18:05:46.232540Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -397,8 +248,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 123,
-      "checked_at": "2026-12-19T14:26:33.436182Z"
+      "latency_ms": 140,
+      "checked_at": "2026-12-19T18:05:46.374074Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -409,8 +260,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 205,
-      "checked_at": "2026-12-19T14:26:33.642347Z"
+      "latency_ms": 283,
+      "checked_at": "2026-12-19T18:05:46.657706Z"
     },
     {
       "source_id": "github-changelog",
@@ -421,8 +272,8 @@
       "fetched_count": 10,
       "kept_count": 3,
       "error": null,
-      "latency_ms": 38,
-      "checked_at": "2026-12-19T14:26:33.681552Z"
+      "latency_ms": 39,
+      "checked_at": "2026-12-19T18:05:46.698003Z"
     },
     {
       "source_id": "aihot",
@@ -431,10 +282,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 6,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 3867,
-      "checked_at": "2026-12-19T14:26:37.549540Z"
+      "latency_ms": 9921,
+      "checked_at": "2026-12-19T18:05:56.620341Z"
     }
   ],
   "control_notes": {
