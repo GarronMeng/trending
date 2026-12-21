@@ -1,21 +1,29 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-21T11:14:46.049385Z",
+  "generated_at": "2026-12-21T15:56:17.945447Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 1,
+  "item_count": 6,
   "groups": {
     "developer": {
       "group": "developer",
-      "count": 1,
+      "count": 2,
       "top_sources": [
         [
           "GitHub Changelog",
-          1
+          2
         ]
       ],
       "top_keywords": [
+        [
+          "copilot",
+          2
+        ],
+        [
+          "openai",
+          1
+        ],
         [
           "api",
           1
@@ -25,9 +33,141 @@
           1
         ]
       ]
+    },
+    "official": {
+      "group": "official",
+      "count": 2,
+      "top_sources": [
+        [
+          "OpenAI News",
+          2
+        ]
+      ],
+      "top_keywords": [
+        [
+          "openai",
+          2
+        ],
+        [
+          "official_ai",
+          2
+        ]
+      ]
+    },
+    "aggregate": {
+      "group": "aggregate",
+      "count": 2,
+      "top_sources": [
+        [
+          "AI Hot",
+          2
+        ]
+      ],
+      "top_keywords": [
+        [
+          "openai",
+          2
+        ],
+        [
+          "aggregate_noise",
+          2
+        ],
+        [
+          "codex",
+          1
+        ],
+        [
+          "api",
+          1
+        ],
+        [
+          "API",
+          1
+        ],
+        [
+          "评测",
+          1
+        ]
+      ]
     }
   },
   "items": [
+    {
+      "id": "2452414f4e975a0006adf423e85fe35860fa2294",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "GPT-Ada is now in private preview for GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot",
+      "published_at": "2026-12-21T14:43:59Z",
+      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog .",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "7b2107afb4ae8342c520823d7f02d862960e058d",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Introducing OpenAI Voyager",
+      "url": "https://openai.com/index/voyager",
+      "published_at": "2026-12-21T14:00:00Z",
+      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "cacc0ef79dc12a3a53e09ee8710634b324e14961",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "The next generation of game development",
+      "url": "https://openai.com/index/next-generation-game-development",
+      "published_at": "2026-12-21T05:44:00Z",
+      "summary": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "62a32eaa7a6f9dca6fb17826ee9adb38b3eb1514",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
+      "url": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
+      "published_at": "2026-12-21T14:00:00Z",
+      "summary": "OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:codex",
+        "weak:api",
+        "weak:API",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "740b31aff3940a26e5869909f56aae3866f65901",
       "source_id": "github-changelog",
@@ -45,6 +185,25 @@
         "weak:API"
       ],
       "is_ai_related": true
+    },
+    {
+      "id": "676a15b2ee352f8f6173e96209e75e0de2e47cac",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 发布 GPT-Ada 系统卡附录：生化与网络安全评测及监控分析",
+      "url": "https://aihot.news/items/vpatkjl9gff4i2xecwhwxofqz",
+      "published_at": "2026-12-21T07:00:00Z",
+      "summary": "OpenAI 发布 GPT-6.3 Astra 系统卡的 GPT-Ada 附录，说明该模型接受文本、图像和音频输入并生成文本。附录给出关键评测结果：Sandbox Bench 中 GPT-Ada 在最佳测试配置下解决 59.1% 的目标，高于 GPT-6.3 Astra 的 40.9%、GPT-6.2 Astra 的 22.7% 和 GPT-6 Astra 的 13.6%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/vpatkjl9gff4i2xecwhwxofqz",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "strong:openai",
+        "weak:评测",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -54,11 +213,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1481,
-      "kept_count": 0,
+      "fetched_count": 1484,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 380,
-      "checked_at": "2026-12-21T11:14:34.555081Z"
+      "latency_ms": 371,
+      "checked_at": "2026-12-21T15:56:15.501661Z"
     },
     {
       "source_id": "openai-skills",
@@ -69,8 +228,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 198,
-      "checked_at": "2026-12-21T11:14:34.753359Z"
+      "latency_ms": 183,
+      "checked_at": "2026-12-21T15:56:15.684906Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -81,8 +240,8 @@
       "fetched_count": 298,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 71,
-      "checked_at": "2026-12-21T11:14:34.827011Z"
+      "latency_ms": 67,
+      "checked_at": "2026-12-21T15:56:15.754237Z"
     },
     {
       "source_id": "google-deepmind",
@@ -93,8 +252,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 271,
-      "checked_at": "2026-12-21T11:14:35.098910Z"
+      "latency_ms": 141,
+      "checked_at": "2026-12-21T15:56:15.896465Z"
     },
     {
       "source_id": "google-ai",
@@ -105,8 +264,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 218,
-      "checked_at": "2026-12-21T11:14:35.317557Z"
+      "latency_ms": 120,
+      "checked_at": "2026-12-21T15:56:16.017181Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -117,8 +276,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 185,
-      "checked_at": "2026-12-21T11:14:35.503893Z"
+      "latency_ms": 75,
+      "checked_at": "2026-12-21T15:56:16.093507Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -129,8 +288,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 192,
-      "checked_at": "2026-12-21T11:14:35.696410Z"
+      "latency_ms": 121,
+      "checked_at": "2026-12-21T15:56:16.214940Z"
     },
     {
       "source_id": "github-changelog",
@@ -139,10 +298,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 23,
-      "checked_at": "2026-12-21T11:14:35.720027Z"
+      "latency_ms": 20,
+      "checked_at": "2026-12-21T15:56:16.235512Z"
     },
     {
       "source_id": "aihot",
@@ -151,10 +310,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 0,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 10321,
-      "checked_at": "2026-12-21T11:14:46.042306Z"
+      "latency_ms": 1702,
+      "checked_at": "2026-12-21T15:56:17.938211Z"
     }
   ],
   "control_notes": {
