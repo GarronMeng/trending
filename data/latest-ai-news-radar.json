@@ -1,39 +1,27 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-21T03:28:32.930733Z",
+  "generated_at": "2026-12-21T11:14:46.049385Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
   "item_count": 1,
   "groups": {
-    "aggregate": {
-      "group": "aggregate",
+    "developer": {
+      "group": "developer",
       "count": 1,
       "top_sources": [
         [
-          "AI Hot",
+          "GitHub Changelog",
           1
         ]
       ],
       "top_keywords": [
         [
-          "anthropic",
+          "api",
           1
         ],
         [
-          "claude",
-          1
-        ],
-        [
-          "hugging face",
-          1
-        ],
-        [
-          "开发者",
-          1
-        ],
-        [
-          "aggregate_noise",
+          "API",
           1
         ]
       ]
@@ -41,23 +29,20 @@
   },
   "items": [
     {
-      "id": "53e113fb9f0de48ed63580d190c4c94c0c8285f0",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 限制外部用户用 Claude 研究 AI 预训练，LeCun 等科技人士齐声反对",
-      "url": "https://aihot.news/items/cf72s6ob1w2zuxfprnn05i7jv",
-      "published_at": "2026-12-20T05:10:38Z",
-      "summary": "Anthropic 联合创始人 Sam McCandlish 宣布，下一代 Opus 模型（Claude Opus 5.5 的继任者）将禁止外部用户利用 Claude 开展 AI 模型预训练相关研究，涉及训练数据、模型架构、优化器和规模扩展等方面，触发限制的请求会自动切换至旧版模型处理，而 Anthropic 内部研究模型不受该限制。图灵奖得主杨立昆（Yann LeCun）、Hugging Face 首席执行官 Clem Delangue、埃隆·马斯克、Epic Games 首席执行官 Tim Sweeney 等公开批评该政策，部分开源开发者提议在许可协议中增加禁止 Anthropic 使用其成果的条款。Anthropic 称新限制出于安全考虑，并承认此前曾在未告知用户的情况下部署安全防护机制、削弱 Claud",
-      "relevance_score": 6,
+      "id": "740b31aff3940a26e5869909f56aae3866f65901",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Code scanning webhook for completed SARIF uploads",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion",
+      "published_at": "2026-12-21T08:46:08Z",
+      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for completed SARIF uploads appeared first on The GitHub Blog .",
+      "relevance_score": 2,
       "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "strong:hugging face",
-        "weak:开发者",
-        "source_penalty:aggregate_noise"
+        "weak:api",
+        "weak:API"
       ],
       "is_ai_related": true
     }
@@ -72,8 +57,8 @@
       "fetched_count": 1481,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 401,
-      "checked_at": "2026-12-21T03:28:29.468522Z"
+      "latency_ms": 380,
+      "checked_at": "2026-12-21T11:14:34.555081Z"
     },
     {
       "source_id": "openai-skills",
@@ -84,8 +69,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 247,
-      "checked_at": "2026-12-21T03:28:29.716611Z"
+      "latency_ms": 198,
+      "checked_at": "2026-12-21T11:14:34.753359Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -96,8 +81,8 @@
       "fetched_count": 298,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 130,
-      "checked_at": "2026-12-21T03:28:29.849665Z"
+      "latency_ms": 71,
+      "checked_at": "2026-12-21T11:14:34.827011Z"
     },
     {
       "source_id": "google-deepmind",
@@ -108,8 +93,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 213,
-      "checked_at": "2026-12-21T03:28:30.063798Z"
+      "latency_ms": 271,
+      "checked_at": "2026-12-21T11:14:35.098910Z"
     },
     {
       "source_id": "google-ai",
@@ -120,8 +105,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 209,
-      "checked_at": "2026-12-21T03:28:30.273072Z"
+      "latency_ms": 218,
+      "checked_at": "2026-12-21T11:14:35.317557Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -132,8 +117,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 138,
-      "checked_at": "2026-12-21T03:28:30.412007Z"
+      "latency_ms": 185,
+      "checked_at": "2026-12-21T11:14:35.503893Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -144,8 +129,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 244,
-      "checked_at": "2026-12-21T03:28:30.656910Z"
+      "latency_ms": 192,
+      "checked_at": "2026-12-21T11:14:35.696410Z"
     },
     {
       "source_id": "github-changelog",
@@ -154,10 +139,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 46,
-      "checked_at": "2026-12-21T03:28:30.703336Z"
+      "latency_ms": 23,
+      "checked_at": "2026-12-21T11:14:35.720027Z"
     },
     {
       "source_id": "aihot",
@@ -166,10 +151,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 2219,
-      "checked_at": "2026-12-21T03:28:32.923310Z"
+      "latency_ms": 10321,
+      "checked_at": "2026-12-21T11:14:46.042306Z"
     }
   ],
   "control_notes": {
