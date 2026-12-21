@@ -1,11 +1,47 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-21T15:56:17.945447Z",
+  "generated_at": "2026-12-21T18:04:13.846237Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 6,
+  "item_count": 9,
   "groups": {
+    "official": {
+      "group": "official",
+      "count": 4,
+      "top_sources": [
+        [
+          "OpenAI News",
+          2
+        ],
+        [
+          "Hugging Face Blog",
+          1
+        ],
+        [
+          "GitHub AI & ML",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          4
+        ],
+        [
+          "openai",
+          2
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "copilot",
+          1
+        ]
+      ]
+    },
     "developer": {
       "group": "developer",
       "count": 2,
@@ -34,42 +70,22 @@
         ]
       ]
     },
-    "official": {
-      "group": "official",
-      "count": 2,
-      "top_sources": [
-        [
-          "OpenAI News",
-          2
-        ]
-      ],
-      "top_keywords": [
-        [
-          "openai",
-          2
-        ],
-        [
-          "official_ai",
-          2
-        ]
-      ]
-    },
     "aggregate": {
       "group": "aggregate",
-      "count": 2,
+      "count": 3,
       "top_sources": [
         [
           "AI Hot",
-          2
+          3
         ]
       ],
       "top_keywords": [
         [
-          "openai",
-          2
+          "aggregate_noise",
+          3
         ],
         [
-          "aggregate_noise",
+          "openai",
           2
         ],
         [
@@ -85,6 +101,18 @@
           1
         ],
         [
+          "agent",
+          1
+        ],
+        [
+          "agents",
+          1
+        ],
+        [
+          "智能体",
+          1
+        ],
+        [
           "评测",
           1
         ]
@@ -92,6 +120,24 @@
     }
   },
   "items": [
+    {
+      "id": "abfbc1a753fd41bf3cce483aa6a3ce1dd43d67df",
+      "source_id": "huggingface-blog",
+      "source_name": "Hugging Face Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "published_at": "2026-12-21T17:08:49Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:agent",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "2452414f4e975a0006adf423e85fe35860fa2294",
       "source_id": "github-changelog",
@@ -169,6 +215,44 @@
       "is_ai_related": true
     },
     {
+      "id": "884b633e7686e2d23097ec2c8c477606f163949f",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenHands 宣布加入 micro1 成为开源智能体团队",
+      "url": "https://aihot.news/items/eybpokowtl7td795n1c5figlb",
+      "published_at": "2026-12-21T00:00:00Z",
+      "summary": "OpenHands 官方宣布加入 micro1，28 名 agentic SDLC 专家连同开源平台和企业客户一并加入，作为其 Open Source Agents 团队。 🔗 阅读原文 via AIHOT · https://aihot.news/items/eybpokowtl7td795n1c5figlb",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:agent",
+        "strong:agents",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "c55f4ec5eedffe2962ce6b3d44209ea16afaf4fa",
+      "source_id": "github-ai-ml",
+      "source_name": "GitHub AI & ML",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 4,
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "published_at": "2026-12-21T16:00:00Z",
+      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog .",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "weak:copilot",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "740b31aff3940a26e5869909f56aae3866f65901",
       "source_id": "github-changelog",
       "source_name": "GitHub Changelog",
@@ -216,8 +300,8 @@
       "fetched_count": 1484,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 371,
-      "checked_at": "2026-12-21T15:56:15.501661Z"
+      "latency_ms": 525,
+      "checked_at": "2026-12-21T18:04:10.113049Z"
     },
     {
       "source_id": "openai-skills",
@@ -228,8 +312,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 183,
-      "checked_at": "2026-12-21T15:56:15.684906Z"
+      "latency_ms": 310,
+      "checked_at": "2026-12-21T18:04:10.423540Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -240,8 +324,8 @@
       "fetched_count": 298,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 67,
-      "checked_at": "2026-12-21T15:56:15.754237Z"
+      "latency_ms": 166,
+      "checked_at": "2026-12-21T18:04:10.592706Z"
     },
     {
       "source_id": "google-deepmind",
@@ -252,8 +336,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 141,
-      "checked_at": "2026-12-21T15:56:15.896465Z"
+      "latency_ms": 324,
+      "checked_at": "2026-12-21T18:04:10.918029Z"
     },
     {
       "source_id": "google-ai",
@@ -264,8 +348,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 120,
-      "checked_at": "2026-12-21T15:56:16.017181Z"
+      "latency_ms": 194,
+      "checked_at": "2026-12-21T18:04:11.113096Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -274,10 +358,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 75,
-      "checked_at": "2026-12-21T15:56:16.093507Z"
+      "latency_ms": 193,
+      "checked_at": "2026-12-21T18:04:11.307152Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -286,10 +370,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 121,
-      "checked_at": "2026-12-21T15:56:16.214940Z"
+      "latency_ms": 266,
+      "checked_at": "2026-12-21T18:04:11.573496Z"
     },
     {
       "source_id": "github-changelog",
@@ -300,8 +384,8 @@
       "fetched_count": 10,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 20,
-      "checked_at": "2026-12-21T15:56:16.235512Z"
+      "latency_ms": 43,
+      "checked_at": "2026-12-21T18:04:11.617018Z"
     },
     {
       "source_id": "aihot",
@@ -310,10 +394,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 2,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 1702,
-      "checked_at": "2026-12-21T15:56:17.938211Z"
+      "latency_ms": 2219,
+      "checked_at": "2026-12-21T18:04:13.836873Z"
     }
   ],
   "control_notes": {
