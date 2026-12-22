@@ -1,11 +1,51 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-22T10:50:58.124895Z",
+  "generated_at": "2026-12-22T14:28:20.296386Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
   "item_count": 11,
   "groups": {
+    "official": {
+      "group": "official",
+      "count": 3,
+      "top_sources": [
+        [
+          "Google DeepMind",
+          1
+        ],
+        [
+          "Hugging Face Blog",
+          1
+        ],
+        [
+          "GitHub AI & ML",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "official_ai",
+          3
+        ],
+        [
+          "agent",
+          2
+        ],
+        [
+          "deepmind",
+          1
+        ],
+        [
+          "agents",
+          1
+        ],
+        [
+          "copilot",
+          1
+        ]
+      ]
+    },
     "developer": {
       "group": "developer",
       "count": 2,
@@ -34,42 +74,6 @@
         ]
       ]
     },
-    "official": {
-      "group": "official",
-      "count": 3,
-      "top_sources": [
-        [
-          "Hugging Face Blog",
-          1
-        ],
-        [
-          "OpenAI News",
-          1
-        ],
-        [
-          "GitHub AI & ML",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "official_ai",
-          3
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "copilot",
-          1
-        ]
-      ]
-    },
     "aggregate": {
       "group": "aggregate",
       "count": 6,
@@ -93,19 +97,23 @@
           4
         ],
         [
+          "gemini",
+          1
+        ],
+        [
+          "deepmind",
+          1
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "智能体",
+          1
+        ],
+        [
           "openai",
-          1
-        ],
-        [
-          "codex",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
           1
         ],
         [
@@ -116,6 +124,26 @@
     }
   },
   "items": [
+    {
+      "id": "f73d882fa0b5dede254f6b762caf49a6d250aace",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Bringing real-time security oversight to AI agents",
+      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "published_at": "2026-12-22T14:02:46Z",
+      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:deepmind",
+        "strong:agent",
+        "strong:agents",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "503de0a04318bc49b4fe13e7bed3af7f12e703c3",
       "source_id": "github-changelog",
@@ -133,6 +161,27 @@
         "strong:claude",
         "weak:copilot",
         "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "2601d0d268402f861703897bcf3e664a5a19266a",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
+      "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
+      "published_at": "2026-12-22T14:02:46Z",
+      "summary": "Google DeepMind 发布安全监督智能体的早期评估和技术白皮书，该智能体在 Agent 执行动作前进行实时安全审查，采用固定安全规则配合选择性 AI 推理的混合防御方式。 🔗 阅读原文 via AIHOT · https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:deepmind",
+        "strong:agent",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
@@ -174,40 +223,21 @@
       "is_ai_related": true
     },
     {
-      "id": "7b2107afb4ae8342c520823d7f02d862960e058d",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Introducing OpenAI Voyager",
-      "url": "https://openai.com/index/voyager",
-      "published_at": "2026-12-21T14:00:00Z",
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "62a32eaa7a6f9dca6fb17826ee9adb38b3eb1514",
+      "id": "bac02160cf42b0fea5a2e1a580783f75227f1b2f",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
-      "url": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
-      "published_at": "2026-12-21T14:00:00Z",
-      "summary": "OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。 🔗 阅读原文 via AIHOT · https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
+      "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
+      "url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
+      "published_at": "2026-12-22T12:43:44Z",
+      "summary": "OpenAI 于 12 月 21 日推出 Voyager 新计划及首个模型 GPT-Ada，宣称在芯片设计、机器人、动画游戏、实体工程等领域取得变革性影响，目前仅以邀请制有限预览开放给企业和研究机构。 🔗 阅读原文 via AIHOT · https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
       "relevance_score": 5,
       "relevance_reasons": [
         "strong:openai",
-        "strong:codex",
-        "weak:api",
-        "weak:API",
+        "strong:anthropic",
+        "strong:claude",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -288,25 +318,6 @@
       "is_ai_related": true
     },
     {
-      "id": "274ae6df3a7dcfc854f208777e5d6a56ff1e2a30",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行",
-      "url": "https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64",
-      "published_at": "2026-12-21T12:00:00Z",
-      "summary": "Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6，用同一提示词对比 Opus 5.5 与 Fable 5.2。 🔗 阅读原文 via AIHOT · https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "5a5bf6b8a25c90418fc6d624e9220ac33eb6d811",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -334,10 +345,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1487,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 423,
-      "checked_at": "2026-12-22T10:50:56.176333Z"
+      "latency_ms": 618,
+      "checked_at": "2026-12-22T14:28:13.864635Z"
     },
     {
       "source_id": "openai-skills",
@@ -348,8 +359,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 239,
-      "checked_at": "2026-12-22T10:50:56.416233Z"
+      "latency_ms": 354,
+      "checked_at": "2026-12-22T14:28:14.219126Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -360,8 +371,8 @@
       "fetched_count": 301,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 90,
-      "checked_at": "2026-12-22T10:50:56.508947Z"
+      "latency_ms": 137,
+      "checked_at": "2026-12-22T14:28:14.360702Z"
     },
     {
       "source_id": "google-deepmind",
@@ -370,10 +381,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 300,
-      "checked_at": "2026-12-22T10:50:56.810118Z"
+      "latency_ms": 666,
+      "checked_at": "2026-12-22T14:28:15.028791Z"
     },
     {
       "source_id": "google-ai",
@@ -384,8 +395,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 115,
-      "checked_at": "2026-12-22T10:50:56.925983Z"
+      "latency_ms": 182,
+      "checked_at": "2026-12-22T14:28:15.211690Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -396,8 +407,8 @@
       "fetched_count": 100,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 124,
-      "checked_at": "2026-12-22T10:50:57.051426Z"
+      "latency_ms": 135,
+      "checked_at": "2026-12-22T14:28:15.348110Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -408,8 +419,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 147,
-      "checked_at": "2026-12-22T10:50:57.199622Z"
+      "latency_ms": 313,
+      "checked_at": "2026-12-22T14:28:15.662246Z"
     },
     {
       "source_id": "github-changelog",
@@ -420,8 +431,8 @@
       "fetched_count": 10,
       "kept_count": 2,
       "error": null,
-      "latency_ms": 32,
-      "checked_at": "2026-12-22T10:50:57.231973Z"
+      "latency_ms": 51,
+      "checked_at": "2026-12-22T14:28:15.714252Z"
     },
     {
       "source_id": "aihot",
@@ -432,8 +443,8 @@
       "fetched_count": 50,
       "kept_count": 6,
       "error": null,
-      "latency_ms": 885,
-      "checked_at": "2026-12-22T10:50:58.117873Z"
+      "latency_ms": 4573,
+      "checked_at": "2026-12-22T14:28:20.288480Z"
     }
   ],
   "control_notes": {
