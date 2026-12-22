@@ -1,18 +1,54 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-21T21:56:27.851779Z",
+  "generated_at": "2026-12-22T05:02:59.721503Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 16,
+  "item_count": 14,
   "groups": {
+    "developer": {
+      "group": "developer",
+      "count": 3,
+      "top_sources": [
+        [
+          "GitHub Changelog",
+          3
+        ]
+      ],
+      "top_keywords": [
+        [
+          "copilot",
+          4
+        ],
+        [
+          "anthropic",
+          1
+        ],
+        [
+          "claude",
+          1
+        ],
+        [
+          "openai",
+          1
+        ],
+        [
+          "api",
+          1
+        ],
+        [
+          "API",
+          1
+        ]
+      ]
+    },
     "official": {
       "group": "official",
-      "count": 5,
+      "count": 4,
       "top_sources": [
         [
           "OpenAI News",
-          3
+          2
         ],
         [
           "Hugging Face Blog",
@@ -26,11 +62,11 @@
       "top_keywords": [
         [
           "official_ai",
-          5
+          4
         ],
         [
           "openai",
-          3
+          2
         ],
         [
           "agent",
@@ -42,55 +78,23 @@
         ]
       ]
     },
-    "developer": {
-      "group": "developer",
-      "count": 2,
-      "top_sources": [
-        [
-          "GitHub Changelog",
-          2
-        ]
-      ],
-      "top_keywords": [
-        [
-          "copilot",
-          2
-        ],
-        [
-          "openai",
-          1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
-          1
-        ]
-      ]
-    },
     "aggregate": {
       "group": "aggregate",
-      "count": 9,
+      "count": 7,
       "top_sources": [
         [
           "AI Hot",
           7
-        ],
-        [
-          "Anthropic News via Olshansk RSS",
-          2
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          9
+          7
         ],
         [
           "claude",
-          8
+          5
         ],
         [
           "anthropic",
@@ -98,6 +102,10 @@
         ],
         [
           "openai",
+          2
+        ],
+        [
+          "评测",
           2
         ],
         [
@@ -111,27 +119,31 @@
         [
           "API",
           1
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "agents",
-          1
-        ],
-        [
-          "智能体",
-          1
-        ],
-        [
-          "评测",
-          1
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "503de0a04318bc49b4fe13e7bed3af7f12e703c3",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
+      "published_at": "2026-12-21T22:00:36Z",
+      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "abfbc1a753fd41bf3cce483aa6a3ce1dd43d67df",
       "source_id": "huggingface-blog",
@@ -206,24 +218,6 @@
       "is_ai_related": true
     },
     {
-      "id": "e813105c77b3249a3b055b385c127edf14b3b4e7",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
-      "url": "https://openai.com/index/introducing-gpt-6-2-cyber",
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "62a32eaa7a6f9dca6fb17826ee9adb38b3eb1514",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -240,26 +234,6 @@
         "strong:codex",
         "weak:api",
         "weak:API",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "884b633e7686e2d23097ec2c8c477606f163949f",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "OpenHands 宣布加入 micro1 成为开源智能体团队",
-      "url": "https://aihot.news/items/eybpokowtl7td795n1c5figlb",
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "OpenHands 官方宣布加入 micro1，28 名 agentic SDLC 专家连同开源平台和企业客户一并加入，作为其 Open Source Agents 团队。 🔗 阅读原文 via AIHOT · https://aihot.news/items/eybpokowtl7td795n1c5figlb",
-      "relevance_score": 5,
-      "relevance_reasons": [
-        "strong:agent",
-        "strong:agents",
-        "strong:智能体",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -283,39 +257,39 @@
       "is_ai_related": true
     },
     {
-      "id": "ee2b0074c990f2e92b72529d09a3d9acf45e7582",
-      "source_id": "anthropic-news-unofficial",
-      "source_name": "Anthropic News via Olshansk RSS",
+      "id": "8ef2bf8f9a4e07d8ad5398dccbde43d509e2692e",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
-      "source_weight": 3,
-      "title": "Updating Claude’s constitution",
-      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "We’ve updated Claude’s constitution, which describes the character and behavior we’re aiming for in training Claude.",
+      "source_weight": 2,
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
+      "url": "https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
+      "published_at": "2026-12-22T03:18:21Z",
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。 🔗 阅读原文 via AIHOT · https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
       "relevance_score": 3,
       "relevance_reasons": [
+        "strong:anthropic",
         "strong:claude",
-        "source:claude",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     },
     {
-      "id": "171ecf379168b16b60cd640716550713ae111601",
-      "source_id": "anthropic-news-unofficial",
-      "source_name": "Anthropic News via Olshansk RSS",
+      "id": "36e5a45f00118816fe344b85cca82517a6751e44",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
-      "source_weight": 3,
-      "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
-      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "More intelligent models for coding, analysis, and visual work. Claude Opus 5.6 brings new depth to complex coding, knowledge work, and interactive artifacts, and Claude Sonnet 5.6 delivers higher quality to everyday reports, reviews, and bug fixes.",
+      "source_weight": 2,
+      "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
+      "url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
+      "published_at": "2026-12-21T23:47:39Z",
+      "summary": "Simon Willison 实测 Anthropic 发布的 Claude Sonnet 5.6 与 Claude Opus 5.6，价格与前任持平，订阅用户假期获 2x 用量上限和一次免费重置。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
       "relevance_score": 3,
       "relevance_reasons": [
+        "strong:anthropic",
         "strong:claude",
-        "source:claude",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -377,39 +351,20 @@
       "is_ai_related": true
     },
     {
-      "id": "cb167efe5c69483ff493586dd1ef5cbeed203e1b",
+      "id": "5a5bf6b8a25c90418fc6d624e9220ac33eb6d811",
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "source_group": "aggregate",
       "source_weight": 2,
-      "title": "Vercel AI Gateway 上线 Anthropic Claude Opus 5.6 和 Claude Sonnet 5.6",
-      "url": "https://aihot.news/items/i1y59eqqqfdbneqmbu5ipwjk0",
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "Anthropic 的 Claude Opus 5.6 和 Claude Sonnet 5.6 现已通过 Vercel AI Gateway 提供，按与 Opus 5.5 和 Sonnet 5.5 相同的每 token 定价计费，上线即支持 -batch 批处理。 🔗 阅读原文 via AIHOT · https://aihot.news/items/i1y59eqqqfdbneqmbu5ipwjk0",
-      "relevance_score": 3,
+      "title": "Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%",
+      "url": "https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md",
+      "published_at": "2026-12-21T20:47:40Z",
+      "summary": "Rohan Paul 解读 Claude Opus 5.6 系统卡：在 97 个未发表、每个约代表一个月协作工作量、无法通过搜索获得的研究问题上，Opus 5.6 得分 76.6%，Opus 5.5 为 38.9%，接近翻倍，难以用记忆答案解释；开启代码破译研究的发布过滤器后分数降至 65.2%。引用内容还提到该模型在 V8 漏洞利用、隐蔽破坏等安全评测中的表现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md",
+      "relevance_score": 2,
       "relevance_reasons": [
-        "strong:anthropic",
         "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "18c9eccb1693fa87d2be5f1b4faa3be613276ffe",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型",
-      "url": "https://aihot.news/items/l5u4qxxnqnn1mksadrbbboynp",
-      "published_at": "2026-12-21T00:00:00Z",
-      "summary": "Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。 🔗 阅读原文 via AIHOT · https://aihot.news/items/l5u4qxxnqnn1mksadrbbboynp",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
+        "weak:评测",
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
@@ -441,11 +396,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1486,
-      "kept_count": 3,
+      "fetched_count": 1487,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 526,
-      "checked_at": "2026-12-21T21:56:24.936797Z"
+      "latency_ms": 543,
+      "checked_at": "2026-12-22T05:02:56.727602Z"
     },
     {
       "source_id": "openai-skills",
@@ -456,8 +411,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 173,
-      "checked_at": "2026-12-21T21:56:25.110956Z"
+      "latency_ms": 164,
+      "checked_at": "2026-12-22T05:02:56.892120Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -465,11 +420,11 @@
       "source_type": "public_feed",
       "enabled": true,
       "ok": true,
-      "fetched_count": 300,
-      "kept_count": 2,
+      "fetched_count": 301,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 93,
-      "checked_at": "2026-12-21T21:56:25.208093Z"
+      "latency_ms": 97,
+      "checked_at": "2026-12-22T05:02:56.993631Z"
     },
     {
       "source_id": "google-deepmind",
@@ -480,8 +435,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 129,
-      "checked_at": "2026-12-21T21:56:25.338642Z"
+      "latency_ms": 134,
+      "checked_at": "2026-12-22T05:02:57.129577Z"
     },
     {
       "source_id": "google-ai",
@@ -492,8 +447,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 187,
-      "checked_at": "2026-12-21T21:56:25.526719Z"
+      "latency_ms": 152,
+      "checked_at": "2026-12-22T05:02:57.281952Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -504,8 +459,8 @@
       "fetched_count": 100,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 60,
-      "checked_at": "2026-12-21T21:56:25.588619Z"
+      "latency_ms": 89,
+      "checked_at": "2026-12-22T05:02:57.372170Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -516,8 +471,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 182,
-      "checked_at": "2026-12-21T21:56:25.771200Z"
+      "latency_ms": 180,
+      "checked_at": "2026-12-22T05:02:57.552809Z"
     },
     {
       "source_id": "github-changelog",
@@ -526,10 +481,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 2,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 25,
-      "checked_at": "2026-12-21T21:56:25.797318Z"
+      "latency_ms": 27,
+      "checked_at": "2026-12-22T05:02:57.581097Z"
     },
     {
       "source_id": "aihot",
@@ -540,8 +495,8 @@
       "fetched_count": 50,
       "kept_count": 7,
       "error": null,
-      "latency_ms": 2045,
-      "checked_at": "2026-12-21T21:56:27.844271Z"
+      "latency_ms": 2131,
+      "checked_at": "2026-12-22T05:02:59.713296Z"
     }
   ],
   "control_notes": {
