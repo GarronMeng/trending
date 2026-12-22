@@ -1,35 +1,39 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-22T16:01:09.907140Z",
+  "generated_at": "2026-12-22T20:12:27.073150Z",
   "window_hours": 24,
   "source_count": 9,
-  "healthy_source_count": 8,
-  "item_count": 4,
+  "healthy_source_count": 9,
+  "item_count": 16,
   "groups": {
     "official": {
       "group": "official",
-      "count": 3,
+      "count": 5,
       "top_sources": [
+        [
+          "OpenAI News",
+          3
+        ],
         [
           "Google DeepMind",
           1
         ],
         [
-          "OpenAI News",
-          1
-        ],
-        [
-          "Hugging Face Blog",
+          "GitHub AI & ML",
           1
         ]
       ],
       "top_keywords": [
         [
           "official_ai",
-          3
+          5
         ],
         [
           "agent",
+          2
+        ],
+        [
+          "openai",
           2
         ],
         [
@@ -41,7 +45,11 @@
           1
         ],
         [
-          "openai",
+          "chatgpt",
+          1
+        ],
+        [
+          "tool",
           1
         ]
       ]
@@ -66,6 +74,54 @@
         ],
         [
           "claude",
+          1
+        ]
+      ]
+    },
+    "aggregate": {
+      "group": "aggregate",
+      "count": 10,
+      "top_sources": [
+        [
+          "AI Hot",
+          10
+        ]
+      ],
+      "top_keywords": [
+        [
+          "aggregate_noise",
+          10
+        ],
+        [
+          "claude",
+          7
+        ],
+        [
+          "anthropic",
+          6
+        ],
+        [
+          "gemini",
+          3
+        ],
+        [
+          "openai",
+          3
+        ],
+        [
+          "deepmind",
+          2
+        ],
+        [
+          "agent",
+          2
+        ],
+        [
+          "评测",
+          2
+        ],
+        [
+          "智能体",
           1
         ]
       ]
@@ -113,6 +169,85 @@
       "is_ai_related": true
     },
     {
+      "id": "cae71daa9b37b395d7e0eb32f8f436037e411ed1",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates",
+      "published_at": "2026-12-22T19:00:00Z",
+      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "relevance_score": 4,
+      "relevance_reasons": [
+        "strong:chatgpt",
+        "weak:tool",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "2601d0d268402f861703897bcf3e664a5a19266a",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google DeepMind 介绍 AI Agent 安全监督智能体并开始在 Google Antigravity 和 Gemini app 推出",
+      "url": "https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
+      "published_at": "2026-12-22T14:02:46Z",
+      "summary": "Google DeepMind 发布安全监督智能体的早期评估和技术白皮书，该智能体在 Agent 执行动作前进行实时安全审查，采用固定安全规则配合选择性 AI 推理的混合防御方式。 🔗 阅读原文 via AIHOT · https://aihot.news/items/npqocaykhnau5s3rsf42p4qs1",
+      "relevance_score": 7,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:deepmind",
+        "strong:agent",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "06d255946e2ce5c5ae01f101a1f6163d91a36a53",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Google DeepMind 访谈：Melvin Johnson 讲解 Gemini 后训练与 Helium 发布背后的方法",
+      "url": "https://aihot.news/items/jzk38djkqjpl2ymp0n65gees3",
+      "published_at": "2026-12-22T19:20:00Z",
+      "summary": "Google DeepMind VP Melvin Johnson 在访谈中讲解 Gemini Neon 和新发布的 Gemini Helium 的后训练方法，包括重建编码与 agent 数据、评测管线，以及超过 100,000 名 Google 工程师的 agent-first 内部反馈流程。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jzk38djkqjpl2ymp0n65gees3",
+      "relevance_score": 6,
+      "relevance_reasons": [
+        "strong:gemini",
+        "strong:deepmind",
+        "strong:agent",
+        "weak:评测",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "68c6ba747799cfeb86fa9647873e31b3ee796e44",
+      "source_id": "openai-news",
+      "source_name": "OpenAI News",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "An update on OpenAI’s approach to safety cases",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "published_at": "2026-12-22T12:00:00Z",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "b7ba7b6e1efaea3317c399ecac4bb147cce81a17",
       "source_id": "openai-news",
       "source_name": "OpenAI News",
@@ -131,20 +266,174 @@
       "is_ai_related": true
     },
     {
-      "id": "abfbc1a753fd41bf3cce483aa6a3ce1dd43d67df",
-      "source_id": "huggingface-blog",
-      "source_name": "Hugging Face Blog",
+      "id": "686477a5188536f0dfb1d6d9901d6a3ed84e519b",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 发布 GPT-6.2 Cyber，可几乎无需人工介入破解路由器固件",
+      "url": "https://aihot.news/items/slk6uh78mx8imgimnx0qed815",
+      "published_at": "2026-12-22T19:11:10Z",
+      "summary": "OpenAI 在 Daybreak 安全计划中推出专注漏洞挖掘与修复的 GPT-6.2 Cyber，在 ExploitBench Plus 上以 82.7% 的成功率在 Chrome 渲染引擎中执行任意代码，高于 Gemini Titanium 的 63.5% 和 Claude Mythos 5.2 的 36.5%，且输出 token 明显更少。 🔗 阅读原文 via AIHOT · https://aihot.news/items/slk6uh78mx8imgimnx0qed815",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:claude",
+        "strong:gemini",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "d8e828fbddf459a8c9638f2ca1beb78ee13c0047",
+      "source_id": "github-ai-ml",
+      "source_name": "GitHub AI & ML",
       "source_type": "official_rss",
       "source_group": "official",
-      "source_weight": 5,
-      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
-      "url": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
-      "published_at": "2026-12-21T17:08:49Z",
-      "summary": null,
+      "source_weight": 4,
+      "title": "What if your data analytics agent can learn in between requests?",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "published_at": "2026-12-22T16:00:00Z",
+      "summary": "This is a first step toward a self-improving analytics agent. The post What if your data analytics agent can learn in between requests? appeared first on The GitHub Blog .",
       "relevance_score": 3,
       "relevance_reasons": [
         "strong:agent",
         "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "bac02160cf42b0fea5a2e1a580783f75227f1b2f",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 发布 Voyager 计划首个模型 GPT-Ada，Anthropic 推出 Claude Sonnet / Opus 5.6",
+      "url": "https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
+      "published_at": "2026-12-22T12:43:44Z",
+      "summary": "OpenAI 于 12 月 21 日推出 Voyager 新计划及首个模型 GPT-Ada，宣称在芯片设计、机器人、动画游戏、实体工程等领域取得变革性影响，目前仅以邀请制有限预览开放给企业和研究机构。 🔗 阅读原文 via AIHOT · https://aihot.news/items/az3c3cq83tnxux1133youz0i3",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "550880727d92239f6279f865573663e58d8ccef9",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic OSS Scanner 发布两个月已促成开源项目修补超 21000 个问题",
+      "url": "https://aihot.news/items/sbi7xxiei2rtchpamq4gfhd8k",
+      "published_at": "2026-12-22T18:08:53Z",
+      "summary": "Claude Devs 回顾 Anthropic 两个月前发布的 OSS Scanner，该工具为关键开源项目提供免费安全扫描和建议补丁。近 600 个项目的维护者已修补超过 21000 个问题，其中 4000 多个被评定为高危或严重。详细经验总结见 anthropic.com/research/oss-scanner-dec-2026。 🔗 阅读原文 via AIHOT · https://aihot.news/items/sbi7xxiei2rtchpamq4gfhd8k",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "f63cbdc9220e81df8183eaa2e7f4ab2e99d6e196",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "AI 破解椭圆曲线加密引发新一场“密码战争”之争",
+      "url": "https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99",
+      "published_at": "2026-12-22T15:00:00Z",
+      "summary": "TechCrunch 梳理近期围绕 AI 与加密的争端：12 月 2 日美国国家安全局（NSA）发布警报称 AI 算法可解复杂数学问题，12 月 5 日 OpenAI 与 Anthropic 联合声明称前沿模型发现了椭圆曲线加密（被 Bitcoin 等广泛使用）的未知弱点，随后两家在 NSA 推动下于 12 月 8 日限制模型用于加密分析。此举引发密码学界反弹，近 300 名密码学家联名致信要求撤回限制，批评者认为相关限制将削弱公开的加密研究，并指出 NSA 借此获得国会额外 20 亿美元预算。 🔗 阅读原文 via AIHOT · https://aihot.news/items/thhmcaj50fdr2eezqfgmhlj99",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:anthropic",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "8ef2bf8f9a4e07d8ad5398dccbde43d509e2692e",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
+      "url": "https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
+      "published_at": "2026-12-22T03:18:21Z",
+      "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。 🔗 阅读原文 via AIHOT · https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "36e5a45f00118816fe344b85cca82517a6751e44",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
+      "url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
+      "published_at": "2026-12-21T23:47:39Z",
+      "summary": "Simon Willison 实测 Anthropic 发布的 Claude Sonnet 5.6 与 Claude Opus 5.6，价格与前任持平，订阅用户假期获 2x 用量上限和一次免费重置。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "3e4eefee19ae0617827ee66313f14627dd177b0c",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter",
+      "url": "https://aihot.news/items/dfzfouyd8mwieviqu7usm17or",
+      "published_at": "2026-12-21T20:14:08Z",
+      "summary": "OpenRouter 宣布 Anthropic 的 Claude Opus 5.6 与 Claude Sonnet 5.6 已上线，每 token 价格与 5.5 持平。转引数据显示，在 FrontierCode 2.0 medium effort 下，Anthropic 报告 Sonnet 得分从 15% 升至 47%，Opus 从 31% 升至 56%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dfzfouyd8mwieviqu7usm17or",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "5a5bf6b8a25c90418fc6d624e9220ac33eb6d811",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%",
+      "url": "https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md",
+      "published_at": "2026-12-21T20:47:40Z",
+      "summary": "Rohan Paul 解读 Claude Opus 5.6 系统卡：在 97 个未发表、每个约代表一个月协作工作量、无法通过搜索获得的研究问题上，Opus 5.6 得分 76.6%，Opus 5.5 为 38.9%，接近翻倍，难以用记忆答案解释；开启代码破译研究的发布过滤器后分数降至 65.2%。引用内容还提到该模型在 V8 漏洞利用、隐蔽破坏等安全评测中的表现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md",
+      "relevance_score": 2,
+      "relevance_reasons": [
+        "strong:claude",
+        "weak:评测",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     }
@@ -156,11 +445,11 @@
       "source_type": "official_rss",
       "enabled": true,
       "ok": true,
-      "fetched_count": 1488,
-      "kept_count": 1,
+      "fetched_count": 1490,
+      "kept_count": 3,
       "error": null,
-      "latency_ms": 582,
-      "checked_at": "2026-12-22T16:00:54.316082Z"
+      "latency_ms": 686,
+      "checked_at": "2026-12-22T20:12:23.439296Z"
     },
     {
       "source_id": "openai-skills",
@@ -171,8 +460,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 142,
-      "checked_at": "2026-12-22T16:00:54.458934Z"
+      "latency_ms": 157,
+      "checked_at": "2026-12-22T20:12:23.596883Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -183,8 +472,8 @@
       "fetched_count": 301,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 101,
-      "checked_at": "2026-12-22T16:00:54.563747Z"
+      "latency_ms": 144,
+      "checked_at": "2026-12-22T20:12:23.745526Z"
     },
     {
       "source_id": "google-deepmind",
@@ -195,8 +484,8 @@
       "fetched_count": 100,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 214,
-      "checked_at": "2026-12-22T16:00:54.779264Z"
+      "latency_ms": 184,
+      "checked_at": "2026-12-22T20:12:23.931158Z"
     },
     {
       "source_id": "google-ai",
@@ -207,8 +496,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 192,
-      "checked_at": "2026-12-22T16:00:54.971831Z"
+      "latency_ms": 289,
+      "checked_at": "2026-12-22T20:12:24.221243Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -217,10 +506,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 112,
-      "checked_at": "2026-12-22T16:00:55.085532Z"
+      "latency_ms": 126,
+      "checked_at": "2026-12-22T20:12:24.348391Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -229,10 +518,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 277,
-      "checked_at": "2026-12-22T16:00:55.363613Z"
+      "latency_ms": 319,
+      "checked_at": "2026-12-22T20:12:24.668345Z"
     },
     {
       "source_id": "github-changelog",
@@ -243,20 +532,20 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 43,
-      "checked_at": "2026-12-22T16:00:55.407802Z"
+      "latency_ms": 55,
+      "checked_at": "2026-12-22T20:12:24.724340Z"
     },
     {
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "enabled": true,
-      "ok": false,
-      "fetched_count": 0,
-      "kept_count": 0,
-      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml",
-      "latency_ms": 14491,
-      "checked_at": "2026-12-22T16:01:09.899595Z"
+      "ok": true,
+      "fetched_count": 50,
+      "kept_count": 10,
+      "error": null,
+      "latency_ms": 2338,
+      "checked_at": "2026-12-22T20:12:27.064471Z"
     }
   ],
   "control_notes": {
