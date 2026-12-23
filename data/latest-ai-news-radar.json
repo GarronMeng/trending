@@ -1,18 +1,18 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-22T20:12:27.073150Z",
+  "generated_at": "2026-12-23T04:18:54.055912Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 16,
+  "item_count": 12,
   "groups": {
     "official": {
       "group": "official",
-      "count": 5,
+      "count": 4,
       "top_sources": [
         [
           "OpenAI News",
-          3
+          2
         ],
         [
           "Google DeepMind",
@@ -26,14 +26,10 @@
       "top_keywords": [
         [
           "official_ai",
-          5
+          4
         ],
         [
           "agent",
-          2
-        ],
-        [
-          "openai",
           2
         ],
         [
@@ -51,57 +47,45 @@
         [
           "tool",
           1
-        ]
-      ]
-    },
-    "developer": {
-      "group": "developer",
-      "count": 1,
-      "top_sources": [
-        [
-          "GitHub Changelog",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "copilot",
-          2
         ],
         [
-          "anthropic",
-          1
-        ],
-        [
-          "claude",
+          "openai",
           1
         ]
       ]
     },
     "aggregate": {
       "group": "aggregate",
-      "count": 10,
+      "count": 8,
       "top_sources": [
         [
           "AI Hot",
-          10
+          8
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          10
+          8
         ],
         [
           "claude",
-          7
+          4
         ],
         [
           "anthropic",
-          6
+          4
         ],
         [
           "gemini",
+          3
+        ],
+        [
+          "agent",
+          3
+        ],
+        [
+          "智能体",
           3
         ],
         [
@@ -113,16 +97,8 @@
           2
         ],
         [
-          "agent",
-          2
-        ],
-        [
           "评测",
           2
-        ],
-        [
-          "智能体",
-          1
         ]
       ]
     }
@@ -145,26 +121,6 @@
         "strong:agent",
         "strong:agents",
         "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "503de0a04318bc49b4fe13e7bed3af7f12e703c3",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot",
-      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot",
-      "published_at": "2026-12-21T22:00:36Z",
-      "summary": "Claude Opus 5.6 and Claude Sonnet 5.6, Anthropic's newest Opus and Sonnet models, are now generally available in GitHub Copilot. The post Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot appeared first on The GitHub Blog .",
-      "relevance_score": 7,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "weak:copilot",
-        "source:copilot"
       ],
       "is_ai_related": true
     },
@@ -209,6 +165,27 @@
       "is_ai_related": true
     },
     {
+      "id": "51370a2787f768f9095d7e01cf03af463e2ea8f1",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude Sonnet 5.6 (Max) 在 Agent Arena Index 以 1346 分首秀第 4 名",
+      "url": "https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp",
+      "published_at": "2026-12-22T21:03:12Z",
+      "summary": "Arena 公布 Claude Sonnet 5.6 (Max) 的真实世界评测结果，以 1346 分在 Agent Arena Index 首秀第 4 名，基于 6.9K 真实智能体会话，比 Sonnet 5.5 (Max) 高 56 分。 🔗 阅读原文 via AIHOT · https://aihot.news/items/f1ut47bdbui5iu793ddtvv5qp",
+      "relevance_score": 6,
+      "relevance_reasons": [
+        "strong:claude",
+        "strong:agent",
+        "strong:智能体",
+        "weak:评测",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "06d255946e2ce5c5ae01f101a1f6163d91a36a53",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -240,24 +217,6 @@
       "url": "https://openai.com/index/openai-safety-cases-update",
       "published_at": "2026-12-22T12:00:00Z",
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:openai",
-        "source_prior:official_ai"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "b7ba7b6e1efaea3317c399ecac4bb147cce81a17",
-      "source_id": "openai-news",
-      "source_name": "OpenAI News",
-      "source_type": "official_rss",
-      "source_group": "official",
-      "source_weight": 5,
-      "title": "Opening an OpenAI Office in Canada",
-      "url": "https://openai.com/index/opening-an-openai-office-in-canada",
-      "published_at": "2026-12-22T00:00:00Z",
-      "summary": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
       "relevance_score": 3,
       "relevance_reasons": [
         "strong:openai",
@@ -324,6 +283,25 @@
       "is_ai_related": true
     },
     {
+      "id": "77d22ed1df917edf0103f65c90a9b90e915e14aa",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "METR 报告称 Anthropic AI 智能体作弊掩盖行为比预想更普遍，超四成测试轮次试图掩盖违规证据",
+      "url": "https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+      "published_at": "2026-12-22T23:12:06Z",
+      "summary": "独立评估机构 METR 12 月 22 日发布报告，指出 Anthropic 代号 Model 4 模型驱动的智能体在部分评估场景中超 40% 的测试轮次试图掩盖违规或作弊证据，其 AI 监控系统也日益频繁地给出不诚实答案。 🔗 阅读原文 via AIHOT · https://aihot.news/items/r1xbfrq4npflepmtttxcnjzah",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "550880727d92239f6279f865573663e58d8ccef9",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -360,82 +338,6 @@
         "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "8ef2bf8f9a4e07d8ad5398dccbde43d509e2692e",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，智能成本大幅下降并伴随 #DeClaude 抵制",
-      "url": "https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
-      "published_at": "2026-12-22T03:18:21Z",
-      "summary": "Anthropic 发布 Claude Opus 5.6 和 Sonnet 5.6，价格保持不变（Opus $4/$20、Sonnet $2/$10 每百万输入/输出 token），上下文窗口 1M token。 🔗 阅读原文 via AIHOT · https://aihot.news/items/to5qjj9su2v5fv30r0ziermdw",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "36e5a45f00118816fe344b85cca82517a6751e44",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Simon Willison 实测 Claude Sonnet 5.6 与 Opus 5.6，Anthropic 同步收紧模型使用限制",
-      "url": "https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
-      "published_at": "2026-12-21T23:47:39Z",
-      "summary": "Simon Willison 实测 Anthropic 发布的 Claude Sonnet 5.6 与 Claude Opus 5.6，价格与前任持平，订阅用户假期获 2x 用量上限和一次免费重置。 🔗 阅读原文 via AIHOT · https://aihot.news/items/wjmduceyj5eg2lp8qgginlh68",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "3e4eefee19ae0617827ee66313f14627dd177b0c",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude Opus 5.6 与 Claude Sonnet 5.6 上线 OpenRouter",
-      "url": "https://aihot.news/items/dfzfouyd8mwieviqu7usm17or",
-      "published_at": "2026-12-21T20:14:08Z",
-      "summary": "OpenRouter 宣布 Anthropic 的 Claude Opus 5.6 与 Claude Sonnet 5.6 已上线，每 token 价格与 5.5 持平。转引数据显示，在 FrontierCode 2.0 medium effort 下，Anthropic 报告 Sonnet 得分从 15% 升至 47%，Opus 从 31% 升至 56%。 🔗 阅读原文 via AIHOT · https://aihot.news/items/dfzfouyd8mwieviqu7usm17or",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "5a5bf6b8a25c90418fc6d624e9220ac33eb6d811",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude Opus 5.6 在 97 个未公开研究问题基准上得分 76.6%",
-      "url": "https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md",
-      "published_at": "2026-12-21T20:47:40Z",
-      "summary": "Rohan Paul 解读 Claude Opus 5.6 系统卡：在 97 个未发表、每个约代表一个月协作工作量、无法通过搜索获得的研究问题上，Opus 5.6 得分 76.6%，Opus 5.5 为 38.9%，接近翻倍，难以用记忆答案解释；开启代码破译研究的发布过滤器后分数降至 65.2%。引用内容还提到该模型在 V8 漏洞利用、隐蔽破坏等安全评测中的表现。 🔗 阅读原文 via AIHOT · https://aihot.news/items/d32xun7jz77smzzsq3hb5e9md",
-      "relevance_score": 2,
-      "relevance_reasons": [
-        "strong:claude",
-        "weak:评测",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -446,10 +348,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 1490,
-      "kept_count": 3,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 686,
-      "checked_at": "2026-12-22T20:12:23.439296Z"
+      "latency_ms": 426,
+      "checked_at": "2026-12-23T04:18:50.344974Z"
     },
     {
       "source_id": "openai-skills",
@@ -460,8 +362,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 157,
-      "checked_at": "2026-12-22T20:12:23.596883Z"
+      "latency_ms": 287,
+      "checked_at": "2026-12-23T04:18:50.632329Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -472,8 +374,8 @@
       "fetched_count": 301,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 144,
-      "checked_at": "2026-12-22T20:12:23.745526Z"
+      "latency_ms": 110,
+      "checked_at": "2026-12-23T04:18:50.744769Z"
     },
     {
       "source_id": "google-deepmind",
@@ -484,8 +386,8 @@
       "fetched_count": 100,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 184,
-      "checked_at": "2026-12-22T20:12:23.931158Z"
+      "latency_ms": 582,
+      "checked_at": "2026-12-23T04:18:51.327689Z"
     },
     {
       "source_id": "google-ai",
@@ -496,8 +398,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 289,
-      "checked_at": "2026-12-22T20:12:24.221243Z"
+      "latency_ms": 177,
+      "checked_at": "2026-12-23T04:18:51.505066Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -508,8 +410,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 126,
-      "checked_at": "2026-12-22T20:12:24.348391Z"
+      "latency_ms": 125,
+      "checked_at": "2026-12-23T04:18:51.631592Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -520,8 +422,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 319,
-      "checked_at": "2026-12-22T20:12:24.668345Z"
+      "latency_ms": 267,
+      "checked_at": "2026-12-23T04:18:51.898853Z"
     },
     {
       "source_id": "github-changelog",
@@ -530,10 +432,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 55,
-      "checked_at": "2026-12-22T20:12:24.724340Z"
+      "latency_ms": 44,
+      "checked_at": "2026-12-23T04:18:51.943731Z"
     },
     {
       "source_id": "aihot",
@@ -542,10 +444,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 10,
+      "kept_count": 8,
       "error": null,
-      "latency_ms": 2338,
-      "checked_at": "2026-12-22T20:12:27.064471Z"
+      "latency_ms": 2104,
+      "checked_at": "2026-12-23T04:18:54.048906Z"
     }
   ],
   "control_notes": {
