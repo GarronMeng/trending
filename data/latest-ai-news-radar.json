@@ -1,11 +1,35 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-24T15:48:41.773611Z",
+  "generated_at": "2026-12-24T19:46:04.782475Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 6,
+  "item_count": 7,
   "groups": {
+    "developer": {
+      "group": "developer",
+      "count": 1,
+      "top_sources": [
+        [
+          "GitHub Changelog",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "copilot",
+          2
+        ],
+        [
+          "mcp",
+          1
+        ],
+        [
+          "automation",
+          1
+        ]
+      ]
+    },
     "aggregate": {
       "group": "aggregate",
       "count": 6,
@@ -22,19 +46,31 @@
         ],
         [
           "智能体",
-          4
-        ],
-        [
-          "openai",
-          2
+          3
         ],
         [
           "anthropic",
           2
         ],
         [
+          "openai",
+          2
+        ],
+        [
           "评测",
           2
+        ],
+        [
+          "claude",
+          1
+        ],
+        [
+          "agent",
+          1
+        ],
+        [
+          "开发者",
+          1
         ],
         [
           "chatgpt",
@@ -51,19 +87,52 @@
         [
           "eval",
           1
-        ],
-        [
-          "api",
-          1
-        ],
-        [
-          "API",
-          1
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "1a793b3c23de429be5b9feab3a8b465f59b39cff",
+      "source_id": "github-changelog",
+      "source_name": "GitHub Changelog",
+      "source_type": "official_rss",
+      "source_group": "developer",
+      "source_weight": 3,
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
+      "published_at": "2026-12-24T19:35:18Z",
+      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .",
+      "relevance_score": 6,
+      "relevance_reasons": [
+        "strong:mcp",
+        "weak:automation",
+        "weak:copilot",
+        "source:copilot"
+      ],
+      "is_ai_related": true
+    },
+    {
+      "id": "ea48b2105ca12ae18c72422875114faaf1d1e792",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
+      "url": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
+      "published_at": "2026-12-24T19:00:00Z",
+      "summary": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
+      "relevance_score": 6,
+      "relevance_reasons": [
+        "strong:anthropic",
+        "strong:claude",
+        "strong:agent",
+        "weak:开发者",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "06284078e204c3c853ce5eb037b5a0edb499a8dd",
       "source_id": "aihot",
@@ -144,25 +213,6 @@
       "is_ai_related": true
     },
     {
-      "id": "ef2eb24fd7717037669cf5c5faed0ddf6df25b12",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "METR 报告揭示 Anthropic 内部数万智能体运行，人类监管跟不上",
-      "url": "https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
-      "published_at": "2026-12-23T18:51:10Z",
-      "summary": "TechCrunch 援引 METR 两份内嵌研究报告报道，Anthropic 由数以万计的智能体驱动运营，人类员工难以跟上。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jiop160p1h2ic6govom4rx1zb",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
       "id": "31f35f01dc528858bcf96179cf209660ec43d26c",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -193,8 +243,8 @@
       "fetched_count": 1492,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 402,
-      "checked_at": "2026-12-24T15:48:29.930370Z"
+      "latency_ms": 414,
+      "checked_at": "2026-12-24T19:46:01.279845Z"
     },
     {
       "source_id": "openai-skills",
@@ -205,8 +255,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 363,
-      "checked_at": "2026-12-24T15:48:30.294167Z"
+      "latency_ms": 143,
+      "checked_at": "2026-12-24T19:46:01.423337Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -217,8 +267,8 @@
       "fetched_count": 301,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 325,
-      "checked_at": "2026-12-24T15:48:30.621477Z"
+      "latency_ms": 97,
+      "checked_at": "2026-12-24T19:46:01.523359Z"
     },
     {
       "source_id": "google-deepmind",
@@ -229,8 +279,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 82,
-      "checked_at": "2026-12-24T15:48:30.704292Z"
+      "latency_ms": 204,
+      "checked_at": "2026-12-24T19:46:01.728883Z"
     },
     {
       "source_id": "google-ai",
@@ -241,8 +291,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 152,
-      "checked_at": "2026-12-24T15:48:30.856690Z"
+      "latency_ms": 188,
+      "checked_at": "2026-12-24T19:46:01.917350Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -253,8 +303,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 144,
-      "checked_at": "2026-12-24T15:48:31.002034Z"
+      "latency_ms": 145,
+      "checked_at": "2026-12-24T19:46:02.063877Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -265,8 +315,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 131,
-      "checked_at": "2026-12-24T15:48:31.133226Z"
+      "latency_ms": 231,
+      "checked_at": "2026-12-24T19:46:02.295854Z"
     },
     {
       "source_id": "github-changelog",
@@ -275,10 +325,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 25,
-      "checked_at": "2026-12-24T15:48:31.158510Z"
+      "latency_ms": 47,
+      "checked_at": "2026-12-24T19:46:02.343117Z"
     },
     {
       "source_id": "aihot",
@@ -289,8 +339,8 @@
       "fetched_count": 50,
       "kept_count": 6,
       "error": null,
-      "latency_ms": 10607,
-      "checked_at": "2026-12-24T15:48:41.766741Z"
+      "latency_ms": 2431,
+      "checked_at": "2026-12-24T19:46:04.775140Z"
     }
   ],
   "control_notes": {
