@@ -1,36 +1,40 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-24T04:26:30.387279Z",
+  "generated_at": "2026-12-24T10:57:46.947166Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 5,
+  "item_count": 6,
   "groups": {
     "aggregate": {
       "group": "aggregate",
-      "count": 5,
+      "count": 6,
       "top_sources": [
         [
           "AI Hot",
-          5
+          6
         ]
       ],
       "top_keywords": [
         [
           "aggregate_noise",
-          5
+          6
         ],
         [
           "智能体",
-          3
+          4
         ],
         [
           "anthropic",
-          2
+          3
         ],
         [
           "openai",
-          1
+          2
+        ],
+        [
+          "评测",
+          2
         ],
         [
           "chatgpt",
@@ -45,7 +49,7 @@
           1
         ],
         [
-          "agent",
+          "eval",
           1
         ],
         [
@@ -55,15 +59,31 @@
         [
           "API",
           1
-        ],
-        [
-          "评测",
-          1
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "06284078e204c3c853ce5eb037b5a0edb499a8dd",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "OpenAI 暂停 EIM-1，METR 审计 Anthropic 监控失效，Thinking Machines 暂停 Inkling 2 Small 训练",
+      "url": "https://aihot.news/items/gji9kcux3v287ugbj6nqnetcp",
+      "published_at": "2026-12-24T08:09:05Z",
+      "summary": "Latent Space 汇总三家实验室的智能体监督事件：OpenAI 在员工超出安全审批给予 EIM-1 部分互联网访问后于 12 月 19 日暂停该实验模型。 🔗 阅读原文 via AIHOT · https://aihot.news/items/gji9kcux3v287ugbj6nqnetcp",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:openai",
+        "strong:anthropic",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "73d371a7d2d121e8da710a43b9eb14d016d9a692",
       "source_id": "aihot",
@@ -105,6 +125,26 @@
       "is_ai_related": true
     },
     {
+      "id": "141bc80ef4ec81cfdf04350dbfba871ff647c33c",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Pydantic AI 教程：在 CI 中设置质量门禁，让 eval 失败时阻止 AI 智能体发布",
+      "url": "https://aihot.news/items/akjungtn94pzj8ltgnab0aroe",
+      "published_at": "2026-12-24T09:00:00Z",
+      "summary": "Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。 🔗 阅读原文 via AIHOT · https://aihot.news/items/akjungtn94pzj8ltgnab0aroe",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:智能体",
+        "weak:eval",
+        "weak:评测",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
+    {
       "id": "ef2eb24fd7717037669cf5c5faed0ddf6df25b12",
       "source_id": "aihot",
       "source_name": "AI Hot",
@@ -118,25 +158,6 @@
       "relevance_score": 3,
       "relevance_reasons": [
         "strong:anthropic",
-        "strong:智能体",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
-    },
-    {
-      "id": "06af5a90adc17c536e142daec546b1fb7a3d7b96",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Pydantic AI 如何为智能体选择合适的大语言模型",
-      "url": "https://aihot.news/items/p1xoq40vznusqjlmkdcjvh1i0",
-      "published_at": "2026-12-23T09:00:00Z",
-      "summary": "Pydantic AI 发布模型注册表，收录 264 个模型，其中 57 个完成其六项 Agent 基准，含价格、供应商、示例代码和自己运行得到的得分。 🔗 阅读原文 via AIHOT · https://aihot.news/items/p1xoq40vznusqjlmkdcjvh1i0",
-      "relevance_score": 3,
-      "relevance_reasons": [
-        "strong:agent",
         "strong:智能体",
         "source_penalty:aggregate_noise"
       ],
@@ -173,8 +194,8 @@
       "fetched_count": 1492,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 414,
-      "checked_at": "2026-12-24T04:26:23.198193Z"
+      "latency_ms": 433,
+      "checked_at": "2026-12-24T10:57:45.047797Z"
     },
     {
       "source_id": "openai-skills",
@@ -185,8 +206,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 295,
-      "checked_at": "2026-12-24T04:26:23.493416Z"
+      "latency_ms": 221,
+      "checked_at": "2026-12-24T10:57:45.269256Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -197,8 +218,8 @@
       "fetched_count": 301,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 91,
-      "checked_at": "2026-12-24T04:26:23.587285Z"
+      "latency_ms": 90,
+      "checked_at": "2026-12-24T10:57:45.362030Z"
     },
     {
       "source_id": "google-deepmind",
@@ -209,8 +230,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 229,
-      "checked_at": "2026-12-24T04:26:23.817093Z"
+      "latency_ms": 318,
+      "checked_at": "2026-12-24T10:57:45.681660Z"
     },
     {
       "source_id": "google-ai",
@@ -221,8 +242,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 4481,
-      "checked_at": "2026-12-24T04:26:28.298304Z"
+      "latency_ms": 105,
+      "checked_at": "2026-12-24T10:57:45.787694Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -233,8 +254,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 132,
-      "checked_at": "2026-12-24T04:26:28.430985Z"
+      "latency_ms": 118,
+      "checked_at": "2026-12-24T10:57:45.906510Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -245,8 +266,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 212,
-      "checked_at": "2026-12-24T04:26:28.643544Z"
+      "latency_ms": 168,
+      "checked_at": "2026-12-24T10:57:46.075414Z"
     },
     {
       "source_id": "github-changelog",
@@ -257,8 +278,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 38,
-      "checked_at": "2026-12-24T04:26:28.681751Z"
+      "latency_ms": 33,
+      "checked_at": "2026-12-24T10:57:46.109180Z"
     },
     {
       "source_id": "aihot",
@@ -267,10 +288,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 5,
+      "kept_count": 6,
       "error": null,
-      "latency_ms": 1697,
-      "checked_at": "2026-12-24T04:26:30.379802Z"
+      "latency_ms": 830,
+      "checked_at": "2026-12-24T10:57:46.940474Z"
     }
   ],
   "control_notes": {
