@@ -1,10 +1,10 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-25T14:10:06.524007Z",
+  "generated_at": "2026-12-25T15:53:48.098715Z",
   "window_hours": 24,
   "source_count": 9,
-  "healthy_source_count": 9,
-  "item_count": 2,
+  "healthy_source_count": 8,
+  "item_count": 1,
   "groups": {
     "developer": {
       "group": "developer",
@@ -26,38 +26,6 @@
         ],
         [
           "automation",
-          1
-        ]
-      ]
-    },
-    "aggregate": {
-      "group": "aggregate",
-      "count": 1,
-      "top_sources": [
-        [
-          "AI Hot",
-          1
-        ]
-      ],
-      "top_keywords": [
-        [
-          "anthropic",
-          1
-        ],
-        [
-          "claude",
-          1
-        ],
-        [
-          "agent",
-          1
-        ],
-        [
-          "开发者",
-          1
-        ],
-        [
-          "aggregate_noise",
           1
         ]
       ]
@@ -83,27 +51,6 @@
         "source:copilot"
       ],
       "is_ai_related": true
-    },
-    {
-      "id": "ea48b2105ca12ae18c72422875114faaf1d1e792",
-      "source_id": "aihot",
-      "source_name": "AI Hot",
-      "source_type": "public_feed",
-      "source_group": "aggregate",
-      "source_weight": 2,
-      "title": "Claude Code 演示 /batch 命令并行处理大型代码任务",
-      "url": "https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
-      "published_at": "2026-12-24T19:00:00Z",
-      "summary": "Anthropic 开发者关系的 Ado 演示 Claude Code 的 /batch 命令（Advent of Claude 2026 第 24 天）。给它一个大任务（如把代码库从 JavaScript 迁移到 TypeScript），Claude 会拆成 5 到 30 个部分并展示计划，确认后每部分由独立 agent 和 worktree 处理，多数结果以 PR 形式返回。 🔗 阅读原文 via AIHOT · https://aihot.news/items/uvcey9dqk2c1m2hjzgsb5t1w2",
-      "relevance_score": 6,
-      "relevance_reasons": [
-        "strong:anthropic",
-        "strong:claude",
-        "strong:agent",
-        "weak:开发者",
-        "source_penalty:aggregate_noise"
-      ],
-      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -116,8 +63,8 @@
       "fetched_count": 1492,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 399,
-      "checked_at": "2026-12-25T14:09:57.590574Z"
+      "latency_ms": 518,
+      "checked_at": "2026-12-25T15:53:34.015652Z"
     },
     {
       "source_id": "openai-skills",
@@ -128,8 +75,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 268,
-      "checked_at": "2026-12-25T14:09:57.859720Z"
+      "latency_ms": 314,
+      "checked_at": "2026-12-25T15:53:34.330629Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -140,8 +87,8 @@
       "fetched_count": 301,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 101,
-      "checked_at": "2026-12-25T14:09:57.963673Z"
+      "latency_ms": 121,
+      "checked_at": "2026-12-25T15:53:34.455238Z"
     },
     {
       "source_id": "google-deepmind",
@@ -152,8 +99,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 139,
-      "checked_at": "2026-12-25T14:09:58.103985Z"
+      "latency_ms": 160,
+      "checked_at": "2026-12-25T15:53:34.616533Z"
     },
     {
       "source_id": "google-ai",
@@ -164,8 +111,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 154,
-      "checked_at": "2026-12-25T14:09:58.258775Z"
+      "latency_ms": 204,
+      "checked_at": "2026-12-25T15:53:34.820898Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -176,8 +123,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 143,
-      "checked_at": "2026-12-25T14:09:58.402866Z"
+      "latency_ms": 120,
+      "checked_at": "2026-12-25T15:53:34.942455Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -188,8 +135,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 256,
-      "checked_at": "2026-12-25T14:09:58.659939Z"
+      "latency_ms": 458,
+      "checked_at": "2026-12-25T15:53:35.400923Z"
     },
     {
       "source_id": "github-changelog",
@@ -200,20 +147,20 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 45,
-      "checked_at": "2026-12-25T14:09:58.705588Z"
+      "latency_ms": 58,
+      "checked_at": "2026-12-25T15:53:35.459659Z"
     },
     {
       "source_id": "aihot",
       "source_name": "AI Hot",
       "source_type": "public_feed",
       "enabled": true,
-      "ok": true,
-      "fetched_count": 50,
-      "kept_count": 1,
-      "error": null,
-      "latency_ms": 7810,
-      "checked_at": "2026-12-25T14:10:06.516267Z"
+      "ok": false,
+      "fetched_count": 0,
+      "kept_count": 0,
+      "error": "522 Server Error: Connection Timeout with Origin Server for url: https://aihot.news/feed.xml",
+      "latency_ms": 12630,
+      "checked_at": "2026-12-25T15:53:48.090203Z"
     }
   ],
   "control_notes": {
