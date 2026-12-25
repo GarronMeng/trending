@@ -43,16 +43,16 @@
       <h1>Garron AI News Radar</h1>
       <p class="subtitle">基于 AI News Radar 逻辑重构：先判断信源，再抓取、归一化、去重、AI 强相关过滤、健康监测，最后输出静态 JSON 和 HTML。当前页面不依赖任何 LLM API Key。</p>
       <div class="stats">
-        <div class="stat"><b>7</b><span>24h 高信号条目</span></div>
+        <div class="stat"><b>5</b><span>24h 高信号条目</span></div>
         <div class="stat"><b>0</b><span>官方源条目</span></div>
-        <div class="stat"><b>6</b><span>聚合源条目</span></div>
+        <div class="stat"><b>4</b><span>聚合源条目</span></div>
         <div class="stat"><b>9/9</b><span>健康信源</span></div>
       </div>
     </div>
   </header>
   <main class="wrap">
     <section>
-      <div class="section-title"><h2>AI 强相关</h2><p>窗口：最近 24 小时；生成：2026-12-24T19:46:04.783321Z</p></div>
+      <div class="section-title"><h2>AI 强相关</h2><p>窗口：最近 24 小时；生成：2026-12-25T04:04:58.250406Z</p></div>
       <div class="grid">
     <article class="card">
       <div class="meta">
@@ -97,19 +97,6 @@
       <div class="meta">
         <span>AI Hot</span>
         <span>public_feed</span>
-        <span>2026-12-24T00:21:15Z</span>
-        <strong>Score 5</strong>
-      </div>
-      <h3><a href="https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4" target="_blank" rel="noreferrer">OpenAI 改进 ChatGPT 和 Codex 的声音生成能力</a></h3>
-      <p class='summary'>OpenAI 宣布改进 ChatGPT 和 Codex 中的声音生成能力，可生成并叠加逼真的音效、环境声、器乐和语音，输出高保真立体声，用于游戏、视频和虚拟世界创作。 🔗 阅读原文 via AIHOT · https://aihot.news/items/lqfl06ja8j1nna6e8q788ivg4</p>
-      <div class="tags"><span>strong:openai</span><span>strong:chatgpt</span><span>strong:codex</span><span>source_penalty:aggregate_noise</span></div>
-    </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>AI Hot</span>
-        <span>public_feed</span>
         <span>2026-12-24T10:44:11Z</span>
         <strong>Score 3</strong>
       </div>
@@ -130,34 +117,21 @@
       <p class='summary'>Pydantic AI 官方文章演示如何用 Pydantic Evals 把评测数据集作为 pytest 测试跑在 GitHub Actions 中，并设为必需状态检查，eval 失败即阻止 AI 智能体发布，每次运行发送到 Pydantic Logfire 以定位失败原因。 🔗 阅读原文 via AIHOT · https://aihot.news/items/akjungtn94pzj8ltgnab0aroe</p>
       <div class="tags"><span>strong:智能体</span><span>weak:eval</span><span>weak:评测</span><span>source_penalty:aggregate_noise</span></div>
     </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>AI Hot</span>
-        <span>public_feed</span>
-        <span>2026-12-24T02:39:18Z</span>
-        <strong>Score 2</strong>
-      </div>
-      <h3><a href="https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0" target="_blank" rel="noreferrer">可灵 Kling 4.5 Preview 登顶文生视频与图生视频双榜单</a></h3>
-      <p class='summary'>可灵官方转发 Artificial Analysis 的评测，Kling 4.5 Preview 在 Text to Video 与 Image to Video 两个榜单均排名第一，图生视频领先 PixVerse V7。定价 $14.76/分钟，单次可生成最长 45 秒、含对白、音乐、音效和双声道立体声的视频，现已向 Kling AI 订阅用户及第三方 API 开放。 🔗 阅读原文 via AIHOT · https://aihot.news/items/jb7upjaj134y0l17gewh0pdm0</p>
-      <div class="tags"><span>weak:api</span><span>weak:API</span><span>weak:评测</span><span>source_penalty:aggregate_noise</span></div>
-    </article>
     </div>
     </section>
     <section>
       <div class="section-title"><h2>信源健康状态</h2><p>用来决定下一轮要增删哪些源。</p></div>
       <table>
         <thead><tr><th>Source</th><th>Type</th><th>Status</th><th>Fetched</th><th>Kept</th><th>Latency</th><th>Error</th></tr></thead>
-        <tbody><tr><td>OpenAI News</td><td>official_rss</td><td class='ok'>OK</td><td>1492</td><td>0</td><td>414ms</td><td></td></tr>
-<tr><td>OpenAI Skills Commits</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>143ms</td><td></td></tr>
+        <tbody><tr><td>OpenAI News</td><td>official_rss</td><td class='ok'>OK</td><td>1492</td><td>0</td><td>562ms</td><td></td></tr>
+<tr><td>OpenAI Skills Commits</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>311ms</td><td></td></tr>
 <tr><td>Anthropic News via Olshansk RSS</td><td>public_feed</td><td class='ok'>OK</td><td>301</td><td>0</td><td>97ms</td><td></td></tr>
-<tr><td>Google DeepMind</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>204ms</td><td></td></tr>
-<tr><td>Google AI Blog</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>188ms</td><td></td></tr>
-<tr><td>Hugging Face Blog</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>145ms</td><td></td></tr>
-<tr><td>GitHub AI &amp; ML</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>0</td><td>231ms</td><td></td></tr>
-<tr><td>GitHub Changelog</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>1</td><td>47ms</td><td></td></tr>
-<tr><td>AI Hot</td><td>public_feed</td><td class='ok'>OK</td><td>50</td><td>6</td><td>2431ms</td><td></td></tr></tbody>
+<tr><td>Google DeepMind</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>203ms</td><td></td></tr>
+<tr><td>Google AI Blog</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>234ms</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>124ms</td><td></td></tr>
+<tr><td>GitHub AI &amp; ML</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>0</td><td>148ms</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>1</td><td>31ms</td><td></td></tr>
+<tr><td>AI Hot</td><td>public_feed</td><td class='ok'>OK</td><td>50</td><td>4</td><td>3725ms</td><td></td></tr></tbody>
       </table>
     </section>
   </main>
