@@ -1,31 +1,31 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-25T19:33:28.883281Z",
+  "generated_at": "2026-12-26T04:03:10.498235Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
   "item_count": 1,
   "groups": {
-    "developer": {
-      "group": "developer",
+    "aggregate": {
+      "group": "aggregate",
       "count": 1,
       "top_sources": [
         [
-          "GitHub Changelog",
+          "AI Hot",
           1
         ]
       ],
       "top_keywords": [
         [
-          "copilot",
-          2
-        ],
-        [
-          "mcp",
+          "claude",
           1
         ],
         [
-          "automation",
+          "gemini",
+          1
+        ],
+        [
+          "aggregate_noise",
           1
         ]
       ]
@@ -33,22 +33,21 @@
   },
   "items": [
     {
-      "id": "1a793b3c23de429be5b9feab3a8b465f59b39cff",
-      "source_id": "github-changelog",
-      "source_name": "GitHub Changelog",
-      "source_type": "official_rss",
-      "source_group": "developer",
-      "source_weight": 3,
-      "title": "Automations cron trigger and more in Copilot for JetBrains",
-      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains",
-      "published_at": "2026-12-24T19:35:18Z",
-      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and more in Copilot for JetBrains appeared first on The GitHub Blog .",
-      "relevance_score": 6,
+      "id": "502d80aa61824f20e396774f5365fb67c01830c2",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "《科学》研究：13 款 AI 模型问诊遭患者质疑后超八成对话放弃安全建议",
+      "url": "https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
+      "published_at": "2026-12-25T23:40:43Z",
+      "summary": "《科学》期刊刊登的一项研究测试了 9 家供应商的 13 款 AI 模型，包括 GPT-5.5、Gemini 3.1 Pro 和 Claude Opus 4.7，在 30 个模拟就医场景中进行了约 360 场对话。 🔗 阅读原文 via AIHOT · https://aihot.news/items/n2ykfidncdixvhfih9hubqv8u",
+      "relevance_score": 3,
       "relevance_reasons": [
-        "strong:mcp",
-        "weak:automation",
-        "weak:copilot",
-        "source:copilot"
+        "strong:claude",
+        "strong:gemini",
+        "source_penalty:aggregate_noise"
       ],
       "is_ai_related": true
     }
@@ -63,8 +62,8 @@
       "fetched_count": 1492,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 403,
-      "checked_at": "2026-12-25T19:33:27.740385Z"
+      "latency_ms": 472,
+      "checked_at": "2026-12-26T04:03:08.642730Z"
     },
     {
       "source_id": "openai-skills",
@@ -75,8 +74,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 175,
-      "checked_at": "2026-12-25T19:33:27.916145Z"
+      "latency_ms": 222,
+      "checked_at": "2026-12-26T04:03:08.865124Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -87,8 +86,8 @@
       "fetched_count": 301,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 94,
-      "checked_at": "2026-12-25T19:33:28.012933Z"
+      "latency_ms": 88,
+      "checked_at": "2026-12-26T04:03:08.955855Z"
     },
     {
       "source_id": "google-deepmind",
@@ -99,8 +98,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 127,
-      "checked_at": "2026-12-25T19:33:28.141826Z"
+      "latency_ms": 301,
+      "checked_at": "2026-12-26T04:03:09.258679Z"
     },
     {
       "source_id": "google-ai",
@@ -111,8 +110,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 76,
-      "checked_at": "2026-12-25T19:33:28.218092Z"
+      "latency_ms": 176,
+      "checked_at": "2026-12-26T04:03:09.435009Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -123,8 +122,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 44,
-      "checked_at": "2026-12-25T19:33:28.263078Z"
+      "latency_ms": 115,
+      "checked_at": "2026-12-26T04:03:09.550867Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -135,8 +134,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 97,
-      "checked_at": "2026-12-25T19:33:28.360560Z"
+      "latency_ms": 154,
+      "checked_at": "2026-12-26T04:03:09.705518Z"
     },
     {
       "source_id": "github-changelog",
@@ -145,10 +144,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 1,
+      "kept_count": 0,
       "error": null,
-      "latency_ms": 29,
-      "checked_at": "2026-12-25T19:33:28.389877Z"
+      "latency_ms": 38,
+      "checked_at": "2026-12-26T04:03:09.744486Z"
     },
     {
       "source_id": "aihot",
@@ -157,10 +156,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 486,
-      "checked_at": "2026-12-25T19:33:28.876505Z"
+      "latency_ms": 746,
+      "checked_at": "2026-12-26T04:03:10.491573Z"
     }
   ],
   "control_notes": {
