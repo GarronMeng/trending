@@ -1,37 +1,60 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-26T04:03:10.498235Z",
+  "generated_at": "2026-12-26T10:39:14.284190Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 9,
-  "item_count": 1,
+  "item_count": 2,
   "groups": {
     "aggregate": {
       "group": "aggregate",
-      "count": 1,
+      "count": 2,
       "top_sources": [
         [
           "AI Hot",
-          1
+          2
         ]
       ],
       "top_keywords": [
         [
           "claude",
+          2
+        ],
+        [
+          "aggregate_noise",
+          2
+        ],
+        [
+          "智能体",
           1
         ],
         [
           "gemini",
-          1
-        ],
-        [
-          "aggregate_noise",
           1
         ]
       ]
     }
   },
   "items": [
+    {
+      "id": "d2314256fc9db5dff6ce41caa9d8be29a9b79e1f",
+      "source_id": "aihot",
+      "source_name": "AI Hot",
+      "source_type": "public_feed",
+      "source_group": "aggregate",
+      "source_weight": 2,
+      "title": "Addy Osmani 分享让 Claude Code 承接更大任务的 12 条技巧",
+      "url": "https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+      "published_at": "2026-12-26T07:18:29Z",
+      "summary": "Addy Osmani 撰写长文，给出 12 条把更大任务交给 Claude Code 的技巧，并附可直接复制的提示词片段，面向桌面端和云端使用场景。核心建议包括教会 Claude 启动和测试应用并写成 skill、把\"修一个 bug\"升级为完整目标、让 Claude 在动手前先向你提问、用第二个独立子智能体反驳结论、以及完成前先让 Claude 说明哪些改动最难回滚。 🔗 阅读原文 via AIHOT · https://aihot.news/items/nczv80kvj37s3kd3smmzp4cq9",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:claude",
+        "strong:智能体",
+        "source_penalty:aggregate_noise"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "502d80aa61824f20e396774f5365fb67c01830c2",
       "source_id": "aihot",
@@ -62,8 +85,8 @@
       "fetched_count": 1492,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 472,
-      "checked_at": "2026-12-26T04:03:08.642730Z"
+      "latency_ms": 507,
+      "checked_at": "2026-12-26T10:39:11.244561Z"
     },
     {
       "source_id": "openai-skills",
@@ -74,8 +97,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 222,
-      "checked_at": "2026-12-26T04:03:08.865124Z"
+      "latency_ms": 176,
+      "checked_at": "2026-12-26T10:39:11.421543Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -87,7 +110,7 @@
       "kept_count": 0,
       "error": null,
       "latency_ms": 88,
-      "checked_at": "2026-12-26T04:03:08.955855Z"
+      "checked_at": "2026-12-26T10:39:11.513181Z"
     },
     {
       "source_id": "google-deepmind",
@@ -98,8 +121,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 301,
-      "checked_at": "2026-12-26T04:03:09.258679Z"
+      "latency_ms": 170,
+      "checked_at": "2026-12-26T10:39:11.684640Z"
     },
     {
       "source_id": "google-ai",
@@ -110,8 +133,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 176,
-      "checked_at": "2026-12-26T04:03:09.435009Z"
+      "latency_ms": 174,
+      "checked_at": "2026-12-26T10:39:11.859658Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -122,8 +145,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 115,
-      "checked_at": "2026-12-26T04:03:09.550867Z"
+      "latency_ms": 70,
+      "checked_at": "2026-12-26T10:39:11.930929Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -134,8 +157,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 154,
-      "checked_at": "2026-12-26T04:03:09.705518Z"
+      "latency_ms": 228,
+      "checked_at": "2026-12-26T10:39:12.159700Z"
     },
     {
       "source_id": "github-changelog",
@@ -146,8 +169,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 38,
-      "checked_at": "2026-12-26T04:03:09.744486Z"
+      "latency_ms": 34,
+      "checked_at": "2026-12-26T10:39:12.194397Z"
     },
     {
       "source_id": "aihot",
@@ -156,10 +179,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 50,
-      "kept_count": 1,
+      "kept_count": 2,
       "error": null,
-      "latency_ms": 746,
-      "checked_at": "2026-12-26T04:03:10.491573Z"
+      "latency_ms": 2080,
+      "checked_at": "2026-12-26T10:39:14.275720Z"
     }
   ],
   "control_notes": {
