@@ -1,11 +1,31 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-27T13:48:13.380417Z",
+  "generated_at": "2026-12-27T15:30:35.325606Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 8,
-  "item_count": 1,
+  "item_count": 2,
   "groups": {
+    "official": {
+      "group": "official",
+      "count": 1,
+      "top_sources": [
+        [
+          "Google DeepMind",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "gemini",
+          1
+        ],
+        [
+          "official_ai",
+          1
+        ]
+      ]
+    },
     "developer": {
       "group": "developer",
       "count": 1,
@@ -24,6 +44,24 @@
     }
   },
   "items": [
+    {
+      "id": "fe4939528e82e94245afc515c2742c170f306d93",
+      "source_id": "google-deepmind",
+      "source_name": "Google DeepMind",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "published_at": "2026-12-27T14:50:31Z",
+      "summary": null,
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    },
     {
       "id": "732e71143bd0a33c6a4adc2dbe32881a24c0f024",
       "source_id": "github-changelog",
@@ -52,8 +90,8 @@
       "fetched_count": 1492,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 421,
-      "checked_at": "2026-12-27T13:48:09.883629Z"
+      "latency_ms": 648,
+      "checked_at": "2026-12-27T15:30:34.005272Z"
     },
     {
       "source_id": "openai-skills",
@@ -64,8 +102,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 257,
-      "checked_at": "2026-12-27T13:48:10.141193Z"
+      "latency_ms": 165,
+      "checked_at": "2026-12-27T15:30:34.171464Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -76,8 +114,8 @@
       "fetched_count": 301,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 105,
-      "checked_at": "2026-12-27T13:48:10.248651Z"
+      "latency_ms": 117,
+      "checked_at": "2026-12-27T15:30:34.293290Z"
     },
     {
       "source_id": "google-deepmind",
@@ -86,10 +124,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 100,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 289,
-      "checked_at": "2026-12-27T13:48:10.539068Z"
+      "latency_ms": 214,
+      "checked_at": "2026-12-27T15:30:34.509534Z"
     },
     {
       "source_id": "google-ai",
@@ -100,8 +138,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 165,
-      "checked_at": "2026-12-27T13:48:10.704938Z"
+      "latency_ms": 202,
+      "checked_at": "2026-12-27T15:30:34.712603Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -112,8 +150,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 128,
-      "checked_at": "2026-12-27T13:48:10.833604Z"
+      "latency_ms": 86,
+      "checked_at": "2026-12-27T15:30:34.799827Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -124,8 +162,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 246,
-      "checked_at": "2026-12-27T13:48:11.079979Z"
+      "latency_ms": 195,
+      "checked_at": "2026-12-27T15:30:34.995704Z"
     },
     {
       "source_id": "github-changelog",
@@ -136,8 +174,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 45,
-      "checked_at": "2026-12-27T13:48:11.125718Z"
+      "latency_ms": 37,
+      "checked_at": "2026-12-27T15:30:35.033488Z"
     },
     {
       "source_id": "aihot",
@@ -147,9 +185,9 @@
       "ok": false,
       "fetched_count": 0,
       "kept_count": 0,
-      "error": "HTTPSConnectionPool(host='aihot.virxact.com', port=443): Max retries exceeded with url: /feed.xml (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fe3023bc710>: Failed to resolve 'aihot.virxact.com' ([Errno -5] No address associated with hostname)\"))",
-      "latency_ms": 2254,
-      "checked_at": "2026-12-27T13:48:13.380264Z"
+      "error": "HTTPSConnectionPool(host='aihot.virxact.com', port=443): Max retries exceeded with url: /feed.xml (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7f4da3aa8800>: Failed to resolve 'aihot.virxact.com' ([Errno -5] No address associated with hostname)\"))",
+      "latency_ms": 291,
+      "checked_at": "2026-12-27T15:30:35.325437Z"
     }
   ],
   "control_notes": {
