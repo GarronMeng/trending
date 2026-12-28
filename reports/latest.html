@@ -43,7 +43,7 @@
       <h1>Garron AI News Radar</h1>
       <p class="subtitle">基于 AI News Radar 逻辑重构：先判断信源，再抓取、归一化、去重、AI 强相关过滤、健康监测，最后输出静态 JSON 和 HTML。当前页面不依赖任何 LLM API Key。</p>
       <div class="stats">
-        <div class="stat"><b>2</b><span>24h 高信号条目</span></div>
+        <div class="stat"><b>1</b><span>24h 高信号条目</span></div>
         <div class="stat"><b>1</b><span>官方源条目</span></div>
         <div class="stat"><b>0</b><span>聚合源条目</span></div>
         <div class="stat"><b>8/9</b><span>健康信源</span></div>
@@ -52,7 +52,7 @@
   </header>
   <main class="wrap">
     <section>
-      <div class="section-title"><h2>AI 强相关</h2><p>窗口：最近 24 小时；生成：2026-12-27T18:42:10.205802Z</p></div>
+      <div class="section-title"><h2>AI 强相关</h2><p>窗口：最近 24 小时；生成：2026-12-28T04:09:47.979299Z</p></div>
       <div class="grid">
     <article class="card">
       <div class="meta">
@@ -65,34 +65,21 @@
       
       <div class="tags"><span>strong:gemini</span><span>source_prior:official_ai</span></div>
     </article>
-    
-
-    <article class="card">
-      <div class="meta">
-        <span>GitHub Changelog</span>
-        <span>official_rss</span>
-        <span>2026-12-26T20:43:11Z</span>
-        <strong>Score 2</strong>
-      </div>
-      <h3><a href="https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors" target="_blank" rel="noreferrer">Secret scanning adds Anthropic and Baseten detectors</a></h3>
-      <p class='summary'>This update expands secret scanning&#x27;s detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog .</p>
-      <div class="tags"><span>strong:anthropic</span></div>
-    </article>
     </div>
     </section>
     <section>
       <div class="section-title"><h2>信源健康状态</h2><p>用来决定下一轮要增删哪些源。</p></div>
       <table>
         <thead><tr><th>Source</th><th>Type</th><th>Status</th><th>Fetched</th><th>Kept</th><th>Latency</th><th>Error</th></tr></thead>
-        <tbody><tr><td>OpenAI News</td><td>official_rss</td><td class='ok'>OK</td><td>1492</td><td>0</td><td>457ms</td><td></td></tr>
-<tr><td>OpenAI Skills Commits</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>124ms</td><td></td></tr>
-<tr><td>Anthropic News via Olshansk RSS</td><td>public_feed</td><td class='ok'>OK</td><td>301</td><td>0</td><td>116ms</td><td></td></tr>
-<tr><td>Google DeepMind</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>1</td><td>625ms</td><td></td></tr>
-<tr><td>Google AI Blog</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>136ms</td><td></td></tr>
-<tr><td>Hugging Face Blog</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>145ms</td><td></td></tr>
-<tr><td>GitHub AI &amp; ML</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>0</td><td>269ms</td><td></td></tr>
-<tr><td>GitHub Changelog</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>1</td><td>43ms</td><td></td></tr>
-<tr><td>AI Hot</td><td>public_feed</td><td class='err'>ERR</td><td>0</td><td>0</td><td>258ms</td><td>HTTPSConnectionPool(host=&#x27;aihot.virxact.com&#x27;, port=443): Max retries exceeded with url: /feed.xml (Caused by NameResolutionError(&quot;&lt;urllib3.connection.HTTPSConnection object at 0x7fed88deac90&gt;: Failed to resolve &#x27;aihot.virxact.com&#x27; ([Errno -5] No address associated with hostname)&quot;))</td></tr></tbody>
+        <tbody><tr><td>OpenAI News</td><td>official_rss</td><td class='ok'>OK</td><td>1492</td><td>0</td><td>557ms</td><td></td></tr>
+<tr><td>OpenAI Skills Commits</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>239ms</td><td></td></tr>
+<tr><td>Anthropic News via Olshansk RSS</td><td>public_feed</td><td class='ok'>OK</td><td>301</td><td>0</td><td>104ms</td><td></td></tr>
+<tr><td>Google DeepMind</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>1</td><td>150ms</td><td></td></tr>
+<tr><td>Google AI Blog</td><td>official_rss</td><td class='ok'>OK</td><td>20</td><td>0</td><td>157ms</td><td></td></tr>
+<tr><td>Hugging Face Blog</td><td>official_rss</td><td class='ok'>OK</td><td>100</td><td>0</td><td>129ms</td><td></td></tr>
+<tr><td>GitHub AI &amp; ML</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>0</td><td>257ms</td><td></td></tr>
+<tr><td>GitHub Changelog</td><td>official_rss</td><td class='ok'>OK</td><td>10</td><td>0</td><td>51ms</td><td></td></tr>
+<tr><td>AI Hot</td><td>public_feed</td><td class='err'>ERR</td><td>0</td><td>0</td><td>213ms</td><td>HTTPSConnectionPool(host=&#x27;aihot.virxact.com&#x27;, port=443): Max retries exceeded with url: /feed.xml (Caused by NameResolutionError(&quot;&lt;urllib3.connection.HTTPSConnection object at 0x7ff1c7d32c90&gt;: Failed to resolve &#x27;aihot.virxact.com&#x27; ([Errno -5] No address associated with hostname)&quot;))</td></tr></tbody>
       </table>
     </section>
   </main>
