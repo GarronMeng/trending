@@ -1,12 +1,57 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-29T15:18:26.604117Z",
+  "generated_at": "2026-12-29T16:41:02.393179Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 8,
-  "item_count": 0,
-  "groups": {},
-  "items": [],
+  "item_count": 1,
+  "groups": {
+    "official": {
+      "group": "official",
+      "count": 1,
+      "top_sources": [
+        [
+          "GitHub AI & ML",
+          1
+        ]
+      ],
+      "top_keywords": [
+        [
+          "agent",
+          1
+        ],
+        [
+          "agents",
+          1
+        ],
+        [
+          "official_ai",
+          1
+        ]
+      ]
+    }
+  },
+  "items": [
+    {
+      "id": "e06d4a549b327bf38b31ef897c6b81d8dbe4e62f",
+      "source_id": "github-ai-ml",
+      "source_name": "GitHub AI & ML",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 4,
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "published_at": "2026-12-29T16:00:00Z",
+      "summary": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge. The post Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong appeared first on The GitHub Blog .",
+      "relevance_score": 5,
+      "relevance_reasons": [
+        "strong:agent",
+        "strong:agents",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
+    }
+  ],
   "source_health": [
     {
       "source_id": "openai-news",
@@ -17,8 +62,8 @@
       "fetched_count": 1492,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 667,
-      "checked_at": "2026-12-29T15:18:23.317774Z"
+      "latency_ms": 442,
+      "checked_at": "2026-12-29T16:41:00.638708Z"
     },
     {
       "source_id": "openai-skills",
@@ -29,8 +74,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 209,
-      "checked_at": "2026-12-29T15:18:23.527793Z"
+      "latency_ms": 343,
+      "checked_at": "2026-12-29T16:41:00.982627Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -41,8 +86,8 @@
       "fetched_count": 301,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 127,
-      "checked_at": "2026-12-29T15:18:23.659728Z"
+      "latency_ms": 86,
+      "checked_at": "2026-12-29T16:41:01.071119Z"
     },
     {
       "source_id": "google-deepmind",
@@ -53,8 +98,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 725,
-      "checked_at": "2026-12-29T15:18:24.387189Z"
+      "latency_ms": 275,
+      "checked_at": "2026-12-29T16:41:01.347012Z"
     },
     {
       "source_id": "google-ai",
@@ -65,8 +110,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 168,
-      "checked_at": "2026-12-29T15:18:24.555612Z"
+      "latency_ms": 180,
+      "checked_at": "2026-12-29T16:41:01.527244Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -77,8 +122,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 164,
-      "checked_at": "2026-12-29T15:18:24.721048Z"
+      "latency_ms": 123,
+      "checked_at": "2026-12-29T16:41:01.650841Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -87,10 +132,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 10,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 227,
-      "checked_at": "2026-12-29T15:18:24.948910Z"
+      "latency_ms": 219,
+      "checked_at": "2026-12-29T16:41:01.870905Z"
     },
     {
       "source_id": "github-changelog",
@@ -102,7 +147,7 @@
       "kept_count": 0,
       "error": null,
       "latency_ms": 45,
-      "checked_at": "2026-12-29T15:18:24.994271Z"
+      "checked_at": "2026-12-29T16:41:01.916176Z"
     },
     {
       "source_id": "aihot",
@@ -112,9 +157,9 @@
       "ok": false,
       "fetched_count": 0,
       "kept_count": 0,
-      "error": "HTTPSConnectionPool(host='aihot.virxact.com', port=443): Max retries exceeded with url: /feed.xml (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7f48618ee060>: Failed to resolve 'aihot.virxact.com' ([Errno -5] No address associated with hostname)\"))",
-      "latency_ms": 1609,
-      "checked_at": "2026-12-29T15:18:26.604037Z"
+      "error": "HTTPSConnectionPool(host='aihot.virxact.com', port=443): Max retries exceeded with url: /feed.xml (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fabc3fb2cc0>: Failed to resolve 'aihot.virxact.com' ([Errno -5] No address associated with hostname)\"))",
+      "latency_ms": 476,
+      "checked_at": "2026-12-29T16:41:02.393047Z"
     }
   ],
   "control_notes": {
