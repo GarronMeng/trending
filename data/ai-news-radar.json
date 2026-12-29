@@ -1,21 +1,29 @@
 {
   "schema_version": "garron-ai-news-radar-v1",
-  "generated_at": "2026-12-29T16:41:02.393179Z",
+  "generated_at": "2026-12-29T21:02:57.022879Z",
   "window_hours": 24,
   "source_count": 9,
   "healthy_source_count": 8,
-  "item_count": 1,
+  "item_count": 2,
   "groups": {
     "official": {
       "group": "official",
-      "count": 1,
+      "count": 2,
       "top_sources": [
         [
           "GitHub AI & ML",
           1
+        ],
+        [
+          "Google AI Blog",
+          1
         ]
       ],
       "top_keywords": [
+        [
+          "official_ai",
+          2
+        ],
         [
           "agent",
           1
@@ -25,7 +33,7 @@
           1
         ],
         [
-          "official_ai",
+          "gemini",
           1
         ]
       ]
@@ -50,6 +58,24 @@
         "source_prior:official_ai"
       ],
       "is_ai_related": true
+    },
+    {
+      "id": "c94fa0e8234ba977c32d326d0c87e1bdc2bb121c",
+      "source_id": "google-ai",
+      "source_name": "Google AI Blog",
+      "source_type": "official_rss",
+      "source_group": "official",
+      "source_weight": 5,
+      "title": "The latest AI news we announced in December 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026",
+      "published_at": "2026-12-29T15:00:00Z",
+      "summary": "Curved arc highlighting Frontier & creative models above cards for Gemini Titanium, Nano Banana 3, and Lyria 4 on light blue.",
+      "relevance_score": 3,
+      "relevance_reasons": [
+        "strong:gemini",
+        "source_prior:official_ai"
+      ],
+      "is_ai_related": true
     }
   ],
   "source_health": [
@@ -62,8 +88,8 @@
       "fetched_count": 1492,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 442,
-      "checked_at": "2026-12-29T16:41:00.638708Z"
+      "latency_ms": 557,
+      "checked_at": "2026-12-29T21:02:55.666040Z"
     },
     {
       "source_id": "openai-skills",
@@ -74,8 +100,8 @@
       "fetched_count": 20,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 343,
-      "checked_at": "2026-12-29T16:41:00.982627Z"
+      "latency_ms": 291,
+      "checked_at": "2026-12-29T21:02:55.957538Z"
     },
     {
       "source_id": "anthropic-news-unofficial",
@@ -86,8 +112,8 @@
       "fetched_count": 301,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 86,
-      "checked_at": "2026-12-29T16:41:01.071119Z"
+      "latency_ms": 102,
+      "checked_at": "2026-12-29T21:02:56.063490Z"
     },
     {
       "source_id": "google-deepmind",
@@ -98,8 +124,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 275,
-      "checked_at": "2026-12-29T16:41:01.347012Z"
+      "latency_ms": 208,
+      "checked_at": "2026-12-29T21:02:56.273367Z"
     },
     {
       "source_id": "google-ai",
@@ -108,10 +134,10 @@
       "enabled": true,
       "ok": true,
       "fetched_count": 20,
-      "kept_count": 0,
+      "kept_count": 1,
       "error": null,
-      "latency_ms": 180,
-      "checked_at": "2026-12-29T16:41:01.527244Z"
+      "latency_ms": 218,
+      "checked_at": "2026-12-29T21:02:56.491793Z"
     },
     {
       "source_id": "huggingface-blog",
@@ -122,8 +148,8 @@
       "fetched_count": 100,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 123,
-      "checked_at": "2026-12-29T16:41:01.650841Z"
+      "latency_ms": 124,
+      "checked_at": "2026-12-29T21:02:56.617510Z"
     },
     {
       "source_id": "github-ai-ml",
@@ -134,8 +160,8 @@
       "fetched_count": 10,
       "kept_count": 1,
       "error": null,
-      "latency_ms": 219,
-      "checked_at": "2026-12-29T16:41:01.870905Z"
+      "latency_ms": 165,
+      "checked_at": "2026-12-29T21:02:56.783048Z"
     },
     {
       "source_id": "github-changelog",
@@ -146,8 +172,8 @@
       "fetched_count": 10,
       "kept_count": 0,
       "error": null,
-      "latency_ms": 45,
-      "checked_at": "2026-12-29T16:41:01.916176Z"
+      "latency_ms": 38,
+      "checked_at": "2026-12-29T21:02:56.821713Z"
     },
     {
       "source_id": "aihot",
@@ -157,9 +183,9 @@
       "ok": false,
       "fetched_count": 0,
       "kept_count": 0,
-      "error": "HTTPSConnectionPool(host='aihot.virxact.com', port=443): Max retries exceeded with url: /feed.xml (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fabc3fb2cc0>: Failed to resolve 'aihot.virxact.com' ([Errno -5] No address associated with hostname)\"))",
-      "latency_ms": 476,
-      "checked_at": "2026-12-29T16:41:02.393047Z"
+      "error": "HTTPSConnectionPool(host='aihot.virxact.com', port=443): Max retries exceeded with url: /feed.xml (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7f9538fcff80>: Failed to resolve 'aihot.virxact.com' ([Errno -5] No address associated with hostname)\"))",
+      "latency_ms": 201,
+      "checked_at": "2026-12-29T21:02:57.022740Z"
     }
   ],
   "control_notes": {
